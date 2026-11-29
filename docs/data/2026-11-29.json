@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T04:01:16.044Z",
+  "overview": "• In Israel, Benjamin Netanyahu has offered to let Gadi Eisenkot lead first in a proposed power-sharing government.\n• Federal regulators closed United Fidelity in the largest U.S. bank failure since 2024, as a Trump-backed crypto token plunged over 50 percent overnight.\n• OpenAI countersued Apple in an ongoing trade secret dispute, while rival AI developer Anthropic denied claims that its Claude model was trained to sabotage work.\n• Nvidia CEO Jensen Huang faces Congress after Donald Trump restored him, following a $25 million donation by the chipmaker to Trump's ballroom.",
+  "totalItems": 16,
+  "sections": [
+    {
+      "key": "top",
+      "title": "🔝 Top stories",
+      "items": [
+        {
+          "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cr8684v6p73wo",
+          "published": "2026-11-29T02:00:28.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
+          "source": "The Washington Post",
+          "link": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
+          "published": "2026-11-29T01:34:42.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+          "source": "AP News",
+          "link": "https://apnews.com/article/iowa-lead-detonation-epa-5a6f4ba4bfe9fe792a948db90cd299fb",
+          "published": "2026-11-29T01:41:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Santiago Abascal: Spain’s far-right kingmaker",
+          "source": "POLITICO.eu",
+          "link": "https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/",
+          "published": "2026-11-28T10:45:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+          "published": "2026-11-28T22:30:32.000Z",
+          "outlets": 5
+        }
+      ]
+    },
+    {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": []
+    },
+    {
+      "key": "business",
+      "title": "💼 Business",
+      "items": [
+        {
+          "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
+          "source": "Fortune",
+          "link": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+          "published": "2026-11-28T20:16:00.000Z"
+        },
+        {
+          "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
+          "source": "AP News",
+          "link": "https://apnews.com/article/black-friday-shopping-spending-data-202af21d2cc7899131eaf7ecbf171b1b",
+          "published": "2026-11-28T22:32:00.000Z"
+        },
+        {
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+          "source": "NPR",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3hCbjBXZThOZm1DZlNJa2MwZ0VDMFJFUXkwbDBNc2RlTmUtY1B5N0t0MlVPM0wySDh6TkxuY2daN0hHOWVyREdvTjhaWmcyRVpYcHdFc29adU1LRFRLS3R2aUEtcjVEdXBISUVDUXFsemdXa1ZpQXFjY3ZtSnhVeHdsR1NpMUN5elVtY21hNEZBUQ?oc=5",
+          "published": "2026-11-29T02:03:19.000Z"
+        },
+        {
+          "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
+          "source": "The Washington Post",
+          "link": "https://www.washingtonpost.com/business/2026/11/28/trump-backed-crypto-token-plunges-by-more-than-50-percent-overnight/",
+          "published": "2026-11-28T22:31:19.000Z"
+        },
+        {
+          "title": "The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter",
+          "source": "Business Insider",
+          "link": "https://www.businessinsider.com/leopold-aschenbrenner-leaked-investor-letter-situational-awareness-ai-predictions-anthropic-2026-11",
+          "published": "2026-11-28T21:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "💻 Technology",
+      "items": []
+    },
+    {
+      "key": "ai",
+      "title": "🤖 AI companies",
+      "items": [
+        {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "source": "TechCrunch",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
+          "published": "2026-11-28T20:45:00.000Z"
+        },
+        {
+          "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-anthropic-stocks-price-1-185002096.html",
+          "published": "2026-11-28T18:50:02.000Z"
+        },
+        {
+          "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
+          "source": "Stocktwits",
+          "link": "https://stocktwits.com/symbol/ANT",
+          "published": "2026-11-29T00:26:54.000Z"
+        },
+        {
+          "title": "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion",
+          "source": "Forbes",
+          "link": "https://www.forbes.com/sites/dougmelville/2026/11/28/as-anthropic-raises-81-billion-in-ipo-rev-al-sharpton-wants-to-ensure-ai-economic-inclusion/",
+          "published": "2026-11-28T23:44:20.000Z"
+        },
+        {
+          "title": "OpenAI Countersues Apple in Trade Secret Dispute",
+          "source": "Barron's",
+          "link": "https://www.barrons.com/articles/openai-apple-lawsuit-2afce1b9",
+          "published": "2026-11-28T21:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "🔥 Reddit",
+      "items": []
+    },
+    {
+      "key": "engineering",
+      "title": "🛠️ Engineering blogs",
+      "items": [
+        {
+          "title": "September 29 Outage Incident Report: What we learnt",
+          "source": "Spotify Engineering",
+          "link": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
+          "published": "2026-11-27T14:00:11.000Z"
+        }
+      ]
+    }
+  ]
+}
