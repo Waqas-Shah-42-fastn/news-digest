@@ -1,46 +1,46 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T04:01:16.044Z",
-  "overview": "• In Israel, Benjamin Netanyahu has offered to let Gadi Eisenkot lead first in a proposed power-sharing government.\n• Federal regulators closed United Fidelity in the largest U.S. bank failure since 2024, as a Trump-backed crypto token plunged over 50 percent overnight.\n• OpenAI countersued Apple in an ongoing trade secret dispute, while rival AI developer Anthropic denied claims that its Claude model was trained to sabotage work.\n• Nvidia CEO Jensen Huang faces Congress after Donald Trump restored him, following a $25 million donation by the chipmaker to Trump's ballroom.",
-  "totalItems": 16,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T04:01:55.229Z",
+  "overview": "• Spain’s right-wing bloc has won the national election to defeat Pedro Sánchez, while SpaceX officially denied reports that Iran used Starlink against U.S. military forces.\n• Nvidia CEO Jensen Huang heads to Congress this week, where lawmakers plan to question him regarding how China managed to acquire advanced artificial intelligence chips.\n• Black Friday spending climbed nearly 6% led by tech purchases, while major OPEC+ members concluded their latest meeting without disclosing crude oil production targets for 2027.\n• Anthropic's CEO called for stronger artificial intelligence regulations amid simultaneous controversy after an engineer's cryptography post sparked widespread AI cybersecurity panic.",
+  "totalItems": 15,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
       "items": [
         {
-          "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake",
-          "source": "BBC",
-          "link": "https://www.bbc.com/news/articles/cr8684v6p73wo",
-          "published": "2026-11-29T02:00:28.000Z",
+          "title": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+          "published": "2026-11-30T01:53:33.000Z",
           "outlets": 5
         },
         {
-          "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government",
-          "source": "The Washington Post",
-          "link": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
-          "published": "2026-11-29T01:34:42.000Z",
+          "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
+          "source": "DW.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTgwOVpWX2RXRXZpRlFUcUo3OTBDMXRSc1F5UmlEbkZ0Zk9vYlROSFAtdUlmU21JMkFyZm95R01EY0l4TzdPcHFnbldXb1FsaFp4bGFhakNtRGhwUW5iYnBUbm1DamlDRVBsVGh6SV8wV0FPTFpLSUtRZ2NuaW1UeVY1S3dzUDRDS2JXeVo4MzA3NmxtNDM5REhHU3Y?oc=5",
+          "published": "2026-11-29T21:44:33.000Z",
           "outlets": 5
         },
         {
-          "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+          "title": "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say",
           "source": "AP News",
-          "link": "https://apnews.com/article/iowa-lead-detonation-epa-5a6f4ba4bfe9fe792a948db90cd299fb",
-          "published": "2026-11-29T01:41:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNakhpa2dybTQydkRFZE5oenpmSEQtQnRMbzB1SFpaREZkMFZoaEVsMDk3M1ZuSVBreEFLbGk3OU1oZEhsTXdqOWt5WV90MDZJc3NRN202REJWbXExOU5WdnVDdmV3dVJ3M19EQmh6dWN4MGpNcFF0S2Qzc0ExQWZqYS1TZ0NxSDJ0djh4ZkNoa3dTZG04em5kMnAzTkc5dw?oc=5",
+          "published": "2026-11-30T00:26:00.000Z",
           "outlets": 5
         },
         {
-          "title": "Santiago Abascal: Spain’s far-right kingmaker",
-          "source": "POLITICO.eu",
-          "link": "https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/",
-          "published": "2026-11-28T10:45:00.000Z",
+          "title": "Bass encourages L.A. residents to work from home Tuesday amid potentially 'life threatening' storm",
+          "source": "Los Angeles Times",
+          "link": "https://www.latimes.com/california/story/2026-11-29/big-storm-to-hit-southern-california-monday-night-into-tuesday-what-you-need-to-know",
+          "published": "2026-11-29T23:21:00.000Z",
           "outlets": 5
         },
         {
-          "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-          "source": "NPR",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-          "published": "2026-11-28T22:30:32.000Z",
+          "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cm792ldwj01do",
+          "published": "2026-11-30T00:01:40.000Z",
           "outlets": 5
         }
       ]
@@ -55,34 +55,34 @@
       "title": "💼 Business",
       "items": [
         {
-          "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
-          "source": "Fortune",
-          "link": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
-          "published": "2026-11-28T20:16:00.000Z"
-        },
-        {
-          "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
-          "source": "AP News",
-          "link": "https://apnews.com/article/black-friday-shopping-spending-data-202af21d2cc7899131eaf7ecbf171b1b",
-          "published": "2026-11-28T22:32:00.000Z"
-        },
-        {
-          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-          "source": "NPR",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3hCbjBXZThOZm1DZlNJa2MwZ0VDMFJFUXkwbDBNc2RlTmUtY1B5N0t0MlVPM0wySDh6TkxuY2daN0hHOWVyREdvTjhaWmcyRVpYcHdFc29adU1LRFRLS3R2aUEtcjVEdXBISUVDUXFsemdXa1ZpQXFjY3ZtSnhVeHdsR1NpMUN5elVtY21hNEZBUQ?oc=5",
-          "published": "2026-11-29T02:03:19.000Z"
-        },
-        {
-          "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
+          "title": "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know.",
           "source": "The Washington Post",
-          "link": "https://www.washingtonpost.com/business/2026/11/28/trump-backed-crypto-token-plunges-by-more-than-50-percent-overnight/",
-          "published": "2026-11-28T22:31:19.000Z"
+          "link": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/",
+          "published": "2026-11-30T03:30:00.000Z"
         },
         {
-          "title": "The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter",
-          "source": "Business Insider",
-          "link": "https://www.businessinsider.com/leopold-aschenbrenner-leaked-investor-letter-situational-awareness-ai-predictions-anthropic-2026-11",
-          "published": "2026-11-28T21:11:00.000Z"
+          "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2Jkc2d1T1BqM05naGxaWnNwRmZvTm5UUmhrUkpNaDdZMHVqdk1lenRfNndHY2R3SUo2eDZrZ2Zoa3liNktqWThGMFNpWXZod3V5dTdPMVVlbmJUazZZVUVKalRCTmlGVVFieDdMMU9rSW1GaUFwbnFIWnV1MmNWQ2NEeE9oYkhzQjd1V0ppQXhnS2JNNDVERQ?oc=5",
+          "published": "2026-11-29T17:35:56.000Z"
+        },
+        {
+          "title": "Stock Futures Edge Higher Ahead of Jobs Report, Huang’s Capitol Hill Trip",
+          "source": "Barron's",
+          "link": "https://www.barrons.com/articles/stock-futures-sunday-trading-e2e4e3cf",
+          "published": "2026-11-29T23:04:00.000Z"
+        },
+        {
+          "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://abcnews.com/Business/wireStory/major-opec-members-end-meeting-disclosing-2027-production-138518175",
+          "published": "2026-11-29T21:32:48.000Z"
+        },
+        {
+          "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+          "published": "2026-11-29T22:25:54.000Z"
         }
       ]
     },
@@ -96,34 +96,34 @@
       "title": "🤖 AI companies",
       "items": [
         {
-          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "source": "TechCrunch",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
-          "published": "2026-11-28T20:45:00.000Z"
+          "title": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today",
+          "source": "The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/11/29/if-you-invested-usd1-000-in-anthropic-at-its-ipo-price-here-s-what-you-d-have-today/",
+          "published": "2026-11-30T03:00:00.000Z"
         },
         {
-          "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
-          "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-anthropic-stocks-price-1-185002096.html",
-          "published": "2026-11-28T18:50:02.000Z"
+          "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography",
+          "source": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZVSHJ3eHB1Rjg0NUpqT2dHSGp5ck03TUM0a2ZIVzRoci1XSzZhWDhGdDlMSlI4M2xidWFoTUhLdmhmUmlGRVZZNTFmRE9jVHJkQ1ZCZVRadmUxTVI3UmRkemlMTXVPVVFuTmd6RTBRYXpYa04wZFhENm93Y0dyOTNvcjd3c3hEcUduUnFfSVlmUmNEUGpKN1ctb1VFTnplN1RLTk4tdHFrRjBBZGZlYUp4Zw?oc=5",
+          "published": "2026-11-29T21:55:00.000Z"
         },
         {
-          "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
-          "source": "Stocktwits",
-          "link": "https://stocktwits.com/symbol/ANT",
-          "published": "2026-11-29T00:26:54.000Z"
+          "title": "Anthropic: The AI Model Moat Is Here",
+          "source": "UncoverAlpha",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5",
+          "published": "2026-11-29T12:36:14.000Z"
         },
         {
-          "title": "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion",
-          "source": "Forbes",
-          "link": "https://www.forbes.com/sites/dougmelville/2026/11/28/as-anthropic-raises-81-billion-in-ipo-rev-al-sharpton-wants-to-ensure-ai-economic-inclusion/",
-          "published": "2026-11-28T23:44:20.000Z"
+          "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://abcnews.com/Business/exclusive-anthropic-ceo-calls-stronger-regulation-ai/story?id=133753620",
+          "published": "2026-11-29T15:05:39.000Z"
         },
         {
-          "title": "OpenAI Countersues Apple in Trade Secret Dispute",
-          "source": "Barron's",
-          "link": "https://www.barrons.com/articles/openai-apple-lawsuit-2afce1b9",
-          "published": "2026-11-28T21:20:00.000Z"
+          "title": "Claude users claim the AI chatbot is sabotaging their work",
+          "source": "Mashable",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+          "published": "2026-11-30T03:11:09.000Z"
         }
       ]
     },
@@ -135,14 +135,7 @@
     {
       "key": "engineering",
       "title": "🛠️ Engineering blogs",
-      "items": [
-        {
-          "title": "September 29 Outage Incident Report: What we learnt",
-          "source": "Spotify Engineering",
-          "link": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
-          "published": "2026-11-27T14:00:11.000Z"
-        }
-      ]
+      "items": []
     }
   ]
 }
