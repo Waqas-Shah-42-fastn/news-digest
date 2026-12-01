@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T04:01:34.580Z",
+  "overview": "• North Korea's Kim Jong Un arrived in China for talks with Xi Jinping, while Estonia closed its border with Russia as Europe toughens its response to Kremlin aggression.\n• A Trump-linked cryptocurrency token plummeted, driving investor losses to $1.8 billion, while First Citizens scooped up assets from the largest bank failure since 2024.\n• Anthropic's AI discovered vulnerabilities in quantum-proof encryption standards, though Cloudflare published research affirming that post-quantum cryptography remains safe.\n• Both Anthropic and OpenAI are calling for stricter limits on artificial intelligence models, even as Anthropic's stock surged 16% in a broader tech rally.",
+  "totalItems": 25,
+  "sections": [
+    {
+      "key": "top",
+      "title": "🔝 Top stories",
+      "items": [
+        {
+          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding",
+          "source": "ABC7 Los Angeles",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
+          "published": "2026-12-01T03:55:12.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Judge Delays Execution of Fort Hood Shooter",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+          "published": "2026-12-01T01:41:38.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "US issues rare warning over risks of doing business in China",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cm8x012rged9o",
+          "published": "2026-12-01T01:55:03.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Budweiser six-pack pushed state to seize pilot’s plane, now he’s tapping Supreme Court for help",
+          "source": "Fox News",
+          "link": "https://www.foxnews.com/us/budweiser-six-pack-pushed-state-seize-pilots-plane-now-hes-tapping-supreme-court-help",
+          "published": "2026-11-30T15:24:27.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
+          "published": "2026-11-30T21:57:04.000Z",
+          "outlets": 5
+        }
+      ]
+    },
+    {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": [
+        {
+          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cmly52nyq0ldo",
+          "published": "2026-11-30T15:46:43.000Z"
+        },
+        {
+          "title": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
+          "published": "2026-12-01T00:50:56.000Z"
+        },
+        {
+          "title": "Another Step Toward a Changed Europe?",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02XzdMNk1SblVOUmJMemVwX29GVEVSbzZsR1Rza0hfRWVwSHc0VUUwM092ZmtTd3gwUW5RQ2s3SnVjWGpyTE95aS1sOW9YVUxQd19YOElQV09xejViazUxZi1YUDk5Y1gxNVNjeEUxZGRra1JHRHBadFhFNVlzUQ?oc=5",
+          "published": "2026-11-30T22:42:25.000Z"
+        },
+        {
+          "title": "Iranian woman sentenced to death after sharing photo of missile impact site, rights groups say",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/iran-woman-death-sentence-photo-missile-impact-site-rights-group/",
+          "published": "2026-11-30T17:30:00.000Z"
+        },
+        {
+          "title": "Estonia shuts border with Russia as Europe toughens response to Kremlin aggression",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926",
+          "published": "2026-11-30T23:23:09.000Z"
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "💼 Business",
+      "items": [
+        {
+          "title": "Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing",
+          "source": "Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1RNVG1UY0JXMTlUYTVKSTRBeXNFME9jS3RNeVFhSUR6cldiaVFHeWhlVnlvSXo5c3c1MkJUUUFCZnMta1FTdEd4MmpBOURfTjdDRG9VYmw0Q1JqcWRzUmN4RmlROFdQYzNHV2t5M0J1TF9RN2pVaVFRX0pLYjZJMERQdUdZZ2hpY1QtVlJyR1FqVlpDUVhZaGRabGVEY1ViNjV0ZWN2YWdnSHYwNjZfSkJxdw?oc=5",
+          "published": "2026-12-01T02:23:00.000Z"
+        },
+        {
+          "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
+          "source": "WSJ",
+          "link": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e",
+          "published": "2026-12-01T00:14:00.000Z"
+        },
+        {
+          "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/business/finance/trump-linked-crypto-token-plummets-investor-losses-hit-18-billion-2026-11-30/",
+          "published": "2026-11-30T23:16:42.000Z"
+        },
+        {
+          "title": "Anthropic CEO delays model training, urges AI guardrails",
+          "source": "Axios",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5",
+          "published": "2026-11-30T22:59:53.000Z"
+        },
+        {
+          "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/markets/article/first-citizens-stock-jumps-after-scooping-up-assets-from-largest-bank-failure-since-2024-162417777.html",
+          "published": "2026-11-30T20:55:14.000Z"
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "💻 Technology",
+      "items": []
+    },
+    {
+      "key": "ai",
+      "title": "🤖 AI companies",
+      "items": [
+        {
+          "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdnhERzVydWNmUEFGN2g4LWdoTVFnSlgyVFg0WXprelF2UFd6UTZiaHpHY3hGZ0xkdUhDd3hhdkRTcnJ0YldTcGsxa3F0MnBMRkVMSTMyczFzVVFhN1JHSGxMTXoySFBSWUJwTXFnam1JbXFtRU1QQlpjY24xY3p6bUgwZFZSb05l0gGOAUFVX3lxTE9zN1hkTzRKZGIxYXFGNzFqV2lxd3YwT1ozZjJuclZ6aFA4TDl2MEE3V0huNmd2aWFNWUtuc0N5eVQ3ekJFOC12XzNWZkJqcnY2dk5nRHQtT3JrVzU4QzdCdmx1cFBIUE5fcEVFVmxPUWVvNU9aYi1ySkRRNjJORkYxdW5tSlFRUEgtQTVpY1E?oc=5",
+          "published": "2026-11-30T23:27:29.000Z"
+        },
+        {
+          "title": "Anthropic and OpenAI both want limits on AI — here's what that means for investors",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/markets/article/anthropic-and-openai-both-want-limits-on-ai--heres-what-that-means-for-investors-204914458.html",
+          "published": "2026-11-30T22:18:45.000Z"
+        },
+        {
+          "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
+          "source": "Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
+          "published": "2026-12-01T00:58:00.000Z"
+        },
+        {
+          "title": "Anthropic’s Stock Soars 16% In Tech Rally",
+          "source": "Forbes",
+          "link": "https://www.forbes.com/sites/zacharyfolk/2026/11/30/anthropic-soars-16-hitting-100-for-first-time-since-ipo/",
+          "published": "2026-11-30T21:12:00.000Z"
+        },
+        {
+          "title": "Anthropic AI challenges the math behind quantum-safe encryption",
+          "source": "Scientific American",
+          "link": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
+          "published": "2026-11-30T22:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "🔥 Reddit",
+      "items": []
+    },
+    {
+      "key": "engineering",
+      "title": "🛠️ Engineering blogs",
+      "items": [
+        {
+          "title": "Post-quantum cryptography is still safe",
+          "source": "Cloudflare Blog",
+          "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "published": "2026-12-01T01:04:14.000Z"
+        },
+        {
+          "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+          "source": "Netflix TechBlog",
+          "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+          "published": "2026-11-30T17:01:05.000Z"
+        },
+        {
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "source": "OpenAI News",
+          "link": "https://openai.com/business/customer-stories/netomi-2026",
+          "published": "2026-11-30T08:00:00.000Z"
+        },
+        {
+          "title": "People must remain in control of the future",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "published": "2026-11-30T00:00:00.000Z"
+        },
+        {
+          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+          "source": "OpenAI News",
+          "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "published": "2026-11-30T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
