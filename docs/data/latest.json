@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T04:01:34.580Z",
-  "overview": "• North Korea's Kim Jong Un arrived in China for talks with Xi Jinping, while Estonia closed its border with Russia as Europe toughens its response to Kremlin aggression.\n• A Trump-linked cryptocurrency token plummeted, driving investor losses to $1.8 billion, while First Citizens scooped up assets from the largest bank failure since 2024.\n• Anthropic's AI discovered vulnerabilities in quantum-proof encryption standards, though Cloudflare published research affirming that post-quantum cryptography remains safe.\n• Both Anthropic and OpenAI are calling for stricter limits on artificial intelligence models, even as Anthropic's stock surged 16% in a broader tech rally.",
-  "totalItems": 25,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T04:02:10.318Z",
+  "overview": "• The U.N. reported it believes Israel may have committed crimes against humanity in Lebanon, while thousands of right-wing protesters demonstrated at the Knesset.\n• Renowned US investing magnate Warren Buffett has died at age 96, as Black Friday and Cyber Monday spending remained strong despite inflation.\n• Google will now allow users to opt out of AI training without losing search history, while Meta's Muse Charm has officially gone on sale.\n• OpenAI and AWS expanded their partnership at re:Invent, even as reports project OpenAI's cash burn could surge to $45 billion.",
+  "totalItems": 30,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
       "items": [
         {
-          "title": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding",
-          "source": "ABC7 Los Angeles",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5",
-          "published": "2026-12-01T03:55:12.000Z",
+          "title": "Storm triggers multiple flood rescues in Southern California as heavy rain spreads toward desert Southwest",
+          "source": "CNN",
+          "link": "https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest",
+          "published": "2026-12-02T03:19:00.000Z",
           "outlets": 5
         },
         {
-          "title": "Judge Delays Execution of Fort Hood Shooter",
-          "source": "The New York Times",
-          "link": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
-          "published": "2026-12-01T01:41:38.000Z",
+          "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+          "published": "2026-12-01T23:06:41.000Z",
           "outlets": 5
         },
         {
-          "title": "US issues rare warning over risks of doing business in China",
-          "source": "BBC",
-          "link": "https://www.bbc.com/news/articles/cm8x012rged9o",
-          "published": "2026-12-01T01:55:03.000Z",
+          "title": "State agrees to move Christa Pike out of isolation as she recovers from failed execution, lawyer says",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/news/us-news/christa-pikes-attorneys-seek-end-isolation-recovers-failed-execution-rcna612165",
+          "published": "2026-12-01T23:29:34.000Z",
           "outlets": 5
         },
         {
-          "title": "Budweiser six-pack pushed state to seize pilot’s plane, now he’s tapping Supreme Court for help",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/us/budweiser-six-pack-pushed-state-seize-pilots-plane-now-hes-tapping-supreme-court-help",
-          "published": "2026-11-30T15:24:27.000Z",
+          "title": "FAA shares more details of what led to nationwide ground stop",
+          "source": "The Seattle Times",
+          "link": "https://www.seattletimes.com/business/nationwide-ground-stop-triggered-by-bad-installation-faulty-wire-faa-says/",
+          "published": "2026-12-01T17:40:27.000Z",
           "outlets": 5
         },
         {
-          "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
-          "published": "2026-11-30T21:57:04.000Z",
+          "title": "Bears stadium news today: Pritzker backs legislation that could keep NFL team in Chicago as veto session enters final days",
+          "source": "ABC7 Chicago",
+          "link": "https://abc7chicago.com/post/bears-stadium-news-today-pritzker-backs-legislation-could-keep-nfl-team-chicago-veto-session-enters-final-days/20107939/",
+          "published": "2026-12-02T00:49:59.000Z",
           "outlets": 5
         }
       ]
@@ -50,34 +50,34 @@
       "title": "🌍 Geopolitics",
       "items": [
         {
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
-          "source": "BBC",
-          "link": "https://www.bbc.com/news/articles/cmly52nyq0ldo",
-          "published": "2026-11-30T15:46:43.000Z"
+          "title": "Ecuador's Espinosa quits UN chief race as Nusseibeh gains ground",
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2NCb3FzZ3FTUElMaTJtdW90aEFTeHZtUndBYXcyNzBYWDZXYnBRdGhoTXhMWjlYNjYyTlAxZ0NhSmtHOTFkWGszc3hSWlFqNEVrZTdORXVRRDJTS2o2N2RNY09PY2xCb1NaSF9JcS13SDF1ZHZjX1Rhd1RPak80RUY4OVVHUWlzZnJzOGgxWlkxcWN0blBtNkJuVVppbWQ1M0E?oc=5",
+          "published": "2026-12-01T22:25:00.000Z"
         },
         {
-          "title": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
-          "source": "Financial Times",
-          "link": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
-          "published": "2026-12-01T00:50:56.000Z"
+          "title": "Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and Europe’s far right",
+          "source": "AP News",
+          "link": "https://apnews.com/article/spain-election-immigration-trump-israel-feijoo-far-right-1d64dd0b360bab3da6aa0d5f4389be43",
+          "published": "2026-12-01T13:55:00.000Z"
         },
         {
-          "title": "Another Step Toward a Changed Europe?",
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02XzdMNk1SblVOUmJMemVwX29GVEVSbzZsR1Rza0hfRWVwSHc0VUUwM092ZmtTd3gwUW5RQ2s3SnVjWGpyTE95aS1sOW9YVUxQd19YOElQV09xejViazUxZi1YUDk5Y1gxNVNjeEUxZGRra1JHRHBadFhFNVlzUQ?oc=5",
-          "published": "2026-11-30T22:42:25.000Z"
+          "title": "Thousands of right-wingers protest at Knesset; Netanyahu: Coalition with Arabs would destroy Israel",
+          "source": "The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaGJTVF9RWG95ZGVlYmJYeFR1a0Q0aFZZWUxvNjVHSDlLdzlnSVJDeDd2aXhId1R3MHhXUWxzamF0Y29HM0VSdnBmUm9TeFJkNzR5RElwRURxV1JIdEhfeGZrVW1aTllpNzZsMDFSQTVHY3hGejRfWmh3eE1JQk0zZkVRbmVpNFg4N09FODdZUks4SVFGLVdfaExSQ1FpeWhOVnI1VzhjZ2NsX3hYZXNHRjFfRkZNd2E0MnlIUzhXMENzLXhrSGE00gHMAUFVX3lxTE5yVlRDdFFHZjV1ekYwRUNJM3BUbFFmZmNOVWJieUYwRngwX056ajVfb3p5Wkx6ZC1xYU5ldUozVmh1NVFoY3NOa3NqZ3EtN2JFNzhucnpaSEdhaTdkREhfT3BWY1B3Z1ZoY2RTYUx5ZmlHa0t6THRxZFJud1FmdkRfVjVCTEFPMXBJQ3lHQ1o2cUlkaHM2cVdoNGkwOTVuRVF6UjRmWTdHR2JtQi14OWNuNkI4bWRLaHQ2RzdoOEhIb0U0R1FUbkh1eUNWTQ?oc=5",
+          "published": "2026-12-02T00:17:27.000Z"
         },
         {
-          "title": "Iranian woman sentenced to death after sharing photo of missile impact site, rights groups say",
-          "source": "CBS News",
-          "link": "https://www.cbsnews.com/news/iran-woman-death-sentence-photo-missile-impact-site-rights-group/",
-          "published": "2026-11-30T17:30:00.000Z"
+          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "published": "2026-12-01T10:38:36.000Z"
         },
         {
-          "title": "Estonia shuts border with Russia as Europe toughens response to Kremlin aggression",
-          "source": "NBC News",
-          "link": "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926",
-          "published": "2026-11-30T23:23:09.000Z"
+          "title": "Hippo kills Russian tourist in South Africa's wildlife reserve",
+          "source": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnBwU2FYanFTLWRob0x6Rkc0Sk52Q21aeGlBSW5Wa1RSYmNWb29KbXJaWU1YSkN3UlREVjVkTFhyWnNjNFBWNl9US0FwWElYTUpRajhITnFBMy1BUHNBakZsZ3lBbWZjLUZLc2lWaVZLcEl1dTZNYjVJbFA1ZmRYZXlPNks5bmVocEt2bDZGNlpPNXpKTWJYVENXdVVrdw?oc=5",
+          "published": "2026-12-01T15:25:04.000Z"
         }
       ]
     },
@@ -86,75 +86,106 @@
       "title": "💼 Business",
       "items": [
         {
-          "title": "Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing",
-          "source": "Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1RNVG1UY0JXMTlUYTVKSTRBeXNFME9jS3RNeVFhSUR6cldiaVFHeWhlVnlvSXo5c3c1MkJUUUFCZnMta1FTdEd4MmpBOURfTjdDRG9VYmw0Q1JqcWRzUmN4RmlROFdQYzNHV2t5M0J1TF9RN2pVaVFRX0pLYjZJMERQdUdZZ2hpY1QtVlJyR1FqVlpDUVhZaGRabGVEY1ViNjV0ZWN2YWdnSHYwNjZfSkJxdw?oc=5",
-          "published": "2026-12-01T02:23:00.000Z"
+          "title": "US billionaire investing magnate Warren Buffett dies aged 96",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/live/cq62p4jm5nmrt",
+          "published": "2026-12-02T03:30:08.000Z"
         },
         {
-          "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
-          "source": "WSJ",
-          "link": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e",
-          "published": "2026-12-01T00:14:00.000Z"
+          "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVVYzR1SkExTGg1WDBlYXRKcUNlVTVEMS1RcUJBNmluMV9XWlQxVjR0dG1pU2p6OTNWb2MxLTZnZ1VUMHkxWnRrdEE0SVh2eUprZVN1RFRaajVjbDZMM0VKZUxJRGR4UEpwU1hQelZpMVNvU3JmTWpySmctbFFvaUR6WjBQazBhdEE?oc=5",
+          "published": "2026-12-02T02:10:43.000Z"
         },
         {
-          "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/business/finance/trump-linked-crypto-token-plummets-investor-losses-hit-18-billion-2026-11-30/",
-          "published": "2026-11-30T23:16:42.000Z"
+          "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html",
+          "published": "2026-12-01T18:00:14.000Z"
         },
         {
-          "title": "Anthropic CEO delays model training, urges AI guardrails",
-          "source": "Axios",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5",
-          "published": "2026-11-30T22:59:53.000Z"
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+          "published": "2026-12-01T16:04:12.000Z"
         },
         {
-          "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
-          "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/first-citizens-stock-jumps-after-scooping-up-assets-from-largest-bank-failure-since-2024-162417777.html",
-          "published": "2026-11-30T20:55:14.000Z"
+          "title": "Democrats urge probe of Google’s AI policies in schools",
+          "source": "Politico",
+          "link": "https://www.politico.com/news/2026/12/01/democrats-urge-probe-of-googles-ai-policies-in-schools-01185866",
+          "published": "2026-12-01T15:00:00.000Z"
         }
       ]
     },
     {
       "key": "technology",
       "title": "💻 Technology",
-      "items": []
+      "items": [
+        {
+          "title": "Google Breaks Out AI Overview & AI Mode Clicks In Search Console",
+          "source": "Search Engine Journal",
+          "link": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
+          "published": "2026-12-01T13:30:18.000Z"
+        },
+        {
+          "title": "Meta’s Muse Charm is officially on sale",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+          "published": "2026-12-01T20:11:18.000Z"
+        },
+        {
+          "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+          "published": "2026-12-01T19:00:41.000Z"
+        },
+        {
+          "title": "Android 17 QPR3 Beta 5 rolling out for Pixel",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-pixel/",
+          "published": "2026-12-01T21:41:00.000Z"
+        },
+        {
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "source": "The Verge",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmpFb2dkVXlKb2x1U0VPUEN0cmpUY0FmWS1PQW50bkdMblF2Y2FMY3EzNVZ2ZHFHUmxYTl9wcjZCdVdSaW1KRjhxdmkyQ3ZZYTRqZHJuM3Yya25BemtKX2FHd2JnMnpTUV9TZVVsb2huVVd1bU43N3oxUy1qcjJiV2NCa1V6enc?oc=5",
+          "published": "2026-12-01T22:15:33.000Z"
+        }
+      ]
     },
     {
       "key": "ai",
       "title": "🤖 AI companies",
       "items": [
         {
-          "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdnhERzVydWNmUEFGN2g4LWdoTVFnSlgyVFg0WXprelF2UFd6UTZiaHpHY3hGZ0xkdUhDd3hhdkRTcnJ0YldTcGsxa3F0MnBMRkVMSTMyczFzVVFhN1JHSGxMTXoySFBSWUJwTXFnam1JbXFtRU1QQlpjY24xY3p6bUgwZFZSb05l0gGOAUFVX3lxTE9zN1hkTzRKZGIxYXFGNzFqV2lxd3YwT1ozZjJuclZ6aFA4TDl2MEE3V0huNmd2aWFNWUtuc0N5eVQ3ekJFOC12XzNWZkJqcnY2dk5nRHQtT3JrVzU4QzdCdmx1cFBIUE5fcEVFVmxPUWVvNU9aYi1ySkRRNjJORkYxdW5tSlFRUEgtQTVpY1E?oc=5",
-          "published": "2026-11-30T23:27:29.000Z"
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "source": "OpenAI",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
+          "published": "2026-12-01T18:59:58.000Z"
         },
         {
-          "title": "Anthropic and OpenAI both want limits on AI — here's what that means for investors",
-          "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/anthropic-and-openai-both-want-limits-on-ai--heres-what-that-means-for-investors-204914458.html",
-          "published": "2026-11-30T22:18:45.000Z"
+          "title": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts",
+          "source": "The Information",
+          "link": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
+          "published": "2026-12-01T18:36:00.000Z"
         },
         {
-          "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
-          "source": "Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
-          "published": "2026-12-01T00:58:00.000Z"
+          "title": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/",
+          "published": "2026-12-01T19:16:44.000Z"
         },
         {
-          "title": "Anthropic’s Stock Soars 16% In Tech Rally",
-          "source": "Forbes",
-          "link": "https://www.forbes.com/sites/zacharyfolk/2026/11/30/anthropic-soars-16-hitting-100-for-first-time-since-ipo/",
-          "published": "2026-11-30T21:12:00.000Z"
+          "title": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
+          "source": "MarketWatch",
+          "link": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312",
+          "published": "2026-12-01T21:18:00.000Z"
         },
         {
-          "title": "Anthropic AI challenges the math behind quantum-safe encryption",
+          "title": "OpenAI made another stunning math breakthrough last week—and you probably missed it",
           "source": "Scientific American",
-          "link": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
-          "published": "2026-11-30T22:50:00.000Z"
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNkdvRGtpU3pEdUtobVJMUmtfNkRGeDJLYnF2MU5iZmRuSFF6YjlncmtGM1F5ZVFkalBIcW9xTWxPRUdVTFQwNE5iSWwyX1JTZmRMNWtlRGNKZkthWGdBXzJRNi1uRWJ0Tk9tOGhFS3JMUC1IenhJN3NkNFZyOG5JclJLOG5NYnIzdXkxcmdBM1JKVTFDVFFoLXo5Q21xWDY3XzZCdUhR?oc=5",
+          "published": "2026-12-01T17:15:00.000Z"
         }
       ]
     },
@@ -168,34 +199,34 @@
       "title": "🛠️ Engineering blogs",
       "items": [
         {
+          "title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+          "source": "Pinterest Engineering Blog",
+          "link": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4",
+          "published": "2026-12-01T20:31:01.000Z"
+        },
+        {
+          "title": "Shipping WebMCP tools in storefronts and Checkout",
+          "source": "Shopify Engineering",
+          "link": "https://shopify.engineering/webmcp",
+          "published": "2026-12-01T18:39:38.000Z"
+        },
+        {
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "source": "Google DeepMind News",
+          "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "published": "2026-12-01T17:01:46.000Z"
+        },
+        {
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "source": "Google DeepMind News",
+          "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "published": "2026-12-01T16:58:29.000Z"
+        },
+        {
           "title": "Post-quantum cryptography is still safe",
           "source": "Cloudflare Blog",
           "link": "https://blog.cloudflare.com/pq-is-still-safe/",
           "published": "2026-12-01T01:04:14.000Z"
-        },
-        {
-          "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-          "source": "Netflix TechBlog",
-          "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
-          "published": "2026-11-30T17:01:05.000Z"
-        },
-        {
-          "title": "Netomi unlocks the agentic web for the enterprise",
-          "source": "OpenAI News",
-          "link": "https://openai.com/business/customer-stories/netomi-2026",
-          "published": "2026-11-30T08:00:00.000Z"
-        },
-        {
-          "title": "People must remain in control of the future",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "published": "2026-11-30T00:00:00.000Z"
-        },
-        {
-          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "source": "OpenAI News",
-          "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "published": "2026-11-30T00:00:00.000Z"
         }
       ]
     }
