@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T04:02:38.502Z",
+  "overview": "• North Korean leader Kim toured Tianjin on the final stop of his China state visit, while Rubio warned against widening the war in Ukraine.\n• California is suing prediction market Kalshi over alleged illegal sports gambling, as billionaire tech CEOs clash regarding AI data sales to China.\n• 'GTA VI' approaches a staggering $5 billion in estimated revenue, while Apple faces an iPhone Duo screen shortage after displays began cracking.\n• OpenAI and Salesforce expanded their partnership to bring CRM workflows to ChatGPT, just as OpenAI reversed plans to cut Grok Build model access.",
+  "totalItems": 30,
+  "sections": [
+    {
+      "key": "top",
+      "title": "🔝 Top stories",
+      "items": [
+        {
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/c3174x15x75wo",
+          "published": "2026-12-02T23:01:50.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "US appeals court allows execution of Fort Hood shooter to proceed",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/legal/government/us-appeals-court-allows-execution-fort-hood-shooter-proceed-2026-12-02/",
+          "published": "2026-12-02T23:32:49.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Strike in Kyiv kills 10, damages another European diplomatic building",
+          "source": "The Washington Post",
+          "link": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
+          "published": "2026-12-03T02:21:04.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Duffy says better oversight of contractors needed to prevent air traffic control system disruptions",
+          "source": "AP News",
+          "link": "https://apnews.com/article/ground-stop-faa-duffy-router-contractor-l3harris-9aa384320986bf68462b6deab83591c8",
+          "published": "2026-12-02T21:25:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Chef on life support after allegedly being beaten by teens, 12-year-old in NYC",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240",
+          "published": "2026-12-03T01:42:55.000Z",
+          "outlets": 5
+        }
+      ]
+    },
+    {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": [
+        {
+          "title": "North Korean leader Kim tours Tianjin on final stop of China state visit",
+          "source": "South China Morning Post",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
+          "published": "2026-12-03T01:25:47.000Z"
+        },
+        {
+          "title": "Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/",
+          "published": "2026-12-02T22:28:00.000Z"
+        },
+        {
+          "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+          "source": "PBS",
+          "link": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+          "published": "2026-12-02T22:02:06.000Z"
+        },
+        {
+          "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+          "published": "2026-12-02T20:51:40.000Z"
+        },
+        {
+          "title": "Forty-one elephants die of suspected thirst in Botswana",
+          "source": "France 24",
+          "link": "https://www.france24.com/en/live-news/20261202-forty-one-elephants-die-of-suspected-thirst-in-botswana",
+          "published": "2026-12-02T14:35:21.000Z"
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "💼 Business",
+      "items": [
+        {
+          "title": "Nvidia lawyer contradicted Jensen Huang in interview, GOP chairman says",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/",
+          "published": "2026-12-03T02:46:27.000Z"
+        },
+        {
+          "title": "What happens to Warren Buffett’s vast wealth?",
+          "source": "The Washington Post",
+          "link": "https://www.washingtonpost.com/business/2026/12/02/what-happens-warren-buffetts-vast-wealth/",
+          "published": "2026-12-03T00:22:10.000Z"
+        },
+        {
+          "title": "California sues Kalshi, accusing it of running ‘illegal sports gambling’ operation",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
+          "published": "2026-12-03T00:30:00.000Z"
+        },
+        {
+          "title": "Salesforce Isn’t Worried About AI Disruption. The Market Still Is.",
+          "source": "Barron's",
+          "link": "https://www.barrons.com/articles/salesforce-earnings-stock-price-71e52a28",
+          "published": "2026-12-02T22:24:00.000Z"
+        },
+        {
+          "title": "Mercor and Micro1 Billionaire CEOs Clash Over AI Data Sales to China",
+          "source": "Forbes",
+          "link": "https://www.forbes.com/sites/rashishrivastava/2026/12/02/ais-baby-billionaires-brawl-over-selling-training-data-to-china/",
+          "published": "2026-12-02T21:14:36.000Z"
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "💻 Technology",
+      "items": [
+        {
+          "title": "Apple Faces Shortage of iPhone Duo Screens After Displays Crack",
+          "source": "Bloomberg.com",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+          "published": "2026-12-02T20:23:59.000Z"
+        },
+        {
+          "title": "Apple’s HomeView just got a new software update to version 27.2.2",
+          "source": "9to5Mac",
+          "link": "https://9to5mac.com/2026/12/02/apples-homeview-just-got-a-new-software-update-to-version-27-2-2/",
+          "published": "2026-12-02T18:44:00.000Z"
+        },
+        {
+          "title": "‘GTA VI’ Approaches Staggering $5 Billion In Estimated Revenue, Has ‘Cratered’ Rest Of Gaming Ecosystem",
+          "source": "Forbes",
+          "link": "https://www.forbes.com/sites/conormurray/2026/12/02/gta-vi-approaches-staggering-5-billion-in-estimated-revenue-has-cratered-rest-of-gaming-ecosystem/",
+          "published": "2026-12-02T20:55:21.000Z"
+        },
+        {
+          "title": "Video: Rayman Legends: Retold Side-By-Side Graphics Comparison (Switch 2, PS5, Xbox)",
+          "source": "Nintendo Life",
+          "link": "https://www.nintendolife.com/news/2026/12/video-rayman-legends-retold-side-by-side-graphics-comparison-switch-2-ps5-xbox",
+          "published": "2026-12-03T00:55:00.000Z"
+        },
+        {
+          "title": "\"The Axios Show\": Microsoft's AI boss on the thin line between AI wealth and ruin",
+          "source": "Axios",
+          "link": "https://www.axios.com/2026/12/02/mustafa-suleyman-microsoft-ai-axios-wealth-risks",
+          "published": "2026-12-02T09:57:50.000Z"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "🤖 AI companies",
+      "items": [
+        {
+          "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+          "published": "2026-12-03T00:04:00.000Z"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "source": "OpenAI",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership/",
+          "published": "2026-12-02T21:18:30.000Z"
+        },
+        {
+          "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+          "source": "Anthropic",
+          "link": "https://www.anthropic.com/research/wellbeing-ai-use",
+          "published": "2026-12-02T18:09:54.000Z"
+        },
+        {
+          "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT",
+          "source": "Salesforce",
+          "link": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+          "published": "2026-12-02T21:35:01.000Z"
+        },
+        {
+          "title": "OpenAI Is Hitting Serious Financial Trouble",
+          "source": "Futurism",
+          "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "published": "2026-12-02T19:59:49.000Z"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "🔥 Reddit",
+      "items": []
+    },
+    {
+      "key": "engineering",
+      "title": "🛠️ Engineering blogs",
+      "items": [
+        {
+          "title": "The demand for frontier intelligence",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "published": "2026-12-02T20:00:00.000Z"
+        },
+        {
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "source": "OpenAI News",
+          "link": "https://openai.com/business/customer-stories/leave-a-nest",
+          "published": "2026-12-02T20:00:00.000Z"
+        },
+        {
+          "title": "How do you build securely when AI is writing more of the code?",
+          "source": "The GitHub Blog",
+          "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "published": "2026-12-02T18:30:34.000Z"
+        },
+        {
+          "title": "Inside Shopify’s 2026 BFCM skate game",
+          "source": "Shopify Engineering",
+          "link": "https://shopify.engineering/bfcm-skate-game",
+          "published": "2026-12-02T16:22:01.000Z"
+        },
+        {
+          "title": "TreeWalker: Avoiding redundant work across rows and trees",
+          "source": "Shopify Engineering",
+          "link": "https://shopify.engineering/treewalker",
+          "published": "2026-12-02T14:22:05.000Z"
+        }
+      ]
+    }
+  ]
+}
