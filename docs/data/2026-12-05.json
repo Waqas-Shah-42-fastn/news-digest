@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T04:02:17.736Z",
+  "overview": "• A US F-16 fighter jet went down near Iran with the pilot in great shape, while five people died at a major Russian nuclear facility.\n• TSMC announced a $100 billion boost to its US investment, while Nvidia delayed an SEC filing following reporting failures tied to CEO Jensen Huang.\n• YouTube has begun rolling out for Android Auto, and Android 18 is preparing upgrades for Pixel lock screen shortcuts and notification badges.\n• OpenAI is directing staff to target revenue ahead of its planned public offering, even as the company's finances reportedly face mounting pressures.",
+  "totalItems": 30,
+  "sections": [
+    {
+      "key": "top",
+      "title": "🔝 Top stories",
+      "items": [
+        {
+          "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
+          "published": "2026-12-05T02:24:36.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+          "published": "2026-12-05T00:39:35.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Ron Perlman Slams John Wayne Airport Renaming as ‘Cancel Culture’: ‘Grow a F—ing Pair’",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/john-wayne-airport-renaming-ron-perlman-cancel-culture-1236965779/",
+          "published": "2026-12-04T18:03:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+          "published": "2026-12-04T19:43:17.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
+          "source": "France 24",
+          "link": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+          "published": "2026-12-04T21:16:54.000Z",
+          "outlets": 5
+        }
+      ]
+    },
+    {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": [
+        {
+          "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+          "source": "POLITICO.eu",
+          "link": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/",
+          "published": "2026-12-04T18:13:00.000Z"
+        },
+        {
+          "title": "France, U.K. call Russia's claim of annexation discussion a \"crude attempt at disinformation\"",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/",
+          "published": "2026-12-04T20:31:41.000Z"
+        },
+        {
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+          "source": "AP News",
+          "link": "https://apnews.com/article/china-tunnel-fire-fujian-087df308d73958ecebf6ac71479e2f51",
+          "published": "2026-12-05T01:49:00.000Z"
+        },
+        {
+          "title": "Russia Suffers Record Military Losses as Ukraine Regains Ground",
+          "source": "Bloomberg.com",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/russia-suffers-record-military-losses-as-ukraine-regains-ground",
+          "published": "2026-12-04T16:39:14.000Z"
+        },
+        {
+          "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon",
+          "published": "2026-12-04T21:30:35.000Z"
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "💼 Business",
+      "items": [
+        {
+          "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+          "published": "2026-12-05T03:02:00.000Z"
+        },
+        {
+          "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
+          "published": "2026-12-04T22:52:16.000Z"
+        },
+        {
+          "title": "Warren Buffett was buried in a small ceremony, his son tells the AP",
+          "source": "AP News",
+          "link": "https://apnews.com/article/warren-buffett-burial-death-ec8d5d8297f05c34b547b7387fec8084",
+          "published": "2026-12-04T22:28:00.000Z"
+        },
+        {
+          "title": "OpenAI Finances Under Pressure Ahead Of Planned IPO: Reports",
+          "source": "Barron's",
+          "link": "https://www.barrons.com/news/openai-finances-under-pressure-ahead-of-planned-ipo-reports-faad2211",
+          "published": "2026-12-04T21:06:00.000Z"
+        },
+        {
+          "title": "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures",
+          "source": "Business Insider",
+          "link": "https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-filing-delays-material-weaknesses-2026-12",
+          "published": "2026-12-04T22:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "💻 Technology",
+      "items": [
+        {
+          "title": "A fifth of all iOS apps are now optimized for the iPhone Duo - GSMArena.com news",
+          "source": "GSMArena.com",
+          "link": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
+          "published": "2026-12-04T17:54:02.000Z"
+        },
+        {
+          "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
+          "published": "2026-12-04T22:55:00.000Z"
+        },
+        {
+          "title": "Yo is back to remind us of a time when the internet was fun",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+          "published": "2026-12-04T22:22:13.000Z"
+        },
+        {
+          "title": "YouTube finally starts rolling out for Android Auto",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/",
+          "published": "2026-12-04T14:50:00.000Z"
+        },
+        {
+          "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
+          "published": "2026-12-04T21:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "🤖 AI companies",
+      "items": [
+        {
+          "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+          "published": "2026-12-04T20:04:27.000Z"
+        },
+        {
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "published": "2026-12-05T00:14:47.000Z"
+        },
+        {
+          "title": "Is Anyone at Anthropic Listening?",
+          "source": "IEEE Spectrum",
+          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "published": "2026-12-04T14:00:40.000Z"
+        },
+        {
+          "title": "Could $25,000 Invested in Anthropic Help You Retire Early?",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/could-25-000-invested-anthropic-005202659.html",
+          "published": "2026-12-05T00:52:00.000Z"
+        },
+        {
+          "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
+          "source": "Bloomberg.com",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+          "published": "2026-12-04T19:08:43.000Z"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "🔥 Reddit",
+      "items": []
+    },
+    {
+      "key": "engineering",
+      "title": "🛠️ Engineering blogs",
+      "items": [
+        {
+          "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+          "published": "2026-12-04T18:56:54.000Z"
+        },
+        {
+          "title": "Inside Shopify's BFCM war room",
+          "source": "Shopify Engineering",
+          "link": "https://shopify.engineering/bfcm-war-room",
+          "published": "2026-12-04T16:25:40.000Z"
+        },
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "published": "2026-12-04T16:00:00.000Z"
+        },
+        {
+          "title": "Product option standardization: Making product choices clear to AI",
+          "source": "Shopify Engineering",
+          "link": "https://shopify.engineering/option-standardization",
+          "published": "2026-12-04T13:51:58.000Z"
+        },
+        {
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "source": "OpenAI News",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "published": "2026-12-04T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
