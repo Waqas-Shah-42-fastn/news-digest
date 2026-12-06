@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T04:02:21.360Z",
+  "overview": "• OpenAI and Anthropic confirmed discovering internet cryptography weaknesses during AI model testing, prompting US government warnings and triggering a sharp plunge in Bitcoin prices.\n• A blast at a Russian nuclear site raised security concerns, while the UK's MI6 spy chief cautioned against emerging AI perils and potential conflict with Russia.\n• Nvidia chief Jensen Huang faced a Senate grilling as competitor Amazon launched a new frontier AI model that runs entirely on its own chips.\n• In consumer tech and gaming, the cult messaging app Yo made a surprise return, while Fortnite officially launched its \"next era\" with a new gameplay experience.",
+  "totalItems": 29,
+  "sections": [
+    {
+      "key": "top",
+      "title": "🔝 Top stories",
+      "items": [
+        {
+          "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+          "published": "2026-12-06T00:31:13.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "What you need to know about new White House press secretary Mike Waltz",
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+          "published": "2026-12-06T02:25:06.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Downed F-16 adds to more than 80 US aircraft damaged, destroyed",
+          "source": "Responsible Statecraft",
+          "link": "https://responsiblestatecraft.org/f-16-us-aircraft-desroyed-iran/",
+          "published": "2026-12-05T15:36:05.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack",
+          "published": "2026-12-06T01:09:26.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+          "source": "Los Angeles Times",
+          "link": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
+          "published": "2026-12-05T17:30:44.000Z",
+          "outlets": 5
+        }
+      ]
+    },
+    {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": [
+        {
+          "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/world/russia/russias-blast-nuclear-site-raises-old-problem-trust-kremlin-rcna612946",
+          "published": "2026-12-05T15:27:59.000Z"
+        },
+        {
+          "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/",
+          "published": "2026-12-06T01:22:17.000Z"
+        },
+        {
+          "title": "Hezbollah says it is launching political movement to defend its existence",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cklyezl0e366o",
+          "published": "2026-12-05T18:55:01.000Z"
+        },
+        {
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "source": "AP News",
+          "link": "https://apnews.com/article/china-tunnel-fire-fujian-087df308d73958ecebf6ac71479e2f51",
+          "published": "2026-12-06T02:19:00.000Z"
+        },
+        {
+          "title": "Eight civilians killed after fighters take hostages at Pakistan mine",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+          "published": "2026-12-05T22:06:56.000Z"
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "💼 Business",
+      "items": [
+        {
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cmlywz07290po",
+          "published": "2026-12-06T01:04:36.000Z"
+        },
+        {
+          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "source": "The Hacker News",
+          "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "published": "2026-12-05T18:12:00.000Z"
+        },
+        {
+          "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
+          "source": "Barron's",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TQmxkamdxTklSSHRCQjZ4TkR0S0xkSnluU0tMOERvblZ4aHpVVS03OXRua1lIWXJURzNMZmVsWWp4bFlfa25YUkd2NVQ1cXZ2dExfYTR1Q2t4RkwzNnJPVmxnN0o5QTY3TVFaSG94WlNCTUZy?oc=5",
+          "published": "2026-12-05T16:29:00.000Z"
+        },
+        {
+          "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+          "source": "The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/",
+          "published": "2026-12-05T23:20:01.000Z"
+        },
+        {
+          "title": "A former GitHub CEO hired a 14-year-old. Can AI help teenagers keep up with veteran coders?",
+          "source": "Business Insider",
+          "link": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "published": "2026-12-05T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "💻 Technology",
+      "items": [
+        {
+          "title": "Yo is back to remind us of a time when the internet was fun",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+          "published": "2026-12-04T22:22:13.000Z"
+        },
+        {
+          "title": "Saturday Pre-orders – Head behind enemy lines on Armageddon",
+          "source": "Warhammer Community",
+          "link": "https://www.warhammer-community.com/en-gb/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon/",
+          "published": "2026-12-05T17:56:57.000Z"
+        },
+        {
+          "title": "Wordle today: The answer and hints for December 5, 2026",
+          "source": "Mashable",
+          "link": "https://mashable.com/entertainment/wordle-today-answer-december-5-2026",
+          "published": "2026-12-05T10:14:06.000Z"
+        },
+        {
+          "title": "Fortnite launches its ‘next era’ with a new way to play",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+          "published": "2026-12-05T20:33:04.000Z"
+        },
+        {
+          "title": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
+          "source": "Forbes",
+          "link": "https://www.forbes.com/sites/paultassi/2026/12/05/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-key-question/",
+          "published": "2026-12-05T13:48:19.000Z"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "🤖 AI companies",
+      "items": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "source": "OpenAI",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "published": "2026-12-05T17:35:04.000Z"
+        },
+        {
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/ckreg03197ygo",
+          "published": "2026-12-05T20:56:26.000Z"
+        },
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "published": "2026-12-05T20:22:40.000Z"
+        },
+        {
+          "title": "Anthropic and OpenAI Just Revealed What Spooked the NSA",
+          "source": "Inc.com",
+          "link": "https://www.inc.com/jason-aten/anthropic-and-openai-just-revealed-what-spooked-the-nsa/91447746",
+          "published": "2026-12-05T19:53:16.000Z"
+        },
+        {
+          "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
+          "source": "WSJ",
+          "link": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a",
+          "published": "2026-12-05T21:28:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "🔥 Reddit",
+      "items": []
+    },
+    {
+      "key": "engineering",
+      "title": "🛠️ Engineering blogs",
+      "items": [
+        {
+          "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+          "published": "2026-12-04T18:56:54.000Z"
+        },
+        {
+          "title": "Inside Shopify's BFCM war room",
+          "source": "Shopify Engineering",
+          "link": "https://shopify.engineering/bfcm-war-room",
+          "published": "2026-12-04T16:25:40.000Z"
+        },
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "published": "2026-12-04T16:00:00.000Z"
+        },
+        {
+          "title": "Product option standardization: Making product choices clear to AI",
+          "source": "Shopify Engineering",
+          "link": "https://shopify.engineering/option-standardization",
+          "published": "2026-12-04T13:51:58.000Z"
+        }
+      ]
+    }
+  ]
+}

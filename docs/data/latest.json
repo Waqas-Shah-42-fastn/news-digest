@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T04:02:17.736Z",
-  "overview": "• A US F-16 fighter jet went down near Iran with the pilot in great shape, while five people died at a major Russian nuclear facility.\n• TSMC announced a $100 billion boost to its US investment, while Nvidia delayed an SEC filing following reporting failures tied to CEO Jensen Huang.\n• YouTube has begun rolling out for Android Auto, and Android 18 is preparing upgrades for Pixel lock screen shortcuts and notification badges.\n• OpenAI is directing staff to target revenue ahead of its planned public offering, even as the company's finances reportedly face mounting pressures.",
-  "totalItems": 30,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T04:02:21.360Z",
+  "overview": "• OpenAI and Anthropic confirmed discovering internet cryptography weaknesses during AI model testing, prompting US government warnings and triggering a sharp plunge in Bitcoin prices.\n• A blast at a Russian nuclear site raised security concerns, while the UK's MI6 spy chief cautioned against emerging AI perils and potential conflict with Russia.\n• Nvidia chief Jensen Huang faced a Senate grilling as competitor Amazon launched a new frontier AI model that runs entirely on its own chips.\n• In consumer tech and gaming, the cult messaging app Yo made a surprise return, while Fortnite officially launched its \"next era\" with a new gameplay experience.",
+  "totalItems": 29,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
       "items": [
         {
-          "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
-          "published": "2026-12-05T02:24:36.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+          "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
           "source": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-          "published": "2026-12-05T00:39:35.000Z",
+          "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+          "published": "2026-12-06T00:31:13.000Z",
           "outlets": 5
         },
         {
-          "title": "Ron Perlman Slams John Wayne Airport Renaming as ‘Cancel Culture’: ‘Grow a F—ing Pair’",
-          "source": "Variety",
-          "link": "https://variety.com/2026/film/news/john-wayne-airport-renaming-ron-perlman-cancel-culture-1236965779/",
-          "published": "2026-12-04T18:03:00.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+          "title": "What you need to know about new White House press secretary Mike Waltz",
           "source": "NPR",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-          "published": "2026-12-04T19:43:17.000Z",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+          "published": "2026-12-06T02:25:06.000Z",
           "outlets": 5
         },
         {
-          "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
-          "source": "France 24",
-          "link": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
-          "published": "2026-12-04T21:16:54.000Z",
+          "title": "Downed F-16 adds to more than 80 US aircraft damaged, destroyed",
+          "source": "Responsible Statecraft",
+          "link": "https://responsiblestatecraft.org/f-16-us-aircraft-desroyed-iran/",
+          "published": "2026-12-05T15:36:05.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack",
+          "published": "2026-12-06T01:09:26.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+          "source": "Los Angeles Times",
+          "link": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
+          "published": "2026-12-05T17:30:44.000Z",
           "outlets": 5
         }
       ]
@@ -50,34 +50,34 @@
       "title": "🌍 Geopolitics",
       "items": [
         {
-          "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
-          "source": "POLITICO.eu",
-          "link": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/",
-          "published": "2026-12-04T18:13:00.000Z"
+          "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
+          "source": "NBC News",
+          "link": "https://www.nbcnews.com/world/russia/russias-blast-nuclear-site-raises-old-problem-trust-kremlin-rcna612946",
+          "published": "2026-12-05T15:27:59.000Z"
         },
         {
-          "title": "France, U.K. call Russia's claim of annexation discussion a \"crude attempt at disinformation\"",
-          "source": "CBS News",
-          "link": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/",
-          "published": "2026-12-04T20:31:41.000Z"
+          "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/",
+          "published": "2026-12-06T01:22:17.000Z"
         },
         {
-          "title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+          "title": "Hezbollah says it is launching political movement to defend its existence",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cklyezl0e366o",
+          "published": "2026-12-05T18:55:01.000Z"
+        },
+        {
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
           "source": "AP News",
           "link": "https://apnews.com/article/china-tunnel-fire-fujian-087df308d73958ecebf6ac71479e2f51",
-          "published": "2026-12-05T01:49:00.000Z"
+          "published": "2026-12-06T02:19:00.000Z"
         },
         {
-          "title": "Russia Suffers Record Military Losses as Ukraine Regains Ground",
-          "source": "Bloomberg.com",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/russia-suffers-record-military-losses-as-ukraine-regains-ground",
-          "published": "2026-12-04T16:39:14.000Z"
-        },
-        {
-          "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+          "title": "Eight civilians killed after fighters take hostages at Pakistan mine",
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon",
-          "published": "2026-12-04T21:30:35.000Z"
+          "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+          "published": "2026-12-05T22:06:56.000Z"
         }
       ]
     },
@@ -86,34 +86,34 @@
       "title": "💼 Business",
       "items": [
         {
-          "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
-          "published": "2026-12-05T03:02:00.000Z"
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cmlywz07290po",
+          "published": "2026-12-06T01:04:36.000Z"
         },
         {
-          "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
-          "published": "2026-12-04T22:52:16.000Z"
+          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "source": "The Hacker News",
+          "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "published": "2026-12-05T18:12:00.000Z"
         },
         {
-          "title": "Warren Buffett was buried in a small ceremony, his son tells the AP",
-          "source": "AP News",
-          "link": "https://apnews.com/article/warren-buffett-burial-death-ec8d5d8297f05c34b547b7387fec8084",
-          "published": "2026-12-04T22:28:00.000Z"
-        },
-        {
-          "title": "OpenAI Finances Under Pressure Ahead Of Planned IPO: Reports",
+          "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
           "source": "Barron's",
-          "link": "https://www.barrons.com/news/openai-finances-under-pressure-ahead-of-planned-ipo-reports-faad2211",
-          "published": "2026-12-04T21:06:00.000Z"
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TQmxkamdxTklSSHRCQjZ4TkR0S0xkSnluU0tMOERvblZ4aHpVVS03OXRua1lIWXJURzNMZmVsWWp4bFlfa25YUkd2NVQ1cXZ2dExfYTR1Q2t4RkwzNnJPVmxnN0o5QTY3TVFaSG94WlNCTUZy?oc=5",
+          "published": "2026-12-05T16:29:00.000Z"
         },
         {
-          "title": "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures",
+          "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+          "source": "The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/",
+          "published": "2026-12-05T23:20:01.000Z"
+        },
+        {
+          "title": "A former GitHub CEO hired a 14-year-old. Can AI help teenagers keep up with veteran coders?",
           "source": "Business Insider",
-          "link": "https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-filing-delays-material-weaknesses-2026-12",
-          "published": "2026-12-04T22:50:00.000Z"
+          "link": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "published": "2026-12-05T12:00:00.000Z"
         }
       ]
     },
@@ -122,34 +122,34 @@
       "title": "💻 Technology",
       "items": [
         {
-          "title": "A fifth of all iOS apps are now optimized for the iPhone Duo - GSMArena.com news",
-          "source": "GSMArena.com",
-          "link": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
-          "published": "2026-12-04T17:54:02.000Z"
-        },
-        {
-          "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]",
-          "source": "9to5Google",
-          "link": "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
-          "published": "2026-12-04T22:55:00.000Z"
-        },
-        {
           "title": "Yo is back to remind us of a time when the internet was fun",
           "source": "TechCrunch",
           "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
           "published": "2026-12-04T22:22:13.000Z"
         },
         {
-          "title": "YouTube finally starts rolling out for Android Auto",
-          "source": "9to5Google",
-          "link": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/",
-          "published": "2026-12-04T14:50:00.000Z"
+          "title": "Saturday Pre-orders – Head behind enemy lines on Armageddon",
+          "source": "Warhammer Community",
+          "link": "https://www.warhammer-community.com/en-gb/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon/",
+          "published": "2026-12-05T17:56:57.000Z"
         },
         {
-          "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates",
-          "source": "9to5Google",
-          "link": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
-          "published": "2026-12-04T21:40:00.000Z"
+          "title": "Wordle today: The answer and hints for December 5, 2026",
+          "source": "Mashable",
+          "link": "https://mashable.com/entertainment/wordle-today-answer-december-5-2026",
+          "published": "2026-12-05T10:14:06.000Z"
+        },
+        {
+          "title": "Fortnite launches its ‘next era’ with a new way to play",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+          "published": "2026-12-05T20:33:04.000Z"
+        },
+        {
+          "title": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
+          "source": "Forbes",
+          "link": "https://www.forbes.com/sites/paultassi/2026/12/05/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-key-question/",
+          "published": "2026-12-05T13:48:19.000Z"
         }
       ]
     },
@@ -158,34 +158,34 @@
       "title": "🤖 AI companies",
       "items": [
         {
-          "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-          "published": "2026-12-04T20:04:27.000Z"
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "source": "OpenAI",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "published": "2026-12-05T17:35:04.000Z"
         },
         {
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/ckreg03197ygo",
+          "published": "2026-12-05T20:56:26.000Z"
+        },
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "published": "2026-12-05T00:14:47.000Z"
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "published": "2026-12-05T20:22:40.000Z"
         },
         {
-          "title": "Is Anyone at Anthropic Listening?",
-          "source": "IEEE Spectrum",
-          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "published": "2026-12-04T14:00:40.000Z"
+          "title": "Anthropic and OpenAI Just Revealed What Spooked the NSA",
+          "source": "Inc.com",
+          "link": "https://www.inc.com/jason-aten/anthropic-and-openai-just-revealed-what-spooked-the-nsa/91447746",
+          "published": "2026-12-05T19:53:16.000Z"
         },
         {
-          "title": "Could $25,000 Invested in Anthropic Help You Retire Early?",
-          "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/could-25-000-invested-anthropic-005202659.html",
-          "published": "2026-12-05T00:52:00.000Z"
-        },
-        {
-          "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
-          "source": "Bloomberg.com",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
-          "published": "2026-12-04T19:08:43.000Z"
+          "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
+          "source": "WSJ",
+          "link": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a",
+          "published": "2026-12-05T21:28:00.000Z"
         }
       ]
     },
@@ -221,12 +221,6 @@
           "source": "Shopify Engineering",
           "link": "https://shopify.engineering/option-standardization",
           "published": "2026-12-04T13:51:58.000Z"
-        },
-        {
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "source": "OpenAI News",
-          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "published": "2026-12-04T00:00:00.000Z"
         }
       ]
     }
