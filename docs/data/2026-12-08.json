@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T04:01:24.986Z",
+  "overview": "• Eisenkot is moving to form a new Israeli government despite pushback from Netanyahu, while Britain pledged more long-range missiles to Ukraine during Zelenskyy's visit.\n• Tesla and SpaceX have ended merger talks that would have created the largest deal ever, as The New York Times agreed to buy Letterboxd for $330 million.\n• Nvidia, OpenAI, and Microsoft are uniting to form a consortium focused on making AI agents interoperable and more useful.\n• Meta is contributing Velox to the Linux Foundation, while GitHub highlighted Copilot Fusion as a top-ranked coding agent delivered at lower cost.",
+  "totalItems": 20,
+  "sections": [
+    {
+      "key": "top",
+      "title": "🔝 Top stories",
+      "items": []
+    },
+    {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": [
+        {
+          "title": "Eisenkot moves to form new Israeli government, but Netanyahu not giving up",
+          "source": "PBS",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGlEM3o1cFc4WGJFdEd0bkVwZGUtVlBzdWxfRXZtT2stRmdKRHJGQ0t6NlJHZ2EwUDZwRkVEWDB4ZU1TZUpLN0diSjRmLWlGWXdUTEE5cGpBZDdFbWtNczVJSHdzSmhabXNINWJiWVkwTlQyOHBJbmMyM2ZKdWwzR0tBYTNUSWJiNTUtTXZrMHpFUDMwRHRxNjM3SUNaQWFUa2UyNGVTcmY3d1U?oc=5",
+          "published": "2026-12-07T23:53:49.000Z"
+        },
+        {
+          "title": "French billionaire Bollore slapped on entering court as corruption trial begins",
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
+          "published": "2026-12-07T20:01:39.000Z"
+        },
+        {
+          "title": "German parties back unified candidate in state vote to block far-right AfD",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd",
+          "published": "2026-12-08T01:35:56.000Z"
+        },
+        {
+          "title": "Convicted murderer Jessica Lancini swaps places with daughter to escape Belgian prison in Haren",
+          "source": "ABC7 Los Angeles",
+          "link": "https://abc7.com/post/convicted-murderer-jessica-lancini-swaps-places-daughter-escape-belgian-prison-haren/20128062/",
+          "published": "2026-12-07T20:45:32.000Z"
+        },
+        {
+          "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+          "source": "AP News",
+          "link": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c",
+          "published": "2026-12-07T19:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "💼 Business",
+      "items": [
+        {
+          "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+          "published": "2026-12-08T01:53:29.000Z"
+        },
+        {
+          "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+          "source": "NBC News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5",
+          "published": "2026-12-07T23:33:13.000Z"
+        },
+        {
+          "title": "The New York Times is buying Letterboxd for $330 million",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+          "published": "2026-12-07T13:38:39.000Z"
+        },
+        {
+          "title": "In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html",
+          "published": "2026-12-08T01:58:55.000Z"
+        },
+        {
+          "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+          "published": "2026-12-07T12:45:02.000Z"
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "💻 Technology",
+      "items": []
+    },
+    {
+      "key": "ai",
+      "title": "🤖 AI companies",
+      "items": [
+        {
+          "title": "Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting",
+          "source": "WSJ",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHgxYVhWYWJHckhMR21HZ2JPVFdGR0loM29IZGItZl9BQ0w4NjAydGV2NjYxNVVJZDJkcXRaU2dYRXg5c1hhZWFPVEV5MjFCRXMtbFA2ekMyN1BtLWJ0T2lKcVNJZXJEMkhnTDBGVW1MV3gweFVxN19aeEpjVmhxQW5tU3hMQzlFaGl2NzBtSQ?oc=5",
+          "published": "2026-12-08T02:05:00.000Z"
+        },
+        {
+          "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+          "published": "2026-12-07T18:39:32.000Z"
+        },
+        {
+          "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+          "source": "Bloomberg.com",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+          "published": "2026-12-07T16:30:00.000Z"
+        },
+        {
+          "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
+          "source": "The Defiant",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5",
+          "published": "2026-12-08T00:47:21.000Z"
+        },
+        {
+          "title": "Why Anthropic Stock Was Falling Today",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEhhTDRGZWxDRlc0Nlh0MGNiQkUyc04xc2V1c0dxbHRwUFJJRWZDMHhfdXJuOEZBY3NTS2pPQV84UldpY1FQX3lzcUJSMEd2NEhsQUNYU0w1YjNWMnFxU3pNLW51d3JaT3I3SjV4VVRqdXp1T0tVaExnS1BuaktrUjIzdTM0T0NkaEkxbDBFVnlEVlBFUkJMTHdRcUEwR1U?oc=5",
+          "published": "2026-12-07T16:39:16.000Z"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "🔥 Reddit",
+      "items": []
+    },
+    {
+      "key": "engineering",
+      "title": "🛠️ Engineering blogs",
+      "items": [
+        {
+          "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+          "source": "Pinterest Engineering Blog",
+          "link": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4",
+          "published": "2026-12-07T20:01:01.000Z"
+        },
+        {
+          "title": "Meta Is Contributing Velox to the Linux Foundation",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+          "published": "2026-12-07T17:06:43.000Z"
+        },
+        {
+          "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+          "source": "Netflix TechBlog",
+          "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+          "published": "2026-12-07T17:01:02.000Z"
+        },
+        {
+          "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+          "published": "2026-12-07T17:00:57.000Z"
+        },
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "source": "The GitHub Blog",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "published": "2026-12-07T16:54:29.000Z"
+        }
+      ]
+    }
+  ]
+}

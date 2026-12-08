@@ -1,83 +1,47 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T04:02:07.634Z",
-  "overview": "• Middle East tensions escalated after an Israeli strike killed Hamas's military chief in Gaza, while a Houthi drone struck an iconic tower in Riyadh.\n• The U.S. military reported that another American aircraft brought down a U.S. F-16 jet near the Strait of Hormuz.\n• Wall Street launched a new era as U.S. stocks began 23-hour trading, while Asian markets signaled potential declines on AI concerns.\n• OpenAI and Anthropic are accelerating efforts against cryptography attacks as the NSA weighs new restrictions on AI-powered cryptography work.",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T04:01:24.986Z",
+  "overview": "• Eisenkot is moving to form a new Israeli government despite pushback from Netanyahu, while Britain pledged more long-range missiles to Ukraine during Zelenskyy's visit.\n• Tesla and SpaceX have ended merger talks that would have created the largest deal ever, as The New York Times agreed to buy Letterboxd for $330 million.\n• Nvidia, OpenAI, and Microsoft are uniting to form a consortium focused on making AI agents interoperable and more useful.\n• Meta is contributing Velox to the Linux Foundation, while GitHub highlighted Copilot Fusion as a top-ranked coding agent delivered at lower cost.",
   "totalItems": 20,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
-      "items": [
-        {
-          "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-          "source": "AP News",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-          "published": "2026-12-07T00:25:00.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Live Updates: Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office",
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dy1pTmpUVmN2S1BPLUJ0NXBzUDVMWUxYOFV3ZXdBaXFCb3E0dEthaG40dlpqbUhLRmR6MEVpOU1SbGJfYXE4c1dMd0R4S3hxejJINnJaYzduNzdSLXUtQ2R0dTQxWFhvMEs2akEwYWtyMHM?oc=5",
-          "published": "2026-12-07T03:33:00.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
-          "published": "2026-12-07T02:28:09.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Outrage grows over death of Brooklyn chef following subway attack",
-          "source": "NBC News",
-          "link": "https://www.nbcnews.com/news/us-news/daniel-dae-kim-mourns-chef-liang-jie-cai-subway-beating-rcna613093",
-          "published": "2026-12-06T17:14:00.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Why the GOP presidential primary is a \"jump ball\"",
-          "source": "Axios",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ySG1zUGZZajlDUWllUXcyWDA1Y1Vnd09nakZmYjVZQTFZUDVvTU56ZG9uNU5uTnlYSGVuMzJwYzAyZlZjOWRMcGhaZFE1SFIxQTBIdHRlZ3JVUVN0YWtYdTlHVmZ1YzJRR1dkdlotZUQ5OUdYVTFvV295MmpRZw?oc=5",
-          "published": "2026-12-06T22:52:56.000Z",
-          "outlets": 5
-        }
-      ]
+      "items": []
     },
     {
       "key": "geopolitics",
       "title": "🌍 Geopolitics",
       "items": [
         {
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "source": "Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
-          "published": "2026-12-07T02:37:30.000Z"
+          "title": "Eisenkot moves to form new Israeli government, but Netanyahu not giving up",
+          "source": "PBS",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGlEM3o1cFc4WGJFdEd0bkVwZGUtVlBzdWxfRXZtT2stRmdKRHJGQ0t6NlJHZ2EwUDZwRkVEWDB4ZU1TZUpLN0diSjRmLWlGWXdUTEE5cGpBZDdFbWtNczVJSHdzSmhabXNINWJiWVkwTlQyOHBJbmMyM2ZKdWwzR0tBYTNUSWJiNTUtTXZrMHpFUDMwRHRxNjM3SUNaQWFUa2UyNGVTcmY3d1U?oc=5",
+          "published": "2026-12-07T23:53:49.000Z"
         },
         {
-          "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-          "source": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-          "published": "2026-12-06T23:09:18.000Z"
-        },
-        {
-          "title": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term",
+          "title": "French billionaire Bollore slapped on entering court as corruption trial begins",
           "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHpmTnI1ZUl3SmVJRFZtSjlKWHVjd0t6M2JLRFlWVUNxTGVGb1VJVDhoMGxRZ0I4VGhPWmFRV3NPYmJZMkVWSzV4RjB3dkhpbGd6Nk96N25vNjVJdlQ2WDc5QV9IWmJLakE0X3ZLMWx2MktteEpWS3JVdXlBamN0S2lPQ0lUNnNTcTdOUUhaRE1TbU5fTGt2bWx4Q2xIZmY0aDhCeEdOOEV3N3FvWmo0cUtQTVEyaUU?oc=5",
-          "published": "2026-12-07T00:09:20.000Z"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
+          "published": "2026-12-07T20:01:39.000Z"
         },
         {
-          "title": "A Wartime Middle East Is Learning the Limits of American Power",
-          "source": "WSJ",
-          "link": "https://www.wsj.com/world/middle-east/a-wartime-middle-east-is-learning-the-limits-of-american-power-f9f4feb5",
-          "published": "2026-12-07T00:00:00.000Z"
+          "title": "German parties back unified candidate in state vote to block far-right AfD",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd",
+          "published": "2026-12-08T01:35:56.000Z"
         },
         {
-          "title": "Israeli strike kills Hamas military chief in Gaza",
-          "source": "NPR",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-          "published": "2026-12-06T14:55:35.000Z"
+          "title": "Convicted murderer Jessica Lancini swaps places with daughter to escape Belgian prison in Haren",
+          "source": "ABC7 Los Angeles",
+          "link": "https://abc7.com/post/convicted-murderer-jessica-lancini-swaps-places-daughter-escape-belgian-prison-haren/20128062/",
+          "published": "2026-12-07T20:45:32.000Z"
+        },
+        {
+          "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+          "source": "AP News",
+          "link": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c",
+          "published": "2026-12-07T19:05:00.000Z"
         }
       ]
     },
@@ -86,34 +50,34 @@
       "title": "💼 Business",
       "items": [
         {
-          "title": "US stocks begin 23-hour trading in new era for Wall Street",
+          "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+          "published": "2026-12-08T01:53:29.000Z"
+        },
+        {
+          "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+          "source": "NBC News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5",
+          "published": "2026-12-07T23:33:13.000Z"
+        },
+        {
+          "title": "The New York Times is buying Letterboxd for $330 million",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+          "published": "2026-12-07T13:38:39.000Z"
+        },
+        {
+          "title": "In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html",
+          "published": "2026-12-08T01:58:55.000Z"
+        },
+        {
+          "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
           "source": "Reuters",
-          "link": "https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/",
-          "published": "2026-12-07T02:42:15.000Z"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang showed \"complete disregard for U.S. security interests,\" lawmaker says",
-          "source": "CBS News",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjQ1V3lYYXlGV1cxR0RHM0ZlOVJPSEtQY3hPQkt6cURzY2o1ZG1nalhoQ1lubDNubnFWbEtoTWl5ZWVqWXFOVnRxU3lSQTBDU1hlUHFIT3drY0E2ZUZ3OTRlSjhNMGo5cU9KNXF5RkJzcEQxY1lmRWYzVWg4WGRId2dKNmhhQTU4MjRIajZRVUxGQU1QSjgw?oc=5",
-          "published": "2026-12-07T00:37:07.000Z"
-        },
-        {
-          "title": "Famed Roscoe's Chicken and Waffles suspends all California operations",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/money/food/2026/12/06/roscoes-chicken-and-waffles-suspends-operations/93120429007/",
-          "published": "2026-12-07T00:58:00.000Z"
-        },
-        {
-          "title": "NSA is weighing restrictions on AI-powered cryptography work",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN0R1ODhzU0tsOHViY2docFp5OHl4aDZQVXRCakh5Y2xSLTMyQ09qenR6dVA3RC1odFo4V18tV2p2amNzdDNycURVUGhBWlNJTjdXUjlxbGdCNkRQczJPOTV0eU1mR2h3bWNQaGNHV0h6a1Z0MklBNdIBfkFVX3lxTE0xdWVYcUFIMTVhWlJuMnFaQVgzSUlzdFNxUmtRZDlNVzhFOFZ3SXFFTkZ5Y2ViY1dFSHZxNWVudTlobGNGRGNsV003WHJ3SVduVU96Ulc2Tk9JcW9KN2NSU2lLX1M1d05mSUlKODktb3E1d09lRk5RRkxRUFE3UQ?oc=5",
-          "published": "2026-12-06T22:41:45.000Z"
-        },
-        {
-          "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap",
-          "source": "Bloomberg",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-          "published": "2026-12-07T02:30:00.000Z"
+          "link": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+          "published": "2026-12-07T12:45:02.000Z"
         }
       ]
     },
@@ -127,34 +91,34 @@
       "title": "🤖 AI companies",
       "items": [
         {
-          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-          "published": "2026-12-06T10:24:14.000Z"
+          "title": "Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting",
+          "source": "WSJ",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHgxYVhWYWJHckhMR21HZ2JPVFdGR0loM29IZGItZl9BQ0w4NjAydGV2NjYxNVVJZDJkcXRaU2dYRXg5c1hhZWFPVEV5MjFCRXMtbFA2ekMyN1BtLWJ0T2lKcVNJZXJEMkhnTDBGVW1MV3gweFVxN19aeEpjVmhxQW5tU3hMQzlFaGl2NzBtSQ?oc=5",
+          "published": "2026-12-08T02:05:00.000Z"
         },
         {
-          "title": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120.",
+          "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+          "published": "2026-12-07T18:39:32.000Z"
+        },
+        {
+          "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+          "source": "Bloomberg.com",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+          "published": "2026-12-07T16:30:00.000Z"
+        },
+        {
+          "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
+          "source": "The Defiant",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5",
+          "published": "2026-12-08T00:47:21.000Z"
+        },
+        {
+          "title": "Why Anthropic Stock Was Falling Today",
           "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckMxQl80cDFsX25nRWl0bEdsdXRYaUpuMTI3Z0VrY0FHZXF3REVzNnJVTFpwNURWeDc2RU5KNS1OV01wZzRXdFpjRW5NUVJoNmZyY2I5VU9Mb1VzU0FmSmpCNG5YTjNyaXFWZTdmR3RQdTI0emxINWZEUkMwNkdMbmlXNEdVdGdjcGJScE5aUklWeTc3Szd1UkRBX2M?oc=5",
-          "published": "2026-12-06T19:25:02.000Z"
-        },
-        {
-          "title": "Anthropic IPO six times oversubscribed: what retail investors can realistically expect",
-          "source": "investingLive",
-          "link": "https://investinglive.com/stocks/anthropic-ipo-six-times-oversubscribed-what-retail-investors-can-realistically-expect/",
-          "published": "2026-12-07T00:08:30.000Z"
-        },
-        {
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "source": "OpenAI",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
-          "published": "2026-12-05T17:35:04.000Z"
-        },
-        {
-          "title": "Citing safety concerns, Anthropic delays its next Claude model",
-          "source": "Mashable",
-          "link": "https://mashable.com/tech/anthropic-delaying-claude-plus-more-pressure-on-congress-ai-bill",
-          "published": "2026-12-06T16:45:09.000Z"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEhhTDRGZWxDRlc0Nlh0MGNiQkUyc04xc2V1c0dxbHRwUFJJRWZDMHhfdXJuOEZBY3NTS2pPQV84UldpY1FQX3lzcUJSMEd2NEhsQUNYU0w1YjNWMnFxU3pNLW51d3JaT3I3SjV4VVRqdXp1T0tVaExnS1BuaktrUjIzdTM0T0NkaEkxbDBFVnlEVlBFUkJMTHdRcUEwR1U?oc=5",
+          "published": "2026-12-07T16:39:16.000Z"
         }
       ]
     },
@@ -166,7 +130,38 @@
     {
       "key": "engineering",
       "title": "🛠️ Engineering blogs",
-      "items": []
+      "items": [
+        {
+          "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+          "source": "Pinterest Engineering Blog",
+          "link": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss----4c5a5f6279b6---4",
+          "published": "2026-12-07T20:01:01.000Z"
+        },
+        {
+          "title": "Meta Is Contributing Velox to the Linux Foundation",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+          "published": "2026-12-07T17:06:43.000Z"
+        },
+        {
+          "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+          "source": "Netflix TechBlog",
+          "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+          "published": "2026-12-07T17:01:02.000Z"
+        },
+        {
+          "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+          "published": "2026-12-07T17:00:57.000Z"
+        },
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "source": "The GitHub Blog",
+          "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "published": "2026-12-07T16:54:29.000Z"
+        }
+      ]
     }
   ]
 }
