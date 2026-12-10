@@ -1,162 +1,126 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T04:02:15.916Z",
-  "overview": "• A Houthi attack on Riyadh damaged the Saudi Kingdom Tower and injured 13 people, while conflict intensified with Afghanistan launching retaliatory strikes on Pakistan.\n• US authorities allege a Chinese CEO diverted Nvidia technology to China, as Nvidia rushes a key regulatory filing with fundraising at risk.\n• Xbox is making GTA VI playable directly on Samsung smart TVs without a console, while Apple targets a 2027 launch for a robotic HomeView speaker.\n• Google and DeepMind launched the Nano Banana 3 AI image generator, offering users precise creative control and custom style matching.",
-  "totalItems": 25,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T04:01:11.795Z",
+  "overview": "• Houthi forces struck a 99-story skyscraper in an escalation targeting prominent symbols of Saudi power.\n\n• Canada unveiled a new foreign policy strategy aimed at cutting its reliance on the United States.\n\n• Google is enabling its Gemini enterprise agent to tap into competitor models from OpenAI and Anthropic.\n\n• Attackers began exploiting a critical Microsoft vulnerability within hours of disclosure, while the company also moved to address longstanding complaints regarding Windows Search.",
+  "totalItems": 20,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
-      "items": [
-        {
-          "title": "How AOC Decided to Run for Senate Instead of for President",
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFk1eXlHenJzYUFHUTRtSWczRnNOdk5HLTRTQTFtRWxUUXdTbURJSENEVk81U0RtT3VUOXVsRHZDWkpvdUJTNC04ZDJ1Q3k0enEycEtEQm5rM0lxbDNoYUJKTXRUTTFIUjYydkxfbHZ4VGM4a3dUVzExNkpBNzBXdmlQeU4zOVZBeFFaRHJHdw?oc=5",
-          "published": "2026-12-08T23:37:52.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Senate GOP debuts funding patch to scuttle House ‘jam’",
-          "source": "Politico",
-          "link": "https://www.politico.com/live-updates/2026/12/08/congress/senate-gop-debuts-funding-patch-to-scuttle-house-jam-01200588",
-          "published": "2026-12-09T03:05:17.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/",
-          "published": "2026-12-08T20:54:29.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Steven Cheung, Trump’s combative communications director, is leaving",
-          "source": "The Washington Post",
-          "link": "https://www.washingtonpost.com/politics/2026/12/08/steven-cheung-depart-white-house/",
-          "published": "2026-12-09T01:58:45.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
-          "source": "WSJ",
-          "link": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c",
-          "published": "2026-12-08T16:23:00.000Z",
-          "outlets": 5
-        }
-      ]
+      "items": []
     },
     {
       "key": "geopolitics",
       "title": "🌍 Geopolitics",
       "items": [
         {
-          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/",
-          "published": "2026-12-09T02:13:32.000Z"
+          "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+          "published": "2026-12-09T21:00:08.000Z"
         },
         {
-          "title": "Syrians celebrate two years since ouster of Assad dynasty",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty",
-          "published": "2026-12-08T19:14:28.000Z"
+          "title": "On eve of coalition vote, hundreds protest Eisenkot’s emerging ‘government with terrorists’",
+          "source": "The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2FwbU92SGxXWXRIUk50QWxGcHcybGhfZHhtMzloamk1TVE1M3NPNlRIc2lBMWUwMWQwcXd3QUtweVdmSGxud09icWpjdm9VekIyUWVRZXBTc2FNWHlZcnRMTndwdWQwcWFiaWRyZ0RWdEtXaWFQNG10N2NZLWcza24zeVVfdzA2aC03TTVzRFRHV1Y2SnNFMjhHOVBPcDZreE1WX0tvWUkwQTNvRkNsZUprekJwQnVUV3fSAb8BQVVfeXFMTkRidGM5QlFMbmZSTWlVcnd4eUJBZndVQVNuTjBIOENYZ2l3SFlqUU0ydFA1QzM4QWFvWFZkV21hQmhoRk9saC1rZVAwSGZzVW1fNDVybXhWX0NQaDlFb1ZjNFhfUjN3ZEd5Q21iUTl5Ri1VMGlQeTlCUjdvck5mMXJXSXZlUWdXOFFmU2dTQ0FXTzYxbEhLdk5aNGNOUmxfQjI3N0FmOHloZTl5YUxNV2gtRmR0RFJnbWhUNWVpRDQ?oc=5",
+          "published": "2026-12-09T22:40:37.000Z"
         },
         {
-          "title": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
-          "source": "France 24",
-          "link": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
-          "published": "2026-12-09T00:33:27.000Z"
+          "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
+          "source": "The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
+          "published": "2026-12-10T01:43:08.000Z"
         },
         {
-          "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
-          "source": "Defense News",
-          "link": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-          "published": "2026-12-08T17:09:06.000Z"
+          "title": "Marco Rubio leaves door open for White House bid",
+          "source": "Politico",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcE1JZkJGNVpyLUJuQjcwYW12UWtGczBCeE9pS0JqRUg1WTRoMndxNlAtdHF3MWxIVFk2d2lZSmFQai1ZTkRwRDYxY3QxbkpZaUFCQ2NkaDFmR245dmg5eUk1dmVjbDhIenNoV0NrY3Y5clQ3NmQwa3VlS2VCQXNRV3pn?oc=5",
+          "published": "2026-12-09T19:47:00.000Z"
         },
         {
-          "title": "Russia is targeting London's global finance hub, experts say, and it could impact \"ordinary American citizens\"",
-          "source": "CBS News",
-          "link": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-          "published": "2026-12-08T16:41:00.000Z"
+          "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech",
+          "source": "AP News",
+          "link": "https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8",
+          "published": "2026-12-09T19:48:59.000Z"
         }
       ]
     },
     {
       "key": "business",
       "title": "💼 Business",
-      "items": [
-        {
-          "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
-          "published": "2026-12-09T02:44:48.000Z"
-        },
-        {
-          "title": "Futures Fall; Trump Makes This Demand With Fed Decision Due",
-          "source": "Investor's Business Daily",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/",
-          "published": "2026-12-09T00:54:00.000Z"
-        },
-        {
-          "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-          "source": "Barron's",
-          "link": "https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d",
-          "published": "2026-12-08T21:10:00.000Z"
-        },
-        {
-          "title": "Lululemon to eliminate 53 jobs, many in Portland, as it exits footwear business",
-          "source": "OregonLive.com",
-          "link": "https://www.oregonlive.com/business/2026/12/lululemon-to-eliminate-53-jobs-many-in-portland-as-it-exits-footwear-business.html",
-          "published": "2026-12-08T23:19:00.000Z"
-        },
-        {
-          "title": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
-          "source": "Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFZIUnppNEY4YXdNRUx6UHBVNjd5Q2lvS1plRVp0RWtDb2o3WkxFLWhacXBnY1lUaV9FWi1GbmRrYng4VGI5TnJ6Y3o3U2FFQk90ZXN5aFBBTWw0ZTNFTDNKTGFYcDlNcVVQM0dsVHIzVGI0TXRGR29MOGFHVHNTeUxjRGxJdm1ReUk3d3ZpOHdqNkk1R0JwTnF1aHpaNG5lYmU5ZlRsM2JKNzg4Sm1jNQ?oc=5",
-          "published": "2026-12-09T01:22:00.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "key": "technology",
       "title": "💻 Technology",
       "items": [
         {
-          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-          "published": "2026-12-08T17:00:00.000Z"
+          "title": "Yeah, the thing is… So, hmm… In the book, uh… It’s just that...",
+          "source": "Kottke.org",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QdzhveWdrdUI2VGNjcjZaRHk0Yi02Mjhpci1WV1lmT2lBUG9LaVFudHBMbGZYYnV1NzBxUmpPMzhZeXVJR0VzY0kwOVlCOEFSZkZNRFc4b1M?oc=5",
+          "published": "2026-12-08T19:53:09.000Z"
         },
         {
-          "title": "A New Health Band Built For Seniors Is Coming Out In 2027",
-          "source": "BGR",
-          "link": "https://www.bgr.com/2340068/luffu-link-health-tracker-explained/",
-          "published": "2026-12-09T00:17:00.000Z"
+          "title": "iOS 27.3 gives Apple’s Calendar app convenient new advantage",
+          "source": "9to5Mac",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUdWNEJjMC00M05xb2J6MnM4dFQ3SkZxc2ZFRV9EcmdCdnpJZG5kWHpaN002ZVVTMnlNVlVMVkd4cVNremlkNnZybDlINDZvNlhrMHpMSFBYcTMwekVvMnhSQ2lMZmJoWHZUcHlvM2t1WFR0UVRhalQxS3ZnaWREbGttNmNmM0h1ZUtTRGJoRnhrSjhqS3c?oc=5",
+          "published": "2026-12-08T16:42:00.000Z"
         },
         {
-          "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
-          "source": "Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
-          "published": "2026-12-08T20:12:46.000Z"
+          "title": "Microsoft finally addresses years of complaints about Windows Search",
+          "source": "Ars Technica",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlualZKV2MtTjM3UF8zRS16cFdxZXJteUNHLWphcGctMW1HY252Z0hpRHoxVFZsOUNpd2lZRXcwQ2o2R19PYVlfYVdWTGF5eXc1T0hUUjd5MlVsMXdIUVkxQnlucDJhck9vNV9BenR6RExJQWVEcDQ4MmNOT001SHRNTUFLUjZBX2lSRmRiSzBjQXNCSkpyblJsQkVsQ2RPdmVwdGEzS0dzUEFIcXc?oc=5",
+          "published": "2026-12-09T22:18:23.000Z"
         },
         {
-          "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
-          "published": "2026-12-08T20:31:25.000Z"
+          "title": "‘Marathon’ Sees 10x Playercount Jump With PvE, TDM Symbiosis Launch",
+          "source": "Forbes",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjk1WEppc3VHMk5aTDVoN3FsVG90a3BxU3drSGFJd1BXeGEtQWdWVnBSWWVrX0p0UUxSaTVrQVZPMXNDMzUxMk56WDBMNDRYYm9NUExnd01tNm5wMHM0N2ljaUFkTlB2cm9rRnFHTGVoRGtzMUtyX0xKaDRsNUZJUlNNMFNVNlBET0dWdW9NaDdjQW1iXzNIbkJOQ3l4bzViQktGeVRYamZvbXJRUnpYT0FWLWJCdw?oc=5",
+          "published": "2026-12-09T14:00:48.000Z"
         },
         {
-          "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-          "published": "2026-12-08T18:14:38.000Z"
+          "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure",
+          "source": "Cybersecurity Dive",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnBNNXNza3ZMYzd4MEVSOXl4ZlhaM0lZcEROWDNlSGV1MHpkNzBqVFFJUXBvWUQtazVKUk1EVEgxYUJ0V0dpN0o3UDhqb1pLSzZ1SlhVNmUxd3pWbHZYT3JXdmVyaEd2czlzSjlPNzQwOFdYSDF5dGkzYURqSFRHVWlpVGM0LXN5dFhxdHFiWGhQbThBYWRlQU00RElHWkh1S0NpWVNoMDZyUQ?oc=5",
+          "published": "2026-12-09T16:59:34.000Z"
         }
       ]
     },
     {
       "key": "ai",
       "title": "🤖 AI companies",
-      "items": []
+      "items": [
+        {
+          "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5",
+          "published": "2026-12-09T20:08:15.000Z"
+        },
+        {
+          "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
+          "source": "Bloomberg.com",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+          "published": "2026-12-10T02:05:00.000Z"
+        },
+        {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+          "published": "2026-12-09T13:08:04.000Z"
+        },
+        {
+          "title": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models",
+          "source": "Axios",
+          "link": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+          "published": "2026-12-09T14:23:30.000Z"
+        },
+        {
+          "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-anthropics-stock-price-end-205001568.html",
+          "published": "2026-12-09T20:50:01.000Z"
+        }
+      ]
     },
     {
       "key": "reddit",
@@ -168,34 +132,34 @@
       "title": "🛠️ Engineering blogs",
       "items": [
         {
-          "title": "Secure your repository in two minutes with gh secure",
+          "title": "GitHub availability report: November 2026",
           "source": "The GitHub Blog",
-          "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-          "published": "2026-12-08T20:06:26.000Z"
+          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+          "published": "2026-12-10T01:36:41.000Z"
         },
         {
-          "title": "Making sites using Cloudflare easier to find",
+          "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
           "source": "Cloudflare Blog",
-          "link": "https://blog.cloudflare.com/ai-discovery/",
-          "published": "2026-12-08T19:06:08.000Z"
+          "link": "https://blog.cloudflare.com/new-security-audit-skill/",
+          "published": "2026-12-09T20:27:24.000Z"
         },
         {
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/vulnerability-response-with-ai",
-          "published": "2026-12-08T18:00:00.000Z"
+          "title": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI",
+          "source": "Dropbox Tech Blog",
+          "link": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
+          "published": "2026-12-09T20:00:00.000Z"
         },
         {
-          "title": "Nano Banana 3 brings precise creative control to your images",
-          "source": "Google DeepMind News",
-          "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "published": "2026-12-08T14:20:38.000Z"
+          "title": "Battery Life Engineering for AI Glasses",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+          "published": "2026-12-09T18:45:05.000Z"
         },
         {
-          "title": "90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust",
-          "source": "Shopify Engineering",
-          "link": "https://shopify.engineering/rust",
-          "published": "2026-12-08T13:57:57.000Z"
+          "title": "Creative coding from algoraves to quantum computing",
+          "source": "The GitHub Blog",
+          "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+          "published": "2026-12-09T18:29:37.000Z"
         }
       ]
     }
