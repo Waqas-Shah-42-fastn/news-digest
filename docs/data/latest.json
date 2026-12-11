@@ -1,88 +1,124 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T04:01:11.795Z",
-  "overview": "• Houthi forces struck a 99-story skyscraper in an escalation targeting prominent symbols of Saudi power.\n\n• Canada unveiled a new foreign policy strategy aimed at cutting its reliance on the United States.\n\n• Google is enabling its Gemini enterprise agent to tap into competitor models from OpenAI and Anthropic.\n\n• Attackers began exploiting a critical Microsoft vulnerability within hours of disclosure, while the company also moved to address longstanding complaints regarding Windows Search.",
-  "totalItems": 20,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T04:02:06.002Z",
+  "overview": "• Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s new leader following a decisive vote in the Knesset.\n• Nvidia shares dropped and market futures slid following new risk disclosures and Jensen Huang’s contentious classified congressional testimony.\n• Microsoft has released an emergency fix to patch a critical software vulnerability that is currently under active attack.\n• Anthropic reported that potential catastrophic risks stemming from automated artificial intelligence research are now considered uncertain.",
+  "totalItems": 25,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
-      "items": []
-    },
-    {
-      "key": "geopolitics",
-      "title": "🌍 Geopolitics",
       "items": [
         {
-          "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
-          "source": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
-          "published": "2026-12-09T21:00:08.000Z"
+          "title": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+          "source": "NBC News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyckYzZHJGNTROajQ4UWdOZ014WE42ZXhOSFhmeU5HeUNpYTdzeDdpMnpSdnoxU21MbjkzTFdQdVJOeVFSamNLUENuQXdoUWhpMFdFM2tBalBkUVhpb2UtQ1RkaWgxVVFnY3NNeGNIbzdNaFluRE1iZHNwbzl2RV9WdDdvSFRoMHRrSERPWXdsOENOTjlTNTB6bXI5WQ?oc=5",
+          "published": "2026-12-10T23:54:47.000Z",
+          "outlets": 5
         },
         {
-          "title": "On eve of coalition vote, hundreds protest Eisenkot’s emerging ‘government with terrorists’",
-          "source": "The Times of Israel",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2FwbU92SGxXWXRIUk50QWxGcHcybGhfZHhtMzloamk1TVE1M3NPNlRIc2lBMWUwMWQwcXd3QUtweVdmSGxud09icWpjdm9VekIyUWVRZXBTc2FNWHlZcnRMTndwdWQwcWFiaWRyZ0RWdEtXaWFQNG10N2NZLWcza24zeVVfdzA2aC03TTVzRFRHV1Y2SnNFMjhHOVBPcDZreE1WX0tvWUkwQTNvRkNsZUprekJwQnVUV3fSAb8BQVVfeXFMTkRidGM5QlFMbmZSTWlVcnd4eUJBZndVQVNuTjBIOENYZ2l3SFlqUU0ydFA1QzM4QWFvWFZkV21hQmhoRk9saC1rZVAwSGZzVW1fNDVybXhWX0NQaDlFb1ZjNFhfUjN3ZEd5Q21iUTl5Ri1VMGlQeTlCUjdvck5mMXJXSXZlUWdXOFFmU2dTQ0FXTzYxbEhLdk5aNGNOUmxfQjI3N0FmOHloZTl5YUxNV2gtRmR0RFJnbWhUNWVpRDQ?oc=5",
-          "published": "2026-12-09T22:40:37.000Z"
-        },
-        {
-          "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
-          "source": "The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
-          "published": "2026-12-10T01:43:08.000Z"
-        },
-        {
-          "title": "Marco Rubio leaves door open for White House bid",
-          "source": "Politico",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcE1JZkJGNVpyLUJuQjcwYW12UWtGczBCeE9pS0JqRUg1WTRoMndxNlAtdHF3MWxIVFk2d2lZSmFQai1ZTkRwRDYxY3QxbkpZaUFCQ2NkaDFmR245dmg5eUk1dmVjbDhIenNoV0NrY3Y5clQ3NmQwa3VlS2VCQXNRV3pn?oc=5",
-          "published": "2026-12-09T19:47:00.000Z"
-        },
-        {
-          "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech",
+          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
           "source": "AP News",
-          "link": "https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8",
-          "published": "2026-12-09T19:48:59.000Z"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JuWmd4WHBZMUkyT2JFQTEyeFRtVFpVMVhnVk9rOFkyMlNMb3JYUDlWZzVWSTVSZ1F3azU0c2VhSUlQT0NyWHBDQjd4Si01dnFBMUFFQmhtandnMk45SXlhTFpPczRqQUxBZTE0VWNpZlR0dXlrVUtKSFp3RkZUOW5zczdqN2I4clYxaXdBNUNKaHZNMXVKWFA2MA?oc=5",
+          "published": "2026-12-10T20:02:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Why Trump is targeting the American Bar Association",
+          "source": "CNN",
+          "link": "https://www.cnn.com/2026/12/10/politics/trump-american-bar-association",
+          "published": "2026-12-10T19:26:36.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Judge excuses 13-year-old suspect from court in Jacky Liang murder case, denies request for locked detention",
+          "source": "FOX 5 New York",
+          "link": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating",
+          "published": "2026-12-10T19:41:16.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "70-year-old Linda Beall found dead after going missing, Garland Co. officials confirm",
+          "source": "KATV",
+          "link": "https://katv.com/news/local/70-year-old-linda-beall-found-dead-after-going-missing-garland-co-officials-confirm",
+          "published": "2026-12-11T00:54:16.000Z",
+          "outlets": 5
         }
       ]
     },
     {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": []
+    },
+    {
       "key": "business",
       "title": "💼 Business",
-      "items": []
+      "items": [
+        {
+          "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+          "source": "WIRED",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDlBTjZLb25NLTFzVnlrSXhjNi11QkVnWUhwSFQ4UkwxZExleTVPTExHemVTekxiWFNYVjNBRFlrT3pTSWtZbF9zZkFQR3pNYUMwaWVUcEhnd0tzMF9EOGRPUng2VFU4bFd3SWpFeDNqUnpSUkdLVXgtemZxZlV0eTlTdVJqby1mcW5PdGROWldWR1dYbER1UEcxd2hVajZIZW5YNmtmaw?oc=5",
+          "published": "2026-12-10T23:21:00.000Z"
+        },
+        {
+          "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
+          "published": "2026-12-11T03:29:00.000Z"
+        },
+        {
+          "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+          "source": "AP News",
+          "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+          "published": "2026-12-11T00:53:00.000Z"
+        },
+        {
+          "title": "Nvidia Stock Falls Anew After Disclosure Of Risks",
+          "source": "Investor's Business Daily",
+          "link": "https://www.investors.com/news/technology/nvidia-stock-falls-anew-after-disclosure-of-risks/",
+          "published": "2026-12-10T21:22:00.000Z"
+        },
+        {
+          "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
+          "source": "WSJ",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3pQZjExRk9ZRXV4RkNMMkp0ME1zYU1DWU9ZM1kzTFpZOFQxSXpiNFI0X3RyZGdEUnVubHdqM2JiTGFXMEJ4S3VnS0FrdzV2YW9kLWFBRFBYdnVaQllFSnNUTGtKUGs5emZYVVZiQWZlQmFSdEl0RU8wdnpOMWZwY0tXR0RCUkVEdE1jUFFaODM?oc=5",
+          "published": "2026-12-10T21:21:00.000Z"
+        }
+      ]
     },
     {
       "key": "technology",
       "title": "💻 Technology",
       "items": [
         {
-          "title": "Yeah, the thing is… So, hmm… In the book, uh… It’s just that...",
-          "source": "Kottke.org",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QdzhveWdrdUI2VGNjcjZaRHk0Yi02Mjhpci1WV1lmT2lBUG9LaVFudHBMbGZYYnV1NzBxUmpPMzhZeXVJR0VzY0kwOVlCOEFSZkZNRFc4b1M?oc=5",
-          "published": "2026-12-08T19:53:09.000Z"
+          "title": "The Game Awards 2026: All the biggest news and trailers",
+          "source": "The Verge",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5",
+          "published": "2026-12-11T00:30:09.000Z"
         },
         {
-          "title": "iOS 27.3 gives Apple’s Calendar app convenient new advantage",
-          "source": "9to5Mac",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUdWNEJjMC00M05xb2J6MnM4dFQ3SkZxc2ZFRV9EcmdCdnpJZG5kWHpaN002ZVVTMnlNVlVMVkd4cVNremlkNnZybDlINDZvNlhrMHpMSFBYcTMwekVvMnhSQ2lMZmJoWHZUcHlvM2t1WFR0UVRhalQxS3ZnaWREbGttNmNmM0h1ZUtTRGJoRnhrSjhqS3c?oc=5",
-          "published": "2026-12-08T16:42:00.000Z"
-        },
-        {
-          "title": "Microsoft finally addresses years of complaints about Windows Search",
+          "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
           "source": "Ars Technica",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlualZKV2MtTjM3UF8zRS16cFdxZXJteUNHLWphcGctMW1HY252Z0hpRHoxVFZsOUNpd2lZRXcwQ2o2R19PYVlfYVdWTGF5eXc1T0hUUjd5MlVsMXdIUVkxQnlucDJhck9vNV9BenR6RExJQWVEcDQ4MmNOT001SHRNTUFLUjZBX2lSRmRiSzBjQXNCSkpyblJsQkVsQ2RPdmVwdGEzS0dzUEFIcXc?oc=5",
-          "published": "2026-12-09T22:18:23.000Z"
+          "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+          "published": "2026-12-10T17:25:57.000Z"
         },
         {
-          "title": "‘Marathon’ Sees 10x Playercount Jump With PvE, TDM Symbiosis Launch",
-          "source": "Forbes",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjk1WEppc3VHMk5aTDVoN3FsVG90a3BxU3drSGFJd1BXeGEtQWdWVnBSWWVrX0p0UUxSaTVrQVZPMXNDMzUxMk56WDBMNDRYYm9NUExnd01tNm5wMHM0N2ljaUFkTlB2cm9rRnFHTGVoRGtzMUtyX0xKaDRsNUZJUlNNMFNVNlBET0dWdW9NaDdjQW1iXzNIbkJOQ3l4bzViQktGeVRYamZvbXJRUnpYT0FWLWJCdw?oc=5",
-          "published": "2026-12-09T14:00:48.000Z"
+          "title": "Microsoft issues emergency fix for critical flaw under active attack",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/",
+          "published": "2026-12-11T00:26:09.000Z"
         },
         {
-          "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure",
-          "source": "Cybersecurity Dive",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnBNNXNza3ZMYzd4MEVSOXl4ZlhaM0lZcEROWDNlSGV1MHpkNzBqVFFJUXBvWUQtazVKUk1EVEgxYUJ0V0dpN0o3UDhqb1pLSzZ1SlhVNmUxd3pWbHZYT3JXdmVyaEd2czlzSjlPNzQwOFdYSDF5dGkzYURqSFRHVWlpVGM0LXN5dFhxdHFiWGhQbThBYWRlQU00RElHWkh1S0NpWVNoMDZyUQ?oc=5",
-          "published": "2026-12-09T16:59:34.000Z"
+          "title": "Google's AI-powered smart glasses go on sale through Gentle Monster, Warby Parker (GOOG:NASDAQ)",
+          "source": "Seeking Alpha",
+          "link": "https://seekingalpha.com/news/4681208-googles-ai-powered-smart-glasses-go-on-sale-through-gentle-monster-warby-parker",
+          "published": "2026-12-10T14:23:58.000Z"
+        },
+        {
+          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+          "source": "TechCrunch",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREpjQzRxdGk1LWtCYVNGSHpMVDNWc1NrdVJmZ3lqVVpmZ0h5MmVsSlVHTDBRa3dTMTJ4Vld4dnVDNm1kZl9wbEV6TXFpd2VyckkyLXdsNUZrTnhVZlJXWVZIZFdxQjVxWF9LRU1TWGZxUVlyeWcwc3AzcTI5a2xjckhJYkxOM1FwRnNGOTZiSy16NHV6NG5vMEpwUUJpTDlWczBFVXRvUQ?oc=5",
+          "published": "2026-12-10T15:20:13.000Z"
         }
       ]
     },
@@ -91,34 +127,34 @@
       "title": "🤖 AI companies",
       "items": [
         {
-          "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5",
-          "published": "2026-12-09T20:08:15.000Z"
+          "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
+          "published": "2026-12-11T01:53:49.000Z"
         },
         {
-          "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
-          "source": "Bloomberg.com",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
-          "published": "2026-12-10T02:05:00.000Z"
+          "title": "MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing”",
+          "source": "Hyperallergic",
+          "link": "https://hyperallergic.com/moma-to-host-openai-holiday-party-as-scrutiny-grows-over-tech-artwashing/",
+          "published": "2026-12-10T23:52:50.000Z"
         },
         {
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "source": "BBC",
-          "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-          "published": "2026-12-09T13:08:04.000Z"
+          "title": "Anthropic, OpenAI employees with newfound wealth want family compounds, often with $10M–$20M budgets",
+          "source": "Fortune",
+          "link": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
+          "published": "2026-12-10T20:01:00.000Z"
         },
         {
-          "title": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models",
-          "source": "Axios",
-          "link": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
-          "published": "2026-12-09T14:23:30.000Z"
+          "title": "How to get free AI support from OpenAI for your small business – in 18 US states",
+          "source": "ZDNET",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUmVkVkdwMWM4czRXdExVN3dYRXZSelYtT1BsWkZUaGJsOGYxS29qZHVpa2dzbmVWUU9kRkgxMTlEMVJDUkpnOFl1SE1kOUppeTNFTnJxRnBMZFZPQnROMzZaaGtFQS1GZXVSbVJyZnVXVkVTaTRNclFxalBrZDNUV1ExZldVejlhWUdFYWx3?oc=5",
+          "published": "2026-12-11T02:19:23.000Z"
         },
         {
-          "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
-          "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-anthropics-stock-price-end-205001568.html",
-          "published": "2026-12-09T20:50:01.000Z"
+          "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO",
+          "source": "ADWEEK",
+          "link": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+          "published": "2026-12-10T23:18:00.000Z"
         }
       ]
     },
@@ -132,34 +168,34 @@
       "title": "🛠️ Engineering blogs",
       "items": [
         {
-          "title": "GitHub availability report: November 2026",
+          "title": "Update on the May 2026 GitHub security incident",
           "source": "The GitHub Blog",
-          "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-          "published": "2026-12-10T01:36:41.000Z"
+          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "published": "2026-12-10T22:01:44.000Z"
         },
         {
-          "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-          "source": "Cloudflare Blog",
-          "link": "https://blog.cloudflare.com/new-security-audit-skill/",
-          "published": "2026-12-09T20:27:24.000Z"
-        },
-        {
-          "title": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI",
-          "source": "Dropbox Tech Blog",
-          "link": "https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi",
-          "published": "2026-12-09T20:00:00.000Z"
-        },
-        {
-          "title": "Battery Life Engineering for AI Glasses",
+          "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
           "source": "Engineering at Meta",
-          "link": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
-          "published": "2026-12-09T18:45:05.000Z"
+          "link": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+          "published": "2026-12-10T18:00:32.000Z"
         },
         {
-          "title": "Creative coding from algoraves to quantum computing",
-          "source": "The GitHub Blog",
-          "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-          "published": "2026-12-09T18:29:37.000Z"
+          "title": "Accurate, robust transcription for real-world audio",
+          "source": "Google DeepMind News",
+          "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "published": "2026-12-10T17:06:40.000Z"
+        },
+        {
+          "title": "Investing in San Francisco",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/investing-in-san-francisco-housing",
+          "published": "2026-12-10T15:00:00.000Z"
+        },
+        {
+          "title": "What we learned from scaling Git to 40 million repos in 3 months",
+          "source": "Cloudflare Blog",
+          "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+          "published": "2026-12-10T14:02:57.000Z"
         }
       ]
     }
