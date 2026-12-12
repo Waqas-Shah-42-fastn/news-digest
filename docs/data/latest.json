@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T04:02:06.002Z",
-  "overview": "• Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s new leader following a decisive vote in the Knesset.\n• Nvidia shares dropped and market futures slid following new risk disclosures and Jensen Huang’s contentious classified congressional testimony.\n• Microsoft has released an emergency fix to patch a critical software vulnerability that is currently under active attack.\n• Anthropic reported that potential catastrophic risks stemming from automated artificial intelligence research are now considered uncertain.",
-  "totalItems": 25,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T04:01:30.447Z",
+  "overview": "• The Pentagon sounded alarms after China flaunted humanoid robot soldiers, while Eisenkot pledged a new chapter for Israel as he rose to power.\n• Texas power demand could triple over the next six years driven by a boom in data centers, according to the grid operator.\n• Android 18 Beta 1 is laying the groundwork for a standard wireless charging interface across any Android phone.\n• OpenAI unveiled its new GPT-6.3 Astra model and is eyeing an early 2027 IPO following Anthropic's successful debut.",
+  "totalItems": 30,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
       "items": [
         {
-          "title": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+          "title": "Deadly shooting at Milwaukee Islamic center was \"targeted attack on Muslim community,\" police say; suspect dead",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+          "published": "2026-12-12T01:42:29.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Senate moves closer to averting US government shutdown",
+          "source": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
+          "published": "2026-12-12T02:16:56.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating",
           "source": "NBC News",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyckYzZHJGNTROajQ4UWdOZ014WE42ZXhOSFhmeU5HeUNpYTdzeDdpMnpSdnoxU21MbjkzTFdQdVJOeVFSamNLUENuQXdoUWhpMFdFM2tBalBkUVhpb2UtQ1RkaWgxVVFnY3NNeGNIbzdNaFluRE1iZHNwbzl2RV9WdDdvSFRoMHRrSERPWXdsOENOTjlTNTB6bXI5WQ?oc=5",
-          "published": "2026-12-10T23:54:47.000Z",
+          "link": "https://www.nbcnews.com/news/us-news/national-jacky-liang-day-rallies-nationwide-rcna614087",
+          "published": "2026-12-11T19:17:52.000Z",
           "outlets": 5
         },
         {
-          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
-          "source": "AP News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JuWmd4WHBZMUkyT2JFQTEyeFRtVFpVMVhnVk9rOFkyMlNMb3JYUDlWZzVWSTVSZ1F3azU0c2VhSUlQT0NyWHBDQjd4Si01dnFBMUFFQmhtandnMk45SXlhTFpPczRqQUxBZTE0VWNpZlR0dXlrVUtKSFp3RkZUOW5zczdqN2I4clYxaXdBNUNKaHZNMXVKWFA2MA?oc=5",
-          "published": "2026-12-10T20:02:00.000Z",
+          "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzdpY2dBZ2VaVmFWRWhmWG4zcHV0dm5IU3BNWF92TFI2N3BhRE13ejlWcVVCbzlkTnBiejRKc3VzcVJObXN2WTJlZGtqaU9sMXpQNGFtVDVabVJPUkxVaTB0QmgzQjBSc2wxWkEzQU04YTI2VWt3bjZySW5SUmd6dFFST3BPXzJnM3ZZ?oc=5",
+          "published": "2026-12-11T22:44:54.000Z",
           "outlets": 5
         },
         {
-          "title": "Why Trump is targeting the American Bar Association",
-          "source": "CNN",
-          "link": "https://www.cnn.com/2026/12/10/politics/trump-american-bar-association",
-          "published": "2026-12-10T19:26:36.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Judge excuses 13-year-old suspect from court in Jacky Liang murder case, denies request for locked detention",
-          "source": "FOX 5 New York",
-          "link": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating",
-          "published": "2026-12-10T19:41:16.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "70-year-old Linda Beall found dead after going missing, Garland Co. officials confirm",
-          "source": "KATV",
-          "link": "https://katv.com/news/local/70-year-old-linda-beall-found-dead-after-going-missing-garland-co-officials-confirm",
-          "published": "2026-12-11T00:54:16.000Z",
+          "title": "Harry and Meghan among millions whose passport data may have been breached",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
+          "published": "2026-12-11T23:28:50.000Z",
           "outlets": 5
         }
       ]
@@ -48,41 +48,72 @@
     {
       "key": "geopolitics",
       "title": "🌍 Geopolitics",
-      "items": []
+      "items": [
+        {
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cxq6e15l223vo",
+          "published": "2026-12-11T23:37:14.000Z"
+        },
+        {
+          "title": "Pentagon sounds alarm after China flaunts humanoid robot soldiers and AI-powered weapons",
+          "source": "The Independent",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGhoeU9KN1lxTlliWVdHSlpWOFN1Slk5d0dNbWhwWnRkLTBqcWh0TWFxVmRYN0V3VUROWmNkOWU5MkVMQWhwR2UyX3F5clpzV1lsWU91NmZzZXVPaDh5QkVTZHNldVg5dU1sbFdHLXJqRTBHeUVGTUJIbmM4VVhVU2x5YlZNWm01cWlodGNncUVYUjRzcDMyZDdZWVhIUjRNSW5rWGtRVEN4Wl9U?oc=5",
+          "published": "2026-12-11T09:07:00.000Z"
+        },
+        {
+          "title": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
+          "source": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdndiQUF1akJBd0pFd2MtWVI5WFRleEYtalpqZnJ0ZW03UExHV2FqTFBKTU52cWpQdGhWRHNQQVNjM0FsMEJKN2sxRTRja0xuamRtRk84SWtYTHJwcEdpUXVLUTVWeXFVZlNEM0FaOFo4RzNITWFobHh4bkhBR19PUkhGNFZtNkgzQTVlWERBUG1Ma1hzR3V1MFV1al9McEw5eGJ1aGE4eUhoNDhsV2dvSWxQRVFnRVhOZ2h3Yg?oc=5",
+          "published": "2026-12-11T16:17:59.000Z"
+        },
+        {
+          "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
+          "published": "2026-12-11T21:35:59.000Z"
+        },
+        {
+          "title": "What Was the Cause of Death for Punch, the Beloved Viral Monkey?",
+          "source": "TODAY.com",
+          "link": "https://www.today.com/health/news/punch-monkey-cause-death-explained-rcna614072",
+          "published": "2026-12-11T17:10:51.000Z"
+        }
+      ]
     },
     {
       "key": "business",
       "title": "💼 Business",
       "items": [
         {
-          "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-          "source": "WIRED",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDlBTjZLb25NLTFzVnlrSXhjNi11QkVnWUhwSFQ4UkwxZExleTVPTExHemVTekxiWFNYVjNBRFlrT3pTSWtZbF9zZkFQR3pNYUMwaWVUcEhnd0tzMF9EOGRPUng2VFU4bFd3SWpFeDNqUnpSUkdLVXgtemZxZlV0eTlTdVJqby1mcW5PdGROWldWR1dYbER1UEcxd2hVajZIZW5YNmtmaw?oc=5",
-          "published": "2026-12-10T23:21:00.000Z"
+          "title": "Jensen Huang had another bad day in Congress",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "published": "2026-12-11T15:59:27.000Z"
         },
         {
-          "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
+          "title": "Principal Financial 401(k)s remain inaccessible for 9th straight day. Some customers are suing.",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
+          "published": "2026-12-11T21:35:00.000Z"
+        },
+        {
+          "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
           "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
-          "published": "2026-12-11T03:29:00.000Z"
+          "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+          "published": "2026-12-11T21:43:06.000Z"
         },
         {
-          "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-          "source": "AP News",
-          "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
-          "published": "2026-12-11T00:53:00.000Z"
+          "title": "Texas power demand could triple over next six years on data center boom, grid operator says",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/business/energy/ercot-review-texas-data-centers-disqualifies-18-projects-2026-12-11/",
+          "published": "2026-12-11T18:22:15.000Z"
         },
         {
-          "title": "Nvidia Stock Falls Anew After Disclosure Of Risks",
-          "source": "Investor's Business Daily",
-          "link": "https://www.investors.com/news/technology/nvidia-stock-falls-anew-after-disclosure-of-risks/",
-          "published": "2026-12-10T21:22:00.000Z"
-        },
-        {
-          "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
-          "source": "WSJ",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3pQZjExRk9ZRXV4RkNMMkp0ME1zYU1DWU9ZM1kzTFpZOFQxSXpiNFI0X3RyZGdEUnVubHdqM2JiTGFXMEJ4S3VnS0FrdzV2YW9kLWFBRFBYdnVaQllFSnNUTGtKUGs5emZYVVZiQWZlQmFSdEl0RU8wdnpOMWZwY0tXR0RCUkVEdE1jUFFaODM?oc=5",
-          "published": "2026-12-10T21:21:00.000Z"
+          "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-backed-data-center-player-161347095.html",
+          "published": "2026-12-11T16:13:47.000Z"
         }
       ]
     },
@@ -91,34 +122,34 @@
       "title": "💻 Technology",
       "items": [
         {
-          "title": "The Game Awards 2026: All the biggest news and trailers",
-          "source": "The Verge",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX05KaHM3d1hmTWFOWGVZNTBLQWJ5RS0wUGJjNGJDb0NQNmhnUWhYZnVjT05PZ0d1NmhrWmg2dFJXNVc4OUFxVjNKTHdFVU5KanpnMjl4R0NxZjlxUGtYbGJITkRRVDZHRUtlSTYyeXdnaDVfNENtbzE0ODRrUFpGZm5CTTR5QkY0bFhndlBWSk9OXzdUOXpuV181Yw?oc=5",
-          "published": "2026-12-11T00:30:09.000Z"
+          "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android",
+          "source": "9to5Google",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTzJOMDBBbkVXd2lFbWVUOXNUV0stQVpQLTRzY25HV0hINFF1dEo1akU4MUxJbjVwY3I1WXdqVktuS2ZhbVZGc0dEZ0lKMzZZUDU1YTNXVm1uS0JBUDR5ZVFYSV9STW1qWHp1Q1duRkNrYXBpc19ySTl1OXItNFBZdw?oc=5",
+          "published": "2026-12-11T18:05:00.000Z"
         },
         {
-          "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-          "source": "Ars Technica",
-          "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-          "published": "2026-12-10T17:25:57.000Z"
+          "title": "Android 18 Beta 1 lays groundwork for a standard wireless charging interface for any Android phone",
+          "source": "Android Authority",
+          "link": "https://www.androidauthority.com/android-18-beta-1-wireless-charging-hal-apk-teardown-3745638/",
+          "published": "2026-12-11T13:41:00.000Z"
         },
         {
-          "title": "Microsoft issues emergency fix for critical flaw under active attack",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/",
-          "published": "2026-12-11T00:26:09.000Z"
+          "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap",
+          "source": "MacRumors",
+          "link": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
+          "published": "2026-12-11T14:02:53.000Z"
         },
         {
-          "title": "Google's AI-powered smart glasses go on sale through Gentle Monster, Warby Parker (GOOG:NASDAQ)",
-          "source": "Seeking Alpha",
-          "link": "https://seekingalpha.com/news/4681208-googles-ai-powered-smart-glasses-go-on-sale-through-gentle-monster-warby-parker",
-          "published": "2026-12-10T14:23:58.000Z"
+          "title": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+          "published": "2026-12-11T19:10:26.000Z"
         },
         {
-          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-          "source": "TechCrunch",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREpjQzRxdGk1LWtCYVNGSHpMVDNWc1NrdVJmZ3lqVVpmZ0h5MmVsSlVHTDBRa3dTMTJ4Vld4dnVDNm1kZl9wbEV6TXFpd2VyckkyLXdsNUZrTnhVZlJXWVZIZFdxQjVxWF9LRU1TWGZxUVlyeWcwc3AzcTI5a2xjckhJYkxOM1FwRnNGOTZiSy16NHV6NG5vMEpwUUJpTDlWczBFVXRvUQ?oc=5",
-          "published": "2026-12-10T15:20:13.000Z"
+          "title": "The Game Awards 2026 big announcements: 'The Witcher IV' date, new 'BioShock,' and remakes galore",
+          "source": "Mashable",
+          "link": "https://mashable.com/entertainment/game-awards-2026-announcements-gta-6-bioshock-witcher-4",
+          "published": "2026-12-11T16:24:41.000Z"
         }
       ]
     },
@@ -127,34 +158,34 @@
       "title": "🤖 AI companies",
       "items": [
         {
-          "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+          "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+          "source": "WSJ",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
+          "published": "2026-12-11T23:30:00.000Z"
+        },
+        {
+          "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
+          "source": "Scientific American",
+          "link": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
+          "published": "2026-12-11T17:30:00.000Z"
+        },
+        {
+          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
           "source": "Reuters",
-          "link": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
-          "published": "2026-12-11T01:53:49.000Z"
+          "link": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+          "published": "2026-12-11T21:45:07.000Z"
         },
         {
-          "title": "MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing”",
-          "source": "Hyperallergic",
-          "link": "https://hyperallergic.com/moma-to-host-openai-holiday-party-as-scrutiny-grows-over-tech-artwashing/",
-          "published": "2026-12-10T23:52:50.000Z"
+          "title": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut",
+          "source": "Business Insider",
+          "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+          "published": "2026-12-11T22:01:00.000Z"
         },
         {
-          "title": "Anthropic, OpenAI employees with newfound wealth want family compounds, often with $10M–$20M budgets",
-          "source": "Fortune",
-          "link": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
-          "published": "2026-12-10T20:01:00.000Z"
-        },
-        {
-          "title": "How to get free AI support from OpenAI for your small business – in 18 US states",
-          "source": "ZDNET",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUmVkVkdwMWM4czRXdExVN3dYRXZSelYtT1BsWkZUaGJsOGYxS29qZHVpa2dzbmVWUU9kRkgxMTlEMVJDUkpnOFl1SE1kOUppeTNFTnJxRnBMZFZPQnROMzZaaGtFQS1GZXVSbVJyZnVXVkVTaTRNclFxalBrZDNUV1ExZldVejlhWUdFYWx3?oc=5",
-          "published": "2026-12-11T02:19:23.000Z"
-        },
-        {
-          "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO",
-          "source": "ADWEEK",
-          "link": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
-          "published": "2026-12-10T23:18:00.000Z"
+          "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
+          "published": "2026-12-11T19:00:01.000Z"
         }
       ]
     },
@@ -168,34 +199,34 @@
       "title": "🛠️ Engineering blogs",
       "items": [
         {
-          "title": "Update on the May 2026 GitHub security incident",
-          "source": "The GitHub Blog",
-          "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-          "published": "2026-12-10T22:01:44.000Z"
+          "title": "Building an internal data science agent at Pinterest",
+          "source": "Pinterest Engineering Blog",
+          "link": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+          "published": "2026-12-11T20:01:01.000Z"
         },
         {
-          "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
-          "source": "Engineering at Meta",
-          "link": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
-          "published": "2026-12-10T18:00:32.000Z"
-        },
-        {
-          "title": "Accurate, robust transcription for real-world audio",
-          "source": "Google DeepMind News",
-          "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-          "published": "2026-12-10T17:06:40.000Z"
-        },
-        {
-          "title": "Investing in San Francisco",
+          "title": "Introducing GPT‑6.3 Astra",
           "source": "OpenAI News",
-          "link": "https://openai.com/index/investing-in-san-francisco-housing",
-          "published": "2026-12-10T15:00:00.000Z"
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "published": "2026-12-11T19:00:00.000Z"
         },
         {
-          "title": "What we learned from scaling Git to 40 million repos in 3 months",
+          "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+          "source": "Netflix TechBlog",
+          "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+          "published": "2026-12-11T17:01:03.000Z"
+        },
+        {
+          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
           "source": "Cloudflare Blog",
-          "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-          "published": "2026-12-10T14:02:57.000Z"
+          "link": "https://blog.cloudflare.com/pq-your-domain/",
+          "published": "2026-12-11T15:59:41.000Z"
+        },
+        {
+          "title": "Easing power grid congestion",
+          "source": "Google DeepMind News",
+          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "published": "2026-12-11T14:59:34.000Z"
         }
       ]
     }
