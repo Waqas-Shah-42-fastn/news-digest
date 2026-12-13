@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T04:01:30.447Z",
-  "overview": "• The Pentagon sounded alarms after China flaunted humanoid robot soldiers, while Eisenkot pledged a new chapter for Israel as he rose to power.\n• Texas power demand could triple over the next six years driven by a boom in data centers, according to the grid operator.\n• Android 18 Beta 1 is laying the groundwork for a standard wireless charging interface across any Android phone.\n• OpenAI unveiled its new GPT-6.3 Astra model and is eyeing an early 2027 IPO following Anthropic's successful debut.",
-  "totalItems": 30,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T04:01:32.379Z",
+  "overview": "• Canada and India reached a sweeping free trade deal, while authorities in Serbia are investigating potential sabotage after an explosives factory blast killed at least 11 people.\n• PepsiCo’s board is reportedly considering replacements for CEO Ramon Laguarta, and Nvidia plans to halt selling standalone GPUs to select regional cloud providers.\n• The Game Awards 2026 revealed major titles including BioShock 4 and a KOTOR remake, while Apple explained the simplicity behind its new AirPods custom EQ.\n• OpenAI introduced its new GPT-6.3 Astra model, as researchers discovered novel ways to derail artificial intelligence cyberattacks using video games.",
+  "totalItems": 25,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
       "items": [
         {
-          "title": "Deadly shooting at Milwaukee Islamic center was \"targeted attack on Muslim community,\" police say; suspect dead",
-          "source": "CBS News",
-          "link": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
-          "published": "2026-12-12T01:42:29.000Z",
+          "title": "Live results: Louisana holds House runoff for redistricted Fields seat",
+          "source": "The Hill",
+          "link": "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/",
+          "published": "2026-12-12T22:00:00.000Z",
           "outlets": 5
         },
         {
-          "title": "Senate moves closer to averting US government shutdown",
-          "source": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
-          "published": "2026-12-12T02:16:56.000Z",
+          "title": "Mosque shooting victim was working his first day as a volunteer security guard",
+          "source": "The Washington Post",
+          "link": "https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/",
+          "published": "2026-12-13T02:00:06.000Z",
           "outlets": 5
         },
         {
-          "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating",
+          "title": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
           "source": "NBC News",
-          "link": "https://www.nbcnews.com/news/us-news/national-jacky-liang-day-rallies-nationwide-rcna614087",
-          "published": "2026-12-11T19:17:52.000Z",
+          "link": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+          "published": "2026-12-12T23:22:17.000Z",
           "outlets": 5
         },
         {
-          "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+          "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5",
+          "published": "2026-12-12T23:53:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
           "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzdpY2dBZ2VaVmFWRWhmWG4zcHV0dm5IU3BNWF92TFI2N3BhRE13ejlWcVVCbzlkTnBiejRKc3VzcVJObXN2WTJlZGtqaU9sMXpQNGFtVDVabVJPUkxVaTB0QmgzQjBSc2wxWkEzQU04YTI2VWt3bjZySW5SUmd6dFFST3BPXzJnM3ZZ?oc=5",
-          "published": "2026-12-11T22:44:54.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Harry and Meghan among millions whose passport data may have been breached",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
-          "published": "2026-12-11T23:28:50.000Z",
+          "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+          "published": "2026-12-12T15:32:22.000Z",
           "outlets": 5
         }
       ]
@@ -50,34 +50,34 @@
       "title": "🌍 Geopolitics",
       "items": [
         {
-          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-          "source": "BBC",
-          "link": "https://www.bbc.com/news/articles/cxq6e15l223vo",
-          "published": "2026-12-11T23:37:14.000Z"
+          "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770",
+          "source": "AP News",
+          "link": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+          "published": "2026-12-13T01:03:00.000Z"
         },
         {
-          "title": "Pentagon sounds alarm after China flaunts humanoid robot soldiers and AI-powered weapons",
-          "source": "The Independent",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGhoeU9KN1lxTlliWVdHSlpWOFN1Slk5d0dNbWhwWnRkLTBqcWh0TWFxVmRYN0V3VUROWmNkOWU5MkVMQWhwR2UyX3F5clpzV1lsWU91NmZzZXVPaDh5QkVTZHNldVg5dU1sbFdHLXJqRTBHeUVGTUJIbmM4VVhVU2x5YlZNWm01cWlodGNncUVYUjRzcDMyZDdZWVhIUjRNSW5rWGtRVEN4Wl9U?oc=5",
-          "published": "2026-12-11T09:07:00.000Z"
+          "title": "Canada and India Reach Sweeping Trade Deal",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "published": "2026-12-12T23:22:38.000Z"
         },
         {
-          "title": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
-          "source": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdndiQUF1akJBd0pFd2MtWVI5WFRleEYtalpqZnJ0ZW03UExHV2FqTFBKTU52cWpQdGhWRHNQQVNjM0FsMEJKN2sxRTRja0xuamRtRk84SWtYTHJwcEdpUXVLUTVWeXFVZlNEM0FaOFo4RzNITWFobHh4bkhBR19PUkhGNFZtNkgzQTVlWERBUG1Ma1hzR3V1MFV1al9McEw5eGJ1aGE4eUhoNDhsV2dvSWxQRVFnRVhOZ2h3Yg?oc=5",
-          "published": "2026-12-11T16:17:59.000Z"
+          "title": "30 arrested as right-wing protest blocks Tel Aviv highway for 5 hours; Netanyahu: ‘We’re just getting started’",
+          "source": "The Times of Israel",
+          "link": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/",
+          "published": "2026-12-13T01:30:00.000Z"
         },
         {
-          "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
-          "published": "2026-12-11T21:35:59.000Z"
+          "title": "Pregnant woman and husband among nine killed in Israeli attacks on Gaza",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+          "published": "2026-12-12T19:33:18.000Z"
         },
         {
-          "title": "What Was the Cause of Death for Punch, the Beloved Viral Monkey?",
-          "source": "TODAY.com",
-          "link": "https://www.today.com/health/news/punch-monkey-cause-death-explained-rcna614072",
-          "published": "2026-12-11T17:10:51.000Z"
+          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "source": "France 24",
+          "link": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+          "published": "2026-12-12T21:59:37.000Z"
         }
       ]
     },
@@ -86,34 +86,34 @@
       "title": "💼 Business",
       "items": [
         {
-          "title": "Jensen Huang had another bad day in Congress",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-          "published": "2026-12-11T15:59:27.000Z"
+          "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider",
+          "source": "WCVB",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWHZ1bFFFNF9nS0N2Y0lsU2d5LU5kd3NJcTI1am1SeGUyWnBiYktTaTJjR1poS1F1Qmd3X214akhVUlp0Y3VmSENNZGJlV3ZKNFVCSTZPS2g5N0lDYldmalMwOTZ4VnBmNTNlQ1ZrY0ZjSnBGRGRDWDBmUm9qWHBHN0d0UmZlZk9tNXZaMWVhdEhnbkdrUzhNYVdoWmlQM1k5?oc=5",
+          "published": "2026-12-12T14:17:00.000Z"
         },
         {
-          "title": "Principal Financial 401(k)s remain inaccessible for 9th straight day. Some customers are suing.",
-          "source": "CBS News",
-          "link": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
-          "published": "2026-12-11T21:35:00.000Z"
+          "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress?",
+          "source": "The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/12/is-nvidia-stock-a-buy-after-jensen-huang-s-testimony-to-congress/",
+          "published": "2026-12-12T15:21:01.000Z"
         },
         {
-          "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-          "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-          "published": "2026-12-11T21:43:06.000Z"
-        },
-        {
-          "title": "Texas power demand could triple over next six years on data center boom, grid operator says",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/business/energy/ercot-review-texas-data-centers-disqualifies-18-projects-2026-12-11/",
-          "published": "2026-12-11T18:22:15.000Z"
-        },
-        {
-          "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues",
+          "title": "A stock selloff is ‘a feature, not a bug’ of rate hikes as the Fed needs to create negative wealth effects. Cuts may come next year after overdoing it",
           "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-backed-data-center-player-161347095.html",
-          "published": "2026-12-11T16:13:47.000Z"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-selloff-feature-not-bug-213553163.html",
+          "published": "2026-12-12T21:35:53.000Z"
+        },
+        {
+          "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
+          "source": "Data Center Dynamics",
+          "link": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+          "published": "2026-12-11T16:36:16.000Z"
+        },
+        {
+          "title": "Exclusive | PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
+          "source": "WSJ",
+          "link": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a",
+          "published": "2026-12-12T19:55:00.000Z"
         }
       ]
     },
@@ -122,72 +122,41 @@
       "title": "💻 Technology",
       "items": [
         {
-          "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android",
-          "source": "9to5Google",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTzJOMDBBbkVXd2lFbWVUOXNUV0stQVpQLTRzY25HV0hINFF1dEo1akU4MUxJbjVwY3I1WXdqVktuS2ZhbVZGc0dEZ0lKMzZZUDU1YTNXVm1uS0JBUDR5ZVFYSV9STW1qWHp1Q1duRkNrYXBpc19ySTl1OXItNFBZdw?oc=5",
-          "published": "2026-12-11T18:05:00.000Z"
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "published": "2026-12-12T19:13:02.000Z"
         },
         {
-          "title": "Android 18 Beta 1 lays groundwork for a standard wireless charging interface for any Android phone",
-          "source": "Android Authority",
-          "link": "https://www.androidauthority.com/android-18-beta-1-wireless-charging-hal-apk-teardown-3745638/",
-          "published": "2026-12-11T13:41:00.000Z"
+          "title": "Wordle today: The answer and hints for December 12, 2026",
+          "source": "Mashable",
+          "link": "https://mashable.com/entertainment/wordle-today-answer-december-12-2026",
+          "published": "2026-12-13T03:26:31.000Z"
         },
         {
-          "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap",
-          "source": "MacRumors",
-          "link": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
-          "published": "2026-12-11T14:02:53.000Z"
+          "title": "The Game Awards 2026 recap — everything announced, including BioShock 4, Lord of the Rings, KOTOR Remake and more",
+          "source": "Tom's Guide",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON1ByRkxaNFBVeXpnVkpEcjNXR3VmMFpoajkycWlNOXhfTmVrMHN4LWp6VDMtWDFKamVJSEVxYXo1cnYxX1FCWDJyVWdxRXBYQTU3TUFUcmc0TXVtcUtSVkFGZ2hEZ1FnWkdLM3p0Z3lYQUFLaGRWTjlid0cyMWsyY0xWS1dndUhHSG1PMnZCcE5RVEc3dGNESlZpMDR1VUl3RS1OdGE0c0lKTndyM2tkRVE3cjkzcUhtdlcwNlFETFExUUdCX0xNOG5YdUhSSHpuLUJnbFVQQXA?oc=5",
+          "published": "2026-12-11T20:23:02.000Z"
         },
         {
           "title": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted",
           "source": "Engadget",
-          "link": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIX0llRVB6ZE52ajVnM2ZqamVSd1I2LTdzVlNsNEk5UmE5V2FIWFRSVzllY1kzWHJxc0VNZnotYUtLYkJ3VUJQYUE2RGJVRWktMUx6ZVBmSnJhMWRkeWNTRDEzbUZjeEF2M3ZDZm5qYnZRbl9NUWtmVA?oc=5",
           "published": "2026-12-11T19:10:26.000Z"
         },
         {
-          "title": "The Game Awards 2026 big announcements: 'The Witcher IV' date, new 'BioShock,' and remakes galore",
-          "source": "Mashable",
-          "link": "https://mashable.com/entertainment/game-awards-2026-announcements-gta-6-bioshock-witcher-4",
-          "published": "2026-12-11T16:24:41.000Z"
+          "title": "First mixed GTA 6 review sends Metacritic score further behind Ocarina of Time",
+          "source": "Notebookcheck",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3MyQ3RlcDhFdkRyY3lZYmZrN3B6VzU0a1o4STlNN3JORzNpcjNweWtEbmFmaG5adWVxT1JqS2swN01IWDUweVhXRVVGalFOX05aWmpXWGlJUW1qUDdfZGdKTXRqZ3ZwMVZPZ2dEZWd3UUNxYXVNS1hKTmlNLTJOczh5ZlpENUFwVnpaY1p5TzJ2eDhEcmNXeFVueHpYcnhrcEEwUkpDenZJS1VJR1BtLWZ0ZVM3el9Xc0tmNmVOZkM?oc=5",
+          "published": "2026-12-12T03:58:00.000Z"
         }
       ]
     },
     {
       "key": "ai",
       "title": "🤖 AI companies",
-      "items": [
-        {
-          "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
-          "source": "WSJ",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
-          "published": "2026-12-11T23:30:00.000Z"
-        },
-        {
-          "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
-          "source": "Scientific American",
-          "link": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
-          "published": "2026-12-11T17:30:00.000Z"
-        },
-        {
-          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
-          "published": "2026-12-11T21:45:07.000Z"
-        },
-        {
-          "title": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut",
-          "source": "Business Insider",
-          "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-          "published": "2026-12-11T22:01:00.000Z"
-        },
-        {
-          "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
-          "published": "2026-12-11T19:00:01.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "key": "reddit",
