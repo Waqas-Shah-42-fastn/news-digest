@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T04:01:32.379Z",
-  "overview": "• Canada and India reached a sweeping free trade deal, while authorities in Serbia are investigating potential sabotage after an explosives factory blast killed at least 11 people.\n• PepsiCo’s board is reportedly considering replacements for CEO Ramon Laguarta, and Nvidia plans to halt selling standalone GPUs to select regional cloud providers.\n• The Game Awards 2026 revealed major titles including BioShock 4 and a KOTOR remake, while Apple explained the simplicity behind its new AirPods custom EQ.\n• OpenAI introduced its new GPT-6.3 Astra model, as researchers discovered novel ways to derail artificial intelligence cyberattacks using video games.",
-  "totalItems": 25,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T04:02:24.182Z",
+  "overview": "• Iran stated mines struck five tankers in the Strait of Hormuz, though the United States denied that any ships were hit.\n• Trump has summoned world leaders to his golf resort for the G20, while an earthquake in north-west China killed 14 people.\n• Apple is reportedly planning multiple Apple Watch redesigns and a watchOS rethink for 2027, as \"GTA 6\" dominated The Game Awards 2026.\n• Anthropic CEO Dario Amodei warned that AI is unpredictable, though he noted none of the company’s models are currently too dangerous to release.",
+  "totalItems": 20,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
       "items": [
         {
-          "title": "Live results: Louisana holds House runoff for redistricted Fields seat",
-          "source": "The Hill",
-          "link": "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/",
-          "published": "2026-12-12T22:00:00.000Z",
+          "title": "His power waning, Trump summons world leaders to his golf resort for G20",
+          "source": "USA Today",
+          "link": "https://www.usatoday.com/story/news/world/2026/12/13/donald-trump-g20-summit-miami/93190467007/",
+          "published": "2026-12-14T00:40:00.000Z",
           "outlets": 5
         },
         {
-          "title": "Mosque shooting victim was working his first day as a volunteer security guard",
-          "source": "The Washington Post",
-          "link": "https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/",
-          "published": "2026-12-13T02:00:06.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
-          "source": "NBC News",
-          "link": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
-          "published": "2026-12-12T23:22:17.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
-          "source": "AP News",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5",
-          "published": "2026-12-12T23:53:00.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+          "title": "Democrats Choose Philadelphia to Host 2028 National Convention",
           "source": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
-          "published": "2026-12-12T15:32:22.000Z",
+          "link": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+          "published": "2026-12-14T02:18:29.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+          "source": "AP News",
+          "link": "https://apnews.com/article/los-angeles-nithya-raman-socialist-mayor-325dce3273208b3eb6320822950808d8",
+          "published": "2026-12-14T01:45:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/middle-east/netanyahu-says-weve-only-just-begun-after-protest-ends-violence-2026-12-13/",
+          "published": "2026-12-14T01:31:18.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade",
+          "published": "2026-12-13T19:42:11.000Z",
           "outlets": 5
         }
       ]
@@ -50,113 +50,113 @@
       "title": "🌍 Geopolitics",
       "items": [
         {
-          "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770",
-          "source": "AP News",
-          "link": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
-          "published": "2026-12-13T01:03:00.000Z"
+          "title": "14 dead in earthquake in north-west China - state media",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/c6p9d30727jro",
+          "published": "2026-12-14T01:32:35.000Z"
         },
         {
-          "title": "Canada and India Reach Sweeping Trade Deal",
-          "source": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-          "published": "2026-12-12T23:22:38.000Z"
+          "title": "Elephants help capture escaped tiger in India",
+          "source": "The Washington Post",
+          "link": "https://www.washingtonpost.com/world/2026/12/13/elephants-help-capture-escaped-tiger-india/",
+          "published": "2026-12-13T23:30:54.000Z"
         },
         {
-          "title": "30 arrested as right-wing protest blocks Tel Aviv highway for 5 hours; Netanyahu: ‘We’re just getting started’",
-          "source": "The Times of Israel",
-          "link": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/",
-          "published": "2026-12-13T01:30:00.000Z"
+          "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
+          "published": "2026-12-14T01:27:21.000Z"
         },
         {
-          "title": "Pregnant woman and husband among nine killed in Israeli attacks on Gaza",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
-          "published": "2026-12-12T19:33:18.000Z"
+          "title": "Burnham says he will try to confront Putin over video call at G20",
+          "source": "POLITICO.eu",
+          "link": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/",
+          "published": "2026-12-13T20:01:00.000Z"
         },
         {
-          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-          "source": "France 24",
-          "link": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-          "published": "2026-12-12T21:59:37.000Z"
+          "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of New York",
+          "source": "PBS",
+          "link": "https://www.pbs.org/newshour/world/pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-new-york",
+          "published": "2026-12-13T19:58:35.000Z"
         }
       ]
     },
     {
       "key": "business",
       "title": "💼 Business",
-      "items": [
-        {
-          "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider",
-          "source": "WCVB",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWHZ1bFFFNF9nS0N2Y0lsU2d5LU5kd3NJcTI1am1SeGUyWnBiYktTaTJjR1poS1F1Qmd3X214akhVUlp0Y3VmSENNZGJlV3ZKNFVCSTZPS2g5N0lDYldmalMwOTZ4VnBmNTNlQ1ZrY0ZjSnBGRGRDWDBmUm9qWHBHN0d0UmZlZk9tNXZaMWVhdEhnbkdrUzhNYVdoWmlQM1k5?oc=5",
-          "published": "2026-12-12T14:17:00.000Z"
-        },
-        {
-          "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress?",
-          "source": "The Motley Fool",
-          "link": "https://www.fool.com/investing/2026/12/12/is-nvidia-stock-a-buy-after-jensen-huang-s-testimony-to-congress/",
-          "published": "2026-12-12T15:21:01.000Z"
-        },
-        {
-          "title": "A stock selloff is ‘a feature, not a bug’ of rate hikes as the Fed needs to create negative wealth effects. Cuts may come next year after overdoing it",
-          "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-selloff-feature-not-bug-213553163.html",
-          "published": "2026-12-12T21:35:53.000Z"
-        },
-        {
-          "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
-          "source": "Data Center Dynamics",
-          "link": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
-          "published": "2026-12-11T16:36:16.000Z"
-        },
-        {
-          "title": "Exclusive | PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
-          "source": "WSJ",
-          "link": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a",
-          "published": "2026-12-12T19:55:00.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "key": "technology",
       "title": "💻 Technology",
       "items": [
         {
-          "title": "Researchers derailed AI cyberattacks with video games",
+          "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+          "source": "9to5Mac",
+          "link": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+          "published": "2026-12-13T15:24:00.000Z"
+        },
+        {
+          "title": "Boox’s Picco takes the tiny e-reader crown",
           "source": "The Verge",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-          "published": "2026-12-12T19:13:02.000Z"
+          "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+          "published": "2026-12-13T15:00:00.000Z"
         },
         {
-          "title": "Wordle today: The answer and hints for December 12, 2026",
-          "source": "Mashable",
-          "link": "https://mashable.com/entertainment/wordle-today-answer-december-12-2026",
-          "published": "2026-12-13T03:26:31.000Z"
+          "title": "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
+          "source": "Variety",
+          "link": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+          "published": "2026-12-10T23:30:00.000Z"
         },
         {
-          "title": "The Game Awards 2026 recap — everything announced, including BioShock 4, Lord of the Rings, KOTOR Remake and more",
-          "source": "Tom's Guide",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON1ByRkxaNFBVeXpnVkpEcjNXR3VmMFpoajkycWlNOXhfTmVrMHN4LWp6VDMtWDFKamVJSEVxYXo1cnYxX1FCWDJyVWdxRXBYQTU3TUFUcmc0TXVtcUtSVkFGZ2hEZ1FnWkdLM3p0Z3lYQUFLaGRWTjlid0cyMWsyY0xWS1dndUhHSG1PMnZCcE5RVEc3dGNESlZpMDR1VUl3RS1OdGE0c0lKTndyM2tkRVE3cjkzcUhtdlcwNlFETFExUUdCX0xNOG5YdUhSSHpuLUJnbFVQQXA?oc=5",
-          "published": "2026-12-11T20:23:02.000Z"
+          "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+          "source": "The Hacker News",
+          "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+          "published": "2026-12-12T10:10:00.000Z"
         },
         {
-          "title": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted",
-          "source": "Engadget",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIX0llRVB6ZE52ajVnM2ZqamVSd1I2LTdzVlNsNEk5UmE5V2FIWFRSVzllY1kzWHJxc0VNZnotYUtLYkJ3VUJQYUE2RGJVRWktMUx6ZVBmSnJhMWRkeWNTRDEzbUZjeEF2M3ZDZm5qYnZRbl9NUWtmVA?oc=5",
-          "published": "2026-12-11T19:10:26.000Z"
-        },
-        {
-          "title": "First mixed GTA 6 review sends Metacritic score further behind Ocarina of Time",
-          "source": "Notebookcheck",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3MyQ3RlcDhFdkRyY3lZYmZrN3B6VzU0a1o4STlNN3JORzNpcjNweWtEbmFmaG5adWVxT1JqS2swN01IWDUweVhXRVVGalFOX05aWmpXWGlJUW1qUDdfZGdKTXRqZ3ZwMVZPZ2dEZWd3UUNxYXVNS1hKTmlNLTJOczh5ZlpENUFwVnpaY1p5TzJ2eDhEcmNXeFVueHpYcnhrcEEwUkpDenZJS1VJR1BtLWZ0ZVM3el9Xc0tmNmVOZkM?oc=5",
-          "published": "2026-12-12T03:58:00.000Z"
+          "title": "Sunday Preview – Astartes II is nearly here!",
+          "source": "Warhammer Community",
+          "link": "https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here/",
+          "published": "2026-12-13T17:56:04.000Z"
         }
       ]
     },
     {
       "key": "ai",
       "title": "🤖 AI companies",
-      "items": []
+      "items": [
+        {
+          "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+          "published": "2026-12-14T00:27:16.000Z"
+        },
+        {
+          "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+          "published": "2026-12-13T15:46:31.000Z"
+        },
+        {
+          "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release",
+          "source": "Bloomberg.com",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+          "published": "2026-12-14T01:24:00.000Z"
+        },
+        {
+          "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+          "source": "The Decoder",
+          "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+          "published": "2026-12-13T19:15:52.000Z"
+        },
+        {
+          "title": "High Gross Margin, Still a Loss: Anthropic and Nvidia Do Not Keep Profit the Same Way",
+          "source": "Moomoo",
+          "link": "https://www.moomoo.com/community/feed/high-gross-margin-still-a-loss-anthropic-and-nvidia-do-117782255632390",
+          "published": "2026-12-14T02:16:34.000Z"
+        }
+      ]
     },
     {
       "key": "reddit",
@@ -166,38 +166,7 @@
     {
       "key": "engineering",
       "title": "🛠️ Engineering blogs",
-      "items": [
-        {
-          "title": "Building an internal data science agent at Pinterest",
-          "source": "Pinterest Engineering Blog",
-          "link": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
-          "published": "2026-12-11T20:01:01.000Z"
-        },
-        {
-          "title": "Introducing GPT‑6.3 Astra",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "published": "2026-12-11T19:00:00.000Z"
-        },
-        {
-          "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-          "source": "Netflix TechBlog",
-          "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-          "published": "2026-12-11T17:01:03.000Z"
-        },
-        {
-          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-          "source": "Cloudflare Blog",
-          "link": "https://blog.cloudflare.com/pq-your-domain/",
-          "published": "2026-12-11T15:59:41.000Z"
-        },
-        {
-          "title": "Easing power grid congestion",
-          "source": "Google DeepMind News",
-          "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-          "published": "2026-12-11T14:59:34.000Z"
-        }
-      ]
+      "items": []
     }
   ]
 }
