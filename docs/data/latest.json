@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T04:02:24.182Z",
-  "overview": "• Iran stated mines struck five tankers in the Strait of Hormuz, though the United States denied that any ships were hit.\n• Trump has summoned world leaders to his golf resort for the G20, while an earthquake in north-west China killed 14 people.\n• Apple is reportedly planning multiple Apple Watch redesigns and a watchOS rethink for 2027, as \"GTA 6\" dominated The Game Awards 2026.\n• Anthropic CEO Dario Amodei warned that AI is unpredictable, though he noted none of the company’s models are currently too dangerous to release.",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T04:01:58.188Z",
+  "overview": "• European leaders confronted Vladimir Putin over Ukraine at the G20 summit, where dignitaries were also greeted by a golden Donald Trump statue.\n• OpenAI launched Skydive to enable voice-controlled computer operation, while an independent mathematician verified Anthropic's breakthrough mathematical results.\n• A new wave of AI-powered cyberattacks has hit major United States space, energy, and patent agencies.\n• Apple expanded Siri's AI capabilities in iOS 27.3, but delayed planned AI listening features on the Apple Watch following public backlash.",
   "totalItems": 20,
   "sections": [
     {
@@ -9,38 +9,38 @@
       "title": "🔝 Top stories",
       "items": [
         {
-          "title": "His power waning, Trump summons world leaders to his golf resort for G20",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/news/world/2026/12/13/donald-trump-g20-summit-miami/93190467007/",
-          "published": "2026-12-14T00:40:00.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Democrats Choose Philadelphia to Host 2028 National Convention",
+          "title": "Golden Trump Statue Greets G20 Dignitaries",
           "source": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
-          "published": "2026-12-14T02:18:29.000Z",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRLW1sNmZwVmxzYzZkZGVfQlBYSXNLdDRWM0hkRjgwV2l4Z3hPSVR5V2pfQlpJbHJfNkJsdUlyVTBpRUdPRTNpZFdIbVFhR2hTT29LNGxXdzU0MWVKU0otUmlNS0hWVThNNTBqelFYaUFpSHcyZFM2SWRwbHlGQQ?oc=5",
+          "published": "2026-12-14T21:39:40.000Z",
           "outlets": 5
         },
         {
-          "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
-          "source": "AP News",
-          "link": "https://apnews.com/article/los-angeles-nithya-raman-socialist-mayor-325dce3273208b3eb6320822950808d8",
-          "published": "2026-12-14T01:45:00.000Z",
+          "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
+          "published": "2026-12-15T02:30:00.000Z",
           "outlets": 5
         },
         {
-          "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/middle-east/netanyahu-says-weve-only-just-begun-after-protest-ends-violence-2026-12-13/",
-          "published": "2026-12-14T01:31:18.000Z",
+          "title": "Federal charges accusing James Comey of leaking to media are dismissed",
+          "source": "The Washington Post",
+          "link": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+          "published": "2026-12-15T03:11:31.000Z",
           "outlets": 5
         },
         {
-          "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade",
-          "published": "2026-12-13T19:42:11.000Z",
+          "title": "California Supreme Court Weighs Newsom Death Row Commutations",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+          "published": "2026-12-14T22:31:02.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cjlyd4pxkg47o",
+          "published": "2026-12-14T22:25:15.000Z",
           "outlets": 5
         }
       ]
@@ -48,38 +48,7 @@
     {
       "key": "geopolitics",
       "title": "🌍 Geopolitics",
-      "items": [
-        {
-          "title": "14 dead in earthquake in north-west China - state media",
-          "source": "BBC",
-          "link": "https://www.bbc.com/news/articles/c6p9d30727jro",
-          "published": "2026-12-14T01:32:35.000Z"
-        },
-        {
-          "title": "Elephants help capture escaped tiger in India",
-          "source": "The Washington Post",
-          "link": "https://www.washingtonpost.com/world/2026/12/13/elephants-help-capture-escaped-tiger-india/",
-          "published": "2026-12-13T23:30:54.000Z"
-        },
-        {
-          "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
-          "published": "2026-12-14T01:27:21.000Z"
-        },
-        {
-          "title": "Burnham says he will try to confront Putin over video call at G20",
-          "source": "POLITICO.eu",
-          "link": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/",
-          "published": "2026-12-13T20:01:00.000Z"
-        },
-        {
-          "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of New York",
-          "source": "PBS",
-          "link": "https://www.pbs.org/newshour/world/pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-new-york",
-          "published": "2026-12-13T19:58:35.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "key": "business",
@@ -91,34 +60,34 @@
       "title": "💻 Technology",
       "items": [
         {
-          "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
-          "source": "9to5Mac",
-          "link": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
-          "published": "2026-12-13T15:24:00.000Z"
-        },
-        {
-          "title": "Boox’s Picco takes the tiny e-reader crown",
+          "title": "Apple’s iOS 27.3 update expands Siri AI",
           "source": "The Verge",
-          "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-          "published": "2026-12-13T15:00:00.000Z"
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JVVQ0SE43RUFPZ2lyU281Q0dpUWpmSURtVGFyMnBTb0EzNzRWWGNQUzZCWi1xQlNNRXc2UnhDN1l0eWJrWXlZNEY2TTlUSWxFZGU2Rng0Q1AyenZobnk5RW90bDJ2MmYzcmUzMHFGYVJ2ZGZEc0Mtblp2ckw?oc=5",
+          "published": "2026-12-14T18:32:19.000Z"
         },
         {
-          "title": "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
-          "source": "Variety",
-          "link": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
-          "published": "2026-12-10T23:30:00.000Z"
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "source": "TechCrunch",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekV1LUdwTjgxWDdWUllhVGlQM1NZODliZE1heEw3RlFLakxPeUFuaTUyeUlaS2hIb2FiZ1VlN0xKQVJhT3NHakd4UDJxZnhFYkhSRDVrcHVQLVNOQ2tjbnNIYS1DSENtSHl5SzE1M2l2ZTZhVXYzcEVTZktvdE41OVRvNUdhVWpySVZHTTRubnRCaWpaeXlXWU41ckZva2c?oc=5",
+          "published": "2026-12-14T19:38:11.000Z"
         },
         {
-          "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-          "source": "The Hacker News",
-          "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-          "published": "2026-12-12T10:10:00.000Z"
+          "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+          "published": "2026-12-15T03:26:39.000Z"
         },
         {
-          "title": "Sunday Preview – Astartes II is nearly here!",
-          "source": "Warhammer Community",
-          "link": "https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here/",
-          "published": "2026-12-13T17:56:04.000Z"
+          "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
+          "source": "404 Media",
+          "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+          "published": "2026-12-14T21:28:23.000Z"
+        },
+        {
+          "title": "Apple announces new Fitness+ program for GLP-1 users and more",
+          "source": "9to5Mac",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQktnWDNkVFpzaWFuemx0dnZGVUtxVVVlZ0c5VTE0ZFY1NkNCYXg3TlE2YnpwSjc4UFpuNEVsTVZMeWFfYzFhamFOZ0VoMVpFRVVDaUhnaUJwdG5Jc18xTWFRRm9RYnp6Q0RUNHhXQ0tZRkhaNEZsb2NHaEtLU2RJZUFWUmY2amhBNWREUlFvdXZ0Q0lhZUpj?oc=5",
+          "published": "2026-12-14T18:48:00.000Z"
         }
       ]
     },
@@ -127,34 +96,34 @@
       "title": "🤖 AI companies",
       "items": [
         {
-          "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
-          "source": "CBS News",
-          "link": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
-          "published": "2026-12-14T00:27:16.000Z"
+          "title": "Anthropic’s game-changing math results verified by independent mathematician",
+          "source": "Scientific American",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbTZiQ3lIYVczMVBNQl9PUGJhUFVoSS1kN0Zycmx6M0s5Y1g5bUthbzRiS0pXRjZNSUhXQlRKWldUd2ZGOGhHMzUzUHdqU0NMRHZNaGQ3M0NGR1loZmNNU0Y4VEk4dnZfMk1EaVBVVTlNSEpvckdoM3ZOU0ZleWZuUlNMNXFQek5HMERnazBSRTZEVTV1WThUWDNPZHJXckRObVJ2dGI1Zy1tSGwtYzl6dzUwRlp0TG12VEZZ?oc=5",
+          "published": "2026-12-14T19:20:00.000Z"
         },
         {
-          "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+          "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
           "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-          "published": "2026-12-13T15:46:31.000Z"
+          "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+          "published": "2026-12-14T19:34:39.000Z"
         },
         {
-          "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release",
-          "source": "Bloomberg.com",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-          "published": "2026-12-14T01:24:00.000Z"
+          "title": "Anthropic Co-Founder Pledges $2.4B to Trump Accounts",
+          "source": "401k Specialist",
+          "link": "https://401kspecialistmag.com/anthropic-co-founder-pledges-2-4b-to-trump-accounts/",
+          "published": "2026-12-14T17:30:21.000Z"
         },
         {
-          "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-          "source": "The Decoder",
-          "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-          "published": "2026-12-13T19:15:52.000Z"
+          "title": "Dec. 15 Could Be a Huge Day for Anthropic Stock",
+          "source": "The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/14/dec-15-could-be-a-huge-day-for-anthropic-stock/",
+          "published": "2026-12-14T21:10:01.000Z"
         },
         {
-          "title": "High Gross Margin, Still a Loss: Anthropic and Nvidia Do Not Keep Profit the Same Way",
-          "source": "Moomoo",
-          "link": "https://www.moomoo.com/community/feed/high-gross-margin-still-a-loss-anthropic-and-nvidia-do-117782255632390",
-          "published": "2026-12-14T02:16:34.000Z"
+          "title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
+          "source": "SiliconANGLE",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnRWMS16am5iRjdUdHd2NVhJNDBDLVRhcHVrdUNvWHZ6eTBsdWxka3ViYVc5YUhVSXpMXzZnc3lJdl94dTNYUEtYUXlrc21HTHZPNjBvWXoyODhzMF81RHdTU3lDSHZwS0hNeFJEOTAyaWMxOEk5c2M3bl9oNjBWVGNXdm5yMFhRS1pPYTlOb2pTcUQ3TUdLVlJrN3FPVnF4MXlqOThFSUNqdW52MlZiZERB?oc=5",
+          "published": "2026-12-14T22:27:00.000Z"
         }
       ]
     },
@@ -166,7 +135,38 @@
     {
       "key": "engineering",
       "title": "🛠️ Engineering blogs",
-      "items": []
+      "items": [
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/norad-tracks-santa-2026",
+          "published": "2026-12-14T20:00:00.000Z"
+        },
+        {
+          "title": "Meet Skydive",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/meet-skydive",
+          "published": "2026-12-14T18:00:00.000Z"
+        },
+        {
+          "title": "Is insurance the answer?",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/is-insurance-the-answer",
+          "published": "2026-12-14T18:00:00.000Z"
+        },
+        {
+          "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+          "source": "Cloudflare Blog",
+          "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+          "published": "2026-12-14T17:16:25.000Z"
+        },
+        {
+          "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+          "published": "2026-12-14T17:00:41.000Z"
+        }
+      ]
     }
   ]
 }

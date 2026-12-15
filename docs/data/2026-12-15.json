@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T04:01:58.188Z",
+  "overview": "• European leaders confronted Vladimir Putin over Ukraine at the G20 summit, where dignitaries were also greeted by a golden Donald Trump statue.\n• OpenAI launched Skydive to enable voice-controlled computer operation, while an independent mathematician verified Anthropic's breakthrough mathematical results.\n• A new wave of AI-powered cyberattacks has hit major United States space, energy, and patent agencies.\n• Apple expanded Siri's AI capabilities in iOS 27.3, but delayed planned AI listening features on the Apple Watch following public backlash.",
+  "totalItems": 20,
+  "sections": [
+    {
+      "key": "top",
+      "title": "🔝 Top stories",
+      "items": [
+        {
+          "title": "Golden Trump Statue Greets G20 Dignitaries",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRLW1sNmZwVmxzYzZkZGVfQlBYSXNLdDRWM0hkRjgwV2l4Z3hPSVR5V2pfQlpJbHJfNkJsdUlyVTBpRUdPRTNpZFdIbVFhR2hTT29LNGxXdzU0MWVKU0otUmlNS0hWVThNNTBqelFYaUFpSHcyZFM2SWRwbHlGQQ?oc=5",
+          "published": "2026-12-14T21:39:40.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
+          "published": "2026-12-15T02:30:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Federal charges accusing James Comey of leaking to media are dismissed",
+          "source": "The Washington Post",
+          "link": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+          "published": "2026-12-15T03:11:31.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "California Supreme Court Weighs Newsom Death Row Commutations",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+          "published": "2026-12-14T22:31:02.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/cjlyd4pxkg47o",
+          "published": "2026-12-14T22:25:15.000Z",
+          "outlets": 5
+        }
+      ]
+    },
+    {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": []
+    },
+    {
+      "key": "business",
+      "title": "💼 Business",
+      "items": []
+    },
+    {
+      "key": "technology",
+      "title": "💻 Technology",
+      "items": [
+        {
+          "title": "Apple’s iOS 27.3 update expands Siri AI",
+          "source": "The Verge",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JVVQ0SE43RUFPZ2lyU281Q0dpUWpmSURtVGFyMnBTb0EzNzRWWGNQUzZCWi1xQlNNRXc2UnhDN1l0eWJrWXlZNEY2TTlUSWxFZGU2Rng0Q1AyenZobnk5RW90bDJ2MmYzcmUzMHFGYVJ2ZGZEc0Mtblp2ckw?oc=5",
+          "published": "2026-12-14T18:32:19.000Z"
+        },
+        {
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "source": "TechCrunch",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekV1LUdwTjgxWDdWUllhVGlQM1NZODliZE1heEw3RlFLakxPeUFuaTUyeUlaS2hIb2FiZ1VlN0xKQVJhT3NHakd4UDJxZnhFYkhSRDVrcHVQLVNOQ2tjbnNIYS1DSENtSHl5SzE1M2l2ZTZhVXYzcEVTZktvdE41OVRvNUdhVWpySVZHTTRubnRCaWpaeXlXWU41ckZva2c?oc=5",
+          "published": "2026-12-14T19:38:11.000Z"
+        },
+        {
+          "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+          "published": "2026-12-15T03:26:39.000Z"
+        },
+        {
+          "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
+          "source": "404 Media",
+          "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+          "published": "2026-12-14T21:28:23.000Z"
+        },
+        {
+          "title": "Apple announces new Fitness+ program for GLP-1 users and more",
+          "source": "9to5Mac",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQktnWDNkVFpzaWFuemx0dnZGVUtxVVVlZ0c5VTE0ZFY1NkNCYXg3TlE2YnpwSjc4UFpuNEVsTVZMeWFfYzFhamFOZ0VoMVpFRVVDaUhnaUJwdG5Jc18xTWFRRm9RYnp6Q0RUNHhXQ0tZRkhaNEZsb2NHaEtLU2RJZUFWUmY2amhBNWREUlFvdXZ0Q0lhZUpj?oc=5",
+          "published": "2026-12-14T18:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "🤖 AI companies",
+      "items": [
+        {
+          "title": "Anthropic’s game-changing math results verified by independent mathematician",
+          "source": "Scientific American",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbTZiQ3lIYVczMVBNQl9PUGJhUFVoSS1kN0Zycmx6M0s5Y1g5bUthbzRiS0pXRjZNSUhXQlRKWldUd2ZGOGhHMzUzUHdqU0NMRHZNaGQ3M0NGR1loZmNNU0Y4VEk4dnZfMk1EaVBVVTlNSEpvckdoM3ZOU0ZleWZuUlNMNXFQek5HMERnazBSRTZEVTV1WThUWDNPZHJXckRObVJ2dGI1Zy1tSGwtYzl6dzUwRlp0TG12VEZZ?oc=5",
+          "published": "2026-12-14T19:20:00.000Z"
+        },
+        {
+          "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+          "published": "2026-12-14T19:34:39.000Z"
+        },
+        {
+          "title": "Anthropic Co-Founder Pledges $2.4B to Trump Accounts",
+          "source": "401k Specialist",
+          "link": "https://401kspecialistmag.com/anthropic-co-founder-pledges-2-4b-to-trump-accounts/",
+          "published": "2026-12-14T17:30:21.000Z"
+        },
+        {
+          "title": "Dec. 15 Could Be a Huge Day for Anthropic Stock",
+          "source": "The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/14/dec-15-could-be-a-huge-day-for-anthropic-stock/",
+          "published": "2026-12-14T21:10:01.000Z"
+        },
+        {
+          "title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
+          "source": "SiliconANGLE",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnRWMS16am5iRjdUdHd2NVhJNDBDLVRhcHVrdUNvWHZ6eTBsdWxka3ViYVc5YUhVSXpMXzZnc3lJdl94dTNYUEtYUXlrc21HTHZPNjBvWXoyODhzMF81RHdTU3lDSHZwS0hNeFJEOTAyaWMxOEk5c2M3bl9oNjBWVGNXdm5yMFhRS1pPYTlOb2pTcUQ3TUdLVlJrN3FPVnF4MXlqOThFSUNqdW52MlZiZERB?oc=5",
+          "published": "2026-12-14T22:27:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "🔥 Reddit",
+      "items": []
+    },
+    {
+      "key": "engineering",
+      "title": "🛠️ Engineering blogs",
+      "items": [
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/norad-tracks-santa-2026",
+          "published": "2026-12-14T20:00:00.000Z"
+        },
+        {
+          "title": "Meet Skydive",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/meet-skydive",
+          "published": "2026-12-14T18:00:00.000Z"
+        },
+        {
+          "title": "Is insurance the answer?",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/is-insurance-the-answer",
+          "published": "2026-12-14T18:00:00.000Z"
+        },
+        {
+          "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+          "source": "Cloudflare Blog",
+          "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+          "published": "2026-12-14T17:16:25.000Z"
+        },
+        {
+          "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+          "published": "2026-12-14T17:00:41.000Z"
+        }
+      ]
+    }
+  ]
+}
