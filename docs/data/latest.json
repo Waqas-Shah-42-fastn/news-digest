@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T04:01:43.431Z",
-  "overview": "• Russia and Ukraine exchanged more than 3,400 prisoners of war, even as Russian ballistic missile strikes hit Kyiv and G20 leaders navigated shifting diplomatic ties.\n• Nvidia shares fell 3%, erasing half of its market value since its October peak as broader stock futures continued to decline.\n• OpenAI is pitching new federal and global AI agencies while explaining how its Skydive tool enables ChatGPT to run user computers.\n• A cybersecurity hack at twenty-billion-dollar AI startup Mercor successfully hit both OpenAI and Google.",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T04:01:00.362Z",
+  "overview": "• Multiple U.S. states have filed lawsuits against OpenAI, Anthropic, and Google seeking to halt the rollout of allegedly dangerous, \"ultrahazardous\" frontier artificial intelligence technologies.\n• At a contentious G20 summit, world leaders pushed back against President Trump's policies as Vladimir Putin was given a prominent platform while Volodymyr Zelensky faced blame.\n• Google agreed to a $1 billion FTC settlement over its AI features, while the Justice Department was breached in an unrelated AI-powered hacking wave.\n• Belgium and Canada joined a Western missile shield project amid looming Russian threats, even as Iran expanded strikes against commercial cargo vessels.",
   "totalItems": 25,
   "sections": [
     {
@@ -9,38 +9,38 @@
       "title": "🔝 Top stories",
       "items": [
         {
-          "title": "Border Patrol agent charged with murder in death of Alex Pretti in Minneapolis",
-          "source": "The Washington Post",
-          "link": "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/",
-          "published": "2026-12-16T03:53:43.000Z",
+          "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+          "published": "2026-12-16T21:10:11.000Z",
           "outlets": 5
         },
         {
-          "title": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance",
-          "source": "AP News",
-          "link": "https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e",
-          "published": "2026-12-16T00:22:00.000Z",
+          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/c8wy599yl94no",
+          "published": "2026-12-16T19:26:16.000Z",
           "outlets": 5
         },
         {
-          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
-          "source": "NPR",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzgyWi1sZlQ4cVBFUEVYMnZnTEpSVlFxd0JsV01aZ01nRXJaSGpNT1N1RTBrcFZKenc0Y1hGUFJvNUU3LTBlc3FKM0xkeW9za0l0VlNZc25uRk1WYlU5X3AtQVRzNGZ5WXZUcldnc0xoUU8zb0FrN2cyd2JxX1c0bUdub0lYV2RIaXVuTkdXVzRFLW1oSXBPV0F1X04yZ1VJQi1LMnZRZw?oc=5",
-          "published": "2026-12-16T02:03:40.000Z",
+          "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+          "published": "2026-12-16T22:41:31.000Z",
           "outlets": 5
         },
         {
-          "title": "Trump-Xi bonhomie conceals deep US-China tensions",
-          "source": "Financial Times",
-          "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-          "published": "2026-12-15T16:04:23.000Z",
-          "outlets": 5
-        },
-        {
-          "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
+          "title": "Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says",
           "source": "NBC News",
-          "link": "https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804",
-          "published": "2026-12-15T23:08:57.000Z",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUxBUzJqTFpWXzhlR00xSTd3NnNyclZwaVEzS1Nzek5zd19OWk5sNk5xU2JkdDNsWUJoNUE3eExPVi0yTkhiVVlyc3Z1Q0lycUZkbVFXX2FhR1FEX2ZPNnRlMHNHMGVPcVBSZmtodUZ5ZGQwVzFOVEo2U19mWjMwX1R3NjduV3pjS29SX2xEWlZYSnV3Unk3eHAzTURUR0RLMWZ1Q1dmUEl1SG9S?oc=5",
+          "published": "2026-12-16T20:09:27.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Doomed Learjet plummeted over 50,000 feet per minute before horrifying Florida crash that killed 9: NTSB",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/16/us-news/learjet-fell-over-50000-feet-per-minute-in-florida-crash-that-killed-9/",
+          "published": "2026-12-16T23:19:29.000Z",
           "outlets": 5
         }
       ]
@@ -50,34 +50,34 @@
       "title": "🌍 Geopolitics",
       "items": [
         {
-          "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/americas/brazil-canada-mexico-agree-deepen-cooperation-after-g20-talks-2026-12-15/",
-          "published": "2026-12-16T01:17:47.000Z"
-        },
-        {
-          "title": "Russians attack Kyiv with ballistic missiles: several people killed and injured",
-          "source": "Українська правда",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/15/8067939/",
-          "published": "2026-12-15T20:46:00.000Z"
-        },
-        {
-          "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20",
-          "published": "2026-12-15T20:08:14.000Z"
-        },
-        {
-          "title": "Russia and Ukraine exchange more than 3,400 prisoners of war",
-          "source": "DW.com",
-          "link": "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795",
-          "published": "2026-12-15T21:58:07.000Z"
-        },
-        {
-          "title": "New Israeli foreign minister promises to crack down on settler violence",
+          "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange",
           "source": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnFkZVJncVg3Z3U1QzVMMl9GWlZJS1Boa0FSUUQ0dDgtRkY3cXgyUUNBU1MwVjg5YkM5c1J6NXp2Qkd3djc3YUh0bERoUU8tWlQyLVk5RWpBbG9ELVFBbm9jNWFySVVWMkJQSkNwdmh6WDJweF9yQ0tRYW9VWTRMUXdZcl9YQi1mM1lqQ3VxMUpfc2FoTWZvX3l4Q2lHWFlqOW5qX0xDLS03RDA?oc=5",
-          "published": "2026-12-15T12:59:00.000Z"
+          "link": "https://www.theguardian.com/world/2026/dec/17/ukraine-war-briefing-us-envoys-witkoff-and-kushner-travel-to-belarus-to-witness-prisoner-exchange",
+          "published": "2026-12-17T00:35:00.000Z"
+        },
+        {
+          "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+          "source": "PBS",
+          "link": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya",
+          "published": "2026-12-16T21:22:10.000Z"
+        },
+        {
+          "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+          "source": "WSJ",
+          "link": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b",
+          "published": "2026-12-17T02:00:00.000Z"
+        },
+        {
+          "title": "At Trump’s G-20, Putin got a platform and Zelensky got the blame",
+          "source": "The Washington Post",
+          "link": "https://www.washingtonpost.com/world/2026/12/16/trumps-g-20-putin-got-platform-zelensky-got-blame/",
+          "published": "2026-12-17T03:50:13.000Z"
+        },
+        {
+          "title": "Belgium, Canada join western missile shield project as Putin looms",
+          "source": "POLITICO.eu",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjJ0TnZLYVVxdU0yRGs0UWdEVXl1RVVwSGFTdDk4aFJaVlRmSjd2dy1Fa3FJQkh0NEZiTFhlN0RJVUlVd2JzWE51TDZTdDNLQjJpU1kzakM2VGhQbkhVdEVSMmliQnhKQ3BDNEpKV3lBcXo4WXRwem85aHFVSzU4V3NJM01zOXByajRndzlEUk51Mkk?oc=5",
+          "published": "2026-12-16T15:07:00.000Z"
         }
       ]
     },
@@ -86,34 +86,34 @@
       "title": "💼 Business",
       "items": [
         {
-          "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak",
-          "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
-          "published": "2026-12-15T21:11:30.000Z"
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+          "published": "2026-12-17T01:19:32.000Z"
         },
         {
-          "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+          "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
           "source": "Reuters",
-          "link": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
-          "published": "2026-12-16T03:13:34.000Z"
+          "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+          "published": "2026-12-16T22:11:43.000Z"
         },
         {
-          "title": "Sheehy: ‘Big Weed and Big Alcohol’ pushed hemp ban to eliminate competition",
-          "source": "The Hill",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb3pCNDNJWHJUYXNxWlB0R0ZIamZWU1pzZGNtZkFpd2NWRnlucVJhaFBaYjgzMUNUdUJSdGFEeDhCSUtyYUYzM05YU1EwbTBSZHhOV2trMjFqdEhQWlVQUU9qYnVTTVJmRVdTRENveXJGOWxjWG1sN09KcmR6N2NiadIBhgFBVV95cUxNeUhQNEhNM2gxSThDYlRTYUZIMGtYMGJpUDhQamlkakdmVjROcmZzNTRlM1pKT1ZkbnpDS0hKVFJBTkJnXzI2V0lZZEJHLXdkbGJqUHNKT2dTTkgyOVB1RGxSMVVQc3VGY0RxRmdqY0lOSzdKN1NIcWUyNVNYMk9zbFF0d0p4QQ?oc=5",
-          "published": "2026-12-16T00:10:00.000Z"
-        },
-        {
-          "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+          "title": "Justice Department breached as part of AI-powered hacking wave",
           "source": "CNBC",
-          "link": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-          "published": "2026-12-16T03:25:46.000Z"
+          "link": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
+          "published": "2026-12-16T21:58:51.000Z"
         },
         {
-          "title": "Warren Buffett’s secretary started when she was 17. He left her $3 million in his will, even more than his CFO",
-          "source": "Fortune",
-          "link": "https://fortune.com/2026/12/15/warren-buffett-secretary-debbie-bosanek-3-million-inheritance/",
-          "published": "2026-12-15T19:43:00.000Z"
+          "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/economy/policy/articles/amazon-showdown-nyc-online-retailer-213218073.html",
+          "published": "2026-12-16T21:32:18.000Z"
+        },
+        {
+          "title": "Senate passes Chinese car ban, sends to House",
+          "source": "Politico",
+          "link": "https://www.politico.com/live-updates/2026/12/16/congress/senate-chinese-car-ban-01217124",
+          "published": "2026-12-17T00:32:08.000Z"
         }
       ]
     },
@@ -127,34 +127,34 @@
       "title": "🤖 AI companies",
       "items": [
         {
-          "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
-          "source": "Axios",
-          "link": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
-          "published": "2026-12-15T11:45:37.000Z"
-        },
-        {
-          "title": "Anthropic Economic Index report: Undercurrents",
-          "source": "Anthropic",
-          "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
-          "published": "2026-12-15T10:12:09.000Z"
-        },
-        {
-          "title": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
           "source": "Reuters",
-          "link": "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/",
-          "published": "2026-12-16T00:17:31.000Z"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
+          "published": "2026-12-16T23:00:45.000Z"
         },
         {
-          "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google",
-          "source": "Forbes",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1Y5YmNrMTMxOUgzcmlyZ0FDSXpmU1V5VGxvak9YbHNua1J0UHh2djhSdXJPbHdiaC1FdnZ1M183d01qanhZem9nY1B4T3YzOEVhRnFCd2NuUmIzSm9wanhodTJZMFVOVUVPUzRWa2RVdTNaSEdZeGFnbDJNeVY4d0Jpckkxdw?oc=5",
-          "published": "2026-12-15T23:00:34.000Z"
+          "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+          "source": "The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+          "published": "2026-12-17T02:32:38.000Z"
         },
         {
-          "title": "Why It’s a Big Day for Anthropic Stock—and the AI Trade",
+          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+          "source": "Axios",
+          "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+          "published": "2026-12-16T18:57:32.000Z"
+        },
+        {
+          "title": "Anthropic Stock Could End Winning Streak After Clearing a Big Hurdle",
           "source": "Barron's",
-          "link": "https://www.barrons.com/articles/anthropic-stock-ai-trade-85387840",
-          "published": "2026-12-15T18:21:00.000Z"
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80QXk0eUU4V2Z0Q1JRVkIyZkxBc3RUaUNRQjMzZHhzMUFrZTZZT1RVTWZxcDB6dHNmRDdmSk90cTQ0M3lDT1NOMkx1XzQxc0lVejJtVmdwT3hHUGhyN0dOTGF5by13eUdMc1B4QVV5RlcydW1P?oc=5",
+          "published": "2026-12-17T00:56:12.000Z"
+        },
+        {
+          "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+          "source": "Electronic Frontier Foundation",
+          "link": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+          "published": "2026-12-16T20:20:49.000Z"
         }
       ]
     },
@@ -168,34 +168,34 @@
       "title": "🛠️ Engineering blogs",
       "items": [
         {
-          "title": "Isolating, observing and controlling AI agents",
-          "source": "Netflix TechBlog",
-          "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
-          "published": "2026-12-15T18:05:53.000Z"
+          "title": "A Framework for Anonymizing Unstructured Data",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+          "published": "2026-12-17T00:30:37.000Z"
         },
         {
-          "title": "How Netflix Sees Inside GenAI Requests",
-          "source": "Netflix TechBlog",
-          "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
-          "published": "2026-12-15T18:05:43.000Z"
-        },
-        {
-          "title": "Lyria 4: Evolving music generation into co-production",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
           "source": "Google DeepMind News",
-          "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-          "published": "2026-12-15T18:01:30.000Z"
+          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "published": "2026-12-16T20:03:38.000Z"
         },
         {
-          "title": "The judgement bubble",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/the-judgement-bubble",
-          "published": "2026-12-15T18:00:00.000Z"
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "source": "The GitHub Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "published": "2026-12-16T17:31:44.000Z"
         },
         {
-          "title": "Dynamic Weird Machine Programming",
-          "source": "OpenAI News",
-          "link": "https://openai.com/index/dynamic-weird-machine-programming",
-          "published": "2026-12-15T18:00:00.000Z"
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google DeepMind News",
+          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "published": "2026-12-16T16:00:35.000Z"
+        },
+        {
+          "title": "A year in milliseconds: 2026 Radar Year in Review",
+          "source": "Cloudflare Blog",
+          "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+          "published": "2026-12-16T14:01:07.000Z"
         }
       ]
     }
