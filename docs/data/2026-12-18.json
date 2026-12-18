@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T04:02:16.431Z",
+  "overview": "• Iran launched its largest single-day tanker attack since the war began, while the EU adopted a fresh sanctions package targeting Russian athletes and cryptocurrency.\n• The European Union hit TikTok with a record two-billion-dollar fine over addictive scrolling features, while the US House voted to approve a ban on Chinese cars.\n• Google began rolling out the Android 18 Beta 2 for Pixel devices, while YouTube added new Premium perks including a video queue for television apps.\n• Anthropic introduced new voice and dictation tools while revealing a vast trove of AI-generated biological targets and hypotheses to aid scientific research.",
+  "totalItems": 30,
+  "sections": [
+    {
+      "key": "top",
+      "title": "🔝 Top stories",
+      "items": [
+        {
+          "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+          "published": "2026-12-17T22:37:50.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing",
+          "source": "CBS News",
+          "link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+          "published": "2026-12-18T01:41:29.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution",
+          "source": "AP News",
+          "link": "https://apnews.com/article/richard-glossip-oklahoma-death-row-sentence-82ab1c89f104514bb1d105c4303cadf2",
+          "published": "2026-12-18T03:13:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "‘We just want justice’ 15-year-old charged with murder after teen neighbor stabbed, knife left in neck",
+          "source": "ClickOnDetroit | WDIV Local 4",
+          "link": "https://www.clickondetroit.com/news/local/2026/12/17/we-just-want-justice-15-year-old-charged-with-murder-after-teen-neighbor-stabbed-knife-left-in-neck/",
+          "published": "2026-12-17T19:06:16.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+          "source": "BBC",
+          "link": "https://www.bbc.com/news/articles/ck4gnnew6yd1o",
+          "published": "2026-12-18T01:30:09.000Z",
+          "outlets": 5
+        }
+      ]
+    },
+    {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": [
+        {
+          "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/uk/uk-pm-burnham-sets-out-plan-abolish-upper-chamber-parliament-2026-12-17/",
+          "published": "2026-12-17T18:11:21.000Z"
+        },
+        {
+          "title": "TikTok fined $2 billion as EU targets features that keep users scrolling",
+          "source": "AP News",
+          "link": "https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f",
+          "published": "2026-12-17T17:11:00.000Z"
+        },
+        {
+          "title": "Iran attacks most tankers in single day since start of war",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+          "published": "2026-12-17T19:48:29.000Z"
+        },
+        {
+          "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17/",
+          "published": "2026-12-17T18:15:56.000Z"
+        },
+        {
+          "title": "Crocodile Attacks Woman Swimming in Australia",
+          "source": "TMZ",
+          "link": "https://www.tmz.com/2026/12/17/crocodile-attacks-student-fitzroy-island/",
+          "published": "2026-12-17T15:06:55.000Z"
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "💼 Business",
+      "items": [
+        {
+          "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+          "published": "2026-12-18T01:22:35.000Z"
+        },
+        {
+          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+          "published": "2026-12-18T02:30:00.000Z"
+        },
+        {
+          "title": "Google coughs up $1B payout after switching Gemini on for kids",
+          "source": "The Register",
+          "link": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+          "published": "2026-12-17T13:14:00.000Z"
+        },
+        {
+          "title": "US House votes to approve Chinese car ban, sends to Trump",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/",
+          "published": "2026-12-17T23:23:27.000Z"
+        },
+        {
+          "title": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
+          "source": "AP News",
+          "link": "https://apnews.com/article/block-cash-app-square-money-laundering-bank-secrecy-9fdc57b3d7a7c58e4c327a841a69d4a3",
+          "published": "2026-12-17T22:43:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "💻 Technology",
+      "items": [
+        {
+          "title": "Android 18 Beta 2 for Pixel rolling out",
+          "source": "9to5Google",
+          "link": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
+          "published": "2026-12-17T21:19:00.000Z"
+        },
+        {
+          "title": "YouTube Adds More Premium Perks, Including a Video Queue for TV Apps",
+          "source": "CNET",
+          "link": "https://www.cnet.com/tech/services-and-software/youtube-premium-perks/",
+          "published": "2026-12-17T17:16:46.000Z"
+        },
+        {
+          "title": "Wordle today: The answer and hints for December 17, 2026",
+          "source": "Mashable",
+          "link": "https://mashable.com/entertainment/wordle-today-answer-december-17-2026",
+          "published": "2026-12-17T12:05:53.000Z"
+        },
+        {
+          "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
+          "source": "Nintendo Life",
+          "link": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+          "published": "2026-12-18T02:00:00.000Z"
+        },
+        {
+          "title": "Honor Magic9 Pro Max Review: A Powerful Flagship Phone That Looks A Little Too Familiar",
+          "source": "Engadget",
+          "link": "https://www.engadget.com/2347863/honor-magic9-pro-max-review/",
+          "published": "2026-12-17T13:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "🤖 AI companies",
+      "items": [
+        {
+          "title": "Anthropic reveals trove of biological targets identified by AI",
+          "source": "Axios",
+          "link": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+          "published": "2026-12-17T17:42:08.000Z"
+        },
+        {
+          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+          "source": "CNBC",
+          "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+          "published": "2026-12-17T18:00:01.000Z"
+        },
+        {
+          "title": "Anthropic rolls out dictation tool for desktop, expands language support",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/",
+          "published": "2026-12-17T18:05:30.000Z"
+        },
+        {
+          "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
+          "source": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
+          "published": "2026-12-17T17:33:48.000Z"
+        },
+        {
+          "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+          "source": "WIRED",
+          "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "published": "2026-12-17T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "🔥 Reddit",
+      "items": []
+    },
+    {
+      "key": "engineering",
+      "title": "🛠️ Engineering blogs",
+      "items": [
+        {
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "source": "The GitHub Blog",
+          "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "published": "2026-12-17T23:34:10.000Z"
+        },
+        {
+          "title": "How AI Protected helps creators share their work with an invisible watermark",
+          "source": "Dropbox Tech Blog",
+          "link": "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark",
+          "published": "2026-12-17T17:00:00.000Z"
+        },
+        {
+          "title": "Global post-election report",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/global-post-election-report",
+          "published": "2026-12-17T17:00:00.000Z"
+        },
+        {
+          "title": "A Framework for Anonymizing Unstructured Data",
+          "source": "Engineering at Meta",
+          "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+          "published": "2026-12-17T00:30:37.000Z"
+        },
+        {
+          "title": "The 10-year Stripe Atlas census: How AI is reshaping startups",
+          "source": "Stripe Blog",
+          "link": "https://stripe.com/blog/atlas-10-year-census",
+          "published": "2026-12-17T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
