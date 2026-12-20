@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T04:01:44.570Z",
-  "overview": "• A judge sentenced Luigi Mangione to 35 years in prison, while the House ethics panel referred Representative Cory Mills for a criminal investigation.\n• Nvidia revealed new details concerning a White House pressure campaign aimed at reinstating chief executive officer Jensen Huang.\n• Anthropic's market capitalization crossed the $2 trillion mark for the first time as its surging stock outpaced Wall Street expectations.\n• OpenAI launched GPT-6.3 Astra and GPT-Live-1.2, even as a departing lead Google researcher warned of a potential \"AI Chernobyl.\"",
-  "totalItems": 20,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:01:52.796Z",
+  "overview": "• In geopolitics, France deployed 70,000 police to manage high-cost protests, while the U.S. reportedly blamed Russian spies for deadly Serbian factory explosions.\n• Amazon warned that a proposed New York City delivery law could eliminate 5,000 jobs and add a $5 charge to every order.\n• Former employees claimed OpenAI and Anthropic prioritized winning over safety, even as OpenAI released its new GPT-6.3 Astra model.\n• Tech blogs highlighted infrastructure insights, with Cloudflare observing BGP during an RPKI outage and Netflix detailing generative recommendations using Semantic IDs.",
+  "totalItems": 25,
   "sections": [
     {
       "key": "top",
       "title": "🔝 Top stories",
       "items": [
         {
-          "title": "Luigi Mangione sentencing live updates: Judge sentences Mangione to 35 years in prison",
-          "source": "ABC7 New York",
-          "link": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/",
-          "published": "2026-12-19T03:23:00.000Z",
+          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5",
+          "published": "2026-12-20T02:11:34.000Z",
           "outlets": 5
         },
         {
-          "title": "Teen girl charged in Jacky Liang subway murder spotted for first time just one day after judge released her from custody",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/18/us-news/yana-jackson-girl-charged-in-jacky-liang-nyc-subway-murder-spotted-in-ct-after-custody-release/",
-          "published": "2026-12-19T00:24:00.000Z",
+          "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/",
+          "published": "2026-12-20T01:03:33.000Z",
           "outlets": 5
         },
         {
-          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
           "source": "NPR",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOW81YnE3cHQwbFoyMEtrUTdWSTlBT1pWRlk4REFRVFBEVjNocHUwN1BmVS1oclJDTTBhbmFkTE42Q1JrYmhkV01zQ0hKdXJUUUtPdDNEUFdIYkFXaFByUTRvdEdMbnBORW9NWkdaa0xfZFRFWHVsRnFUMGhJV1E5LW5xS2kycWZtWnpKRll3?oc=5",
-          "published": "2026-12-18T23:47:40.000Z",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+          "published": "2026-12-19T22:31:42.000Z",
           "outlets": 5
         },
         {
-          "title": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada",
-          "source": "WMUR",
-          "link": "https://www.wmur.com/article/andrew-mahn-search-plane/74742814",
-          "published": "2026-12-18T20:09:00.000Z",
+          "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+          "source": "The Hill",
+          "link": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+          "published": "2026-12-19T22:18:00.000Z",
           "outlets": 5
         },
         {
-          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-          "source": "NPR",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-          "published": "2026-12-18T15:26:52.000Z",
+          "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+          "published": "2026-12-19T20:59:12.000Z",
           "outlets": 5
         }
       ]
@@ -48,41 +48,72 @@
     {
       "key": "geopolitics",
       "title": "🌍 Geopolitics",
-      "items": []
+      "items": [
+        {
+          "title": "Jordan to execute three men for deadly church attack, state media say",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+          "published": "2026-12-20T00:56:15.000Z"
+        },
+        {
+          "title": "France deploys 70,000 police to stanch protests over high costs",
+          "source": "The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5",
+          "published": "2026-12-19T22:10:34.000Z"
+        },
+        {
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+          "published": "2026-12-19T20:04:12.000Z"
+        },
+        {
+          "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
+          "published": "2026-12-19T16:56:00.000Z"
+        },
+        {
+          "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
+          "source": "AP News",
+          "link": "https://apnews.com/article/maniac-murder-cult-foreign-terrorist-organization-designation-312a8d7023eac2ba8007aa45344f9567",
+          "published": "2026-12-18T19:46:00.000Z"
+        }
+      ]
     },
     {
       "key": "business",
       "title": "💼 Business",
       "items": [
         {
-          "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
-          "source": "NBC News",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVdwdG5WNTdnWlRjX0FGQklkM3dlbDRZN3JHU0owOHJidlBNYlhxODFsbU1RU1ZPQTlWZU5YTW8xb3VWX3JwT0hKWnducVpnLW5jaEtTcUhaVWRZZVFUa2dZUExoMUk0SkFvRldzRVBRa1cxdk4xV1ZmYmZRclViZWtmQUFHc0FUNzR0ZjNSaGMxd05ZdzY5MjQ1RVY5ZHhsWkNLamZraGFIaXNGTmh1Z3p2c0FteEI2T2pZVW9fSQ?oc=5",
-          "published": "2026-12-19T00:56:00.000Z"
+          "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday",
+          "source": "WRAL",
+          "link": "https://www.wral.com/news/local/super-saturday-shopping-streets-at-southpoint-dec-2026/",
+          "published": "2026-12-19T22:25:17.000Z"
         },
         {
-          "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
-          "source": "AP News",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2hmT3dlNW5yUkhvd1dIY1NCUWh5S1d6dVJ3TlNDRVQwTGhTV1Qxdi1OYU5uQ1ZaOGI1WEJMOVh4V2FoSlN5ckFBeDJrQ1d3Wkkzc1plSlBCdk5LTkpjUWpBSjdoNzhuZTBwWlZ1SDRtMTdNUkdfOVVaa3dEc20tLVpxdGw3NjZkdy1FbGpzaWM3aHFtLWowZVk0ZHVOa1E1VWxTeUZqMkNUTW5i?oc=5",
-          "published": "2026-12-18T21:26:00.000Z"
+          "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement",
+          "source": "MS NOW",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5",
+          "published": "2026-12-19T02:57:49.000Z"
         },
         {
-          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-          "source": "The Guardian",
-          "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-          "published": "2026-12-18T21:42:00.000Z"
+          "title": "The Top Stocks to Double Up on for 2027",
+          "source": "The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/19/the-top-stocks-to-double-up-on-for-2027-amd-mrvl/",
+          "published": "2026-12-19T15:50:01.000Z"
         },
         {
-          "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
-          "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html",
-          "published": "2026-12-18T22:10:09.000Z"
+          "title": "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order",
+          "source": "NewsNation",
+          "link": "https://www.newsnationnow.com/business/nyc-delivery-protection-act-law-amazon-ups/",
+          "published": "2026-12-20T03:27:49.000Z"
         },
         {
-          "title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
-          "source": "Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFRDcUgwU28yZkVtOHp3V21nQXJ0Nl8yc0dYSDJwV3g0NUxvT2phZXMydWNfWXQ3SU05TWFTRVBBQ3RFajJLOWF3dnBmWVJOWlZkOHBFYk9UYzlYeDZFTHozWF85RFVfN0UtSDh1U1VVbEhxVzFqV211b3czN3pCbXNEV0F6VGdNdG1pa3ZhUk5BcWpHRWZscUZ0Z1NjdGp0R1U5OEhuTFFKUkdFRTRTRg?oc=5",
-          "published": "2026-12-18T21:23:53.000Z"
+          "title": "The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027 (SPY)",
+          "source": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHEwY2RrNGdPcUE4ZU1UOEZjVzJmNTIwWDRCSHRsaHRGUWpCbldmWWRKek53Y2d0MFNMVmVqZmpXeVR3VWRBM2QxSllHcENvN1FRV3ptZ0VfcWstRFJ3dHNOSTEwRzA0ODdBSFllQUFGTWdUd0wyaTNZOHhNUzNPMldhU1Y5MkRFZG1fRWVoZUxieGIwOU9HOWxvd0w4SEk2UU9aT0lHcWJjWmFiV0U3MDVCeUlNYmJ0WHJ6OTdB?oc=5",
+          "published": "2026-12-19T15:54:46.000Z"
         }
       ]
     },
@@ -98,32 +129,32 @@
         {
           "title": "Introducing GPT-Live-1.2 with full-duplex video",
           "source": "OpenAI",
-          "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-          "published": "2026-12-18T20:10:59.000Z"
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+          "published": "2026-12-19T08:08:17.000Z"
         },
         {
-          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
-          "published": "2026-12-18T21:24:04.000Z"
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "source": "NPR",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+          "published": "2026-12-19T10:00:00.000Z"
         },
         {
-          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-          "published": "2026-12-18T20:48:26.000Z"
+          "title": "Anthropic just turned up the volume on its OpenAI rivalry",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-just-turned-volume-openai-193300949.html",
+          "published": "2026-12-19T19:33:00.000Z"
+        },
+        {
+          "title": "The security nightmare hiding inside OpenAI's Skydive",
+          "source": "Axios",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
+          "published": "2026-12-19T15:26:32.000Z"
         },
         {
           "title": "OpenAI releases GPT-6.3 Astra",
           "source": "Mashable",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
-          "published": "2026-12-19T00:24:10.000Z"
-        },
-        {
-          "title": "Anthropic’s Furious Stock Rally Is Outrunning Wall Street’s Bulls",
-          "source": "Barron's",
-          "link": "https://www.barrons.com/articles/anthropic-stock-rally-ai-nasdaq-38cbff51",
-          "published": "2026-12-18T20:19:00.000Z"
+          "published": "2026-12-19T21:01:25.000Z"
         }
       ]
     },
@@ -136,6 +167,12 @@
       "key": "engineering",
       "title": "🛠️ Engineering blogs",
       "items": [
+        {
+          "title": "Generative Recommendation at Netflix with Semantic IDs",
+          "source": "Netflix TechBlog",
+          "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+          "published": "2026-12-19T11:16:31.000Z"
+        },
         {
           "title": "Observing BGP during an RPKI outage",
           "source": "Cloudflare Blog",
@@ -159,12 +196,6 @@
           "source": "OpenAI News",
           "link": "https://openai.com/index/how-we-built-intelligent-ui",
           "published": "2026-12-18T08:00:00.000Z"
-        },
-        {
-          "title": "Store and protect payment credentials with Stripe Vault",
-          "source": "Stripe Blog",
-          "link": "https://stripe.com/blog/introducing-stripe-vault",
-          "published": "2026-12-18T00:00:00.000Z"
         }
       ]
     }

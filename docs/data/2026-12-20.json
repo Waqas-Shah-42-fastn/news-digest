@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:01:52.796Z",
+  "overview": "• In geopolitics, France deployed 70,000 police to manage high-cost protests, while the U.S. reportedly blamed Russian spies for deadly Serbian factory explosions.\n• Amazon warned that a proposed New York City delivery law could eliminate 5,000 jobs and add a $5 charge to every order.\n• Former employees claimed OpenAI and Anthropic prioritized winning over safety, even as OpenAI released its new GPT-6.3 Astra model.\n• Tech blogs highlighted infrastructure insights, with Cloudflare observing BGP during an RPKI outage and Netflix detailing generative recommendations using Semantic IDs.",
+  "totalItems": 25,
+  "sections": [
+    {
+      "key": "top",
+      "title": "🔝 Top stories",
+      "items": [
+        {
+          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5",
+          "published": "2026-12-20T02:11:34.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/",
+          "published": "2026-12-20T01:03:33.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+          "source": "NPR",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+          "published": "2026-12-19T22:31:42.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+          "source": "The Hill",
+          "link": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+          "published": "2026-12-19T22:18:00.000Z",
+          "outlets": 5
+        },
+        {
+          "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+          "published": "2026-12-19T20:59:12.000Z",
+          "outlets": 5
+        }
+      ]
+    },
+    {
+      "key": "geopolitics",
+      "title": "🌍 Geopolitics",
+      "items": [
+        {
+          "title": "Jordan to execute three men for deadly church attack, state media say",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+          "published": "2026-12-20T00:56:15.000Z"
+        },
+        {
+          "title": "France deploys 70,000 police to stanch protests over high costs",
+          "source": "The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5",
+          "published": "2026-12-19T22:10:34.000Z"
+        },
+        {
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+          "published": "2026-12-19T20:04:12.000Z"
+        },
+        {
+          "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
+          "published": "2026-12-19T16:56:00.000Z"
+        },
+        {
+          "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
+          "source": "AP News",
+          "link": "https://apnews.com/article/maniac-murder-cult-foreign-terrorist-organization-designation-312a8d7023eac2ba8007aa45344f9567",
+          "published": "2026-12-18T19:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "title": "💼 Business",
+      "items": [
+        {
+          "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday",
+          "source": "WRAL",
+          "link": "https://www.wral.com/news/local/super-saturday-shopping-streets-at-southpoint-dec-2026/",
+          "published": "2026-12-19T22:25:17.000Z"
+        },
+        {
+          "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement",
+          "source": "MS NOW",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5",
+          "published": "2026-12-19T02:57:49.000Z"
+        },
+        {
+          "title": "The Top Stocks to Double Up on for 2027",
+          "source": "The Motley Fool",
+          "link": "https://www.fool.com/investing/2026/12/19/the-top-stocks-to-double-up-on-for-2027-amd-mrvl/",
+          "published": "2026-12-19T15:50:01.000Z"
+        },
+        {
+          "title": "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order",
+          "source": "NewsNation",
+          "link": "https://www.newsnationnow.com/business/nyc-delivery-protection-act-law-amazon-ups/",
+          "published": "2026-12-20T03:27:49.000Z"
+        },
+        {
+          "title": "The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027 (SPY)",
+          "source": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHEwY2RrNGdPcUE4ZU1UOEZjVzJmNTIwWDRCSHRsaHRGUWpCbldmWWRKek53Y2d0MFNMVmVqZmpXeVR3VWRBM2QxSllHcENvN1FRV3ptZ0VfcWstRFJ3dHNOSTEwRzA0ODdBSFllQUFGTWdUd0wyaTNZOHhNUzNPMldhU1Y5MkRFZG1fRWVoZUxieGIwOU9HOWxvd0w4SEk2UU9aT0lHcWJjWmFiV0U3MDVCeUlNYmJ0WHJ6OTdB?oc=5",
+          "published": "2026-12-19T15:54:46.000Z"
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "💻 Technology",
+      "items": []
+    },
+    {
+      "key": "ai",
+      "title": "🤖 AI companies",
+      "items": [
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "source": "OpenAI",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+          "published": "2026-12-19T08:08:17.000Z"
+        },
+        {
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "source": "NPR",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+          "published": "2026-12-19T10:00:00.000Z"
+        },
+        {
+          "title": "Anthropic just turned up the volume on its OpenAI rivalry",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-just-turned-volume-openai-193300949.html",
+          "published": "2026-12-19T19:33:00.000Z"
+        },
+        {
+          "title": "The security nightmare hiding inside OpenAI's Skydive",
+          "source": "Axios",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
+          "published": "2026-12-19T15:26:32.000Z"
+        },
+        {
+          "title": "OpenAI releases GPT-6.3 Astra",
+          "source": "Mashable",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
+          "published": "2026-12-19T21:01:25.000Z"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "🔥 Reddit",
+      "items": []
+    },
+    {
+      "key": "engineering",
+      "title": "🛠️ Engineering blogs",
+      "items": [
+        {
+          "title": "Generative Recommendation at Netflix with Semantic IDs",
+          "source": "Netflix TechBlog",
+          "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+          "published": "2026-12-19T11:16:31.000Z"
+        },
+        {
+          "title": "Observing BGP during an RPKI outage",
+          "source": "Cloudflare Blog",
+          "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+          "published": "2026-12-18T16:45:08.000Z"
+        },
+        {
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "source": "The GitHub Blog",
+          "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "published": "2026-12-18T16:00:00.000Z"
+        },
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/human-oversight-of-ai-research",
+          "published": "2026-12-18T11:30:00.000Z"
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "source": "OpenAI News",
+          "link": "https://openai.com/index/how-we-built-intelligent-ui",
+          "published": "2026-12-18T08:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
